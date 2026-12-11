@@ -6,3 +6,7 @@ projects/*/out/*.mp4
 projects/*/out/*.wav
 .env
 config.env
+
+# licensed stock / downloaded media: never commit (licence forbids redistribution)
+projects/*/assets/
+projects/*/out/_*

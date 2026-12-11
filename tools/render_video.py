@@ -1,0 +1,481 @@
+"""Render a fast-paced faceless video, cut on the spoken word.
+
+Inputs (all inside projects/<slug>/):
+    edit.json           the edit: shots, overlays, captions map, music, sfx
+    out/voiceover.mp3   from tools/voiceover.py
+    out/words.json      word timings from tools/voiceover.py
+
+Every shot and overlay is anchored to a WORD INDEX in words.json ("at": 40 means "when the
+narrator says word 40"), so pictures, names, years and numbers land exactly on the word.
+Run `python tools/render_video.py <slug> --words` to print the numbered words.
+
+Output: projects/<slug>/out/video.mp4 (1920x1080, 30 fps, H.264 + AAC)
+
+edit.json shot fields
+    at        word index where the shot starts (first shot always starts at 0s)
+    bg        {"img": path, "mode": "full"|"card", "focus": [x,y], "zoom": [z0,z1],
+               "side": "left"|"center"|"right", "blur": r, "dark": 0..1, "bw": bool}
+              {"vid": path, "start": sec, "reverse": bool, "dark": 0..1, "bw": bool}
+              {"split": [pathA, pathB], "focus": [[x,y],[x,y]]}
+              {"color": "#hex"}           gradient card
+    flash     white flash on the cut
+    sfx       "whoosh" | "impact" (names from edit.json "sfx")
+    overlays  list of:
+              {"kind": "stamp", "text", "at", "until", "size", "color", "box", "rot", "shake",
+               "pos": "center"|"top"|"upper"|"lower" or "xy": [x,y], "tag": "small label"}
+              {"kind": "counter", "value", "prefix", "at", "tag", "color"}
+              {"kind": "lower", "title", "sub", "at"}
+              {"kind": "vs"}
+"""
+from __future__ import annotations
+
+import argparse
+import functools
+import json
+import random
+import shutil
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
+
+ROOT = Path(__file__).resolve().parent.parent
+FFMPEG = shutil.which("ffmpeg") or sys.exit("ffmpeg not found. Run: python tools/check_setup.py")
+FONT_DIRS = [Path("C:/Windows/Fonts"), ROOT / "assets" / "fonts",
+             Path("/usr/share/fonts/truetype/dejavu"), Path("/Library/Fonts")]
+IMPACT = ("impact.ttf", "Impact.ttf", "Anton-Regular.ttf", "DejaVuSans-Bold.ttf")
+BLACK = ("ariblk.ttf", "Arial Black.ttf", "DejaVuSans-Bold.ttf")
+BOLD = ("arialbd.ttf", "Arial Bold.ttf", "DejaVuSans-Bold.ttf")
+YELLOW, RED, WHITE = "#FFE600", "#FF2B2B", "#FFFFFF"
+POS = {"center": (0.5, 0.45), "top": (0.5, 0.16), "upper": (0.5, 0.3), "lower": (0.5, 0.64)}
+
+W, H, FPS = 1920, 1080, 30
+
+
+@functools.lru_cache(maxsize=None)
+def font(names: tuple, size: int) -> ImageFont.FreeTypeFont:
+    for n in names:
+        for d in FONT_DIRS:
+            if (d / n).exists():
+                return ImageFont.truetype(str(d / n), size)
+    return ImageFont.load_default(size)
+
+
+def ease(x: float) -> float:
+    x = max(0.0, min(1.0, x))
+    return 1 - (1 - x) ** 3
+
+
+def smooth(x: float) -> float:
+    x = max(0.0, min(1.0, x))
+    return x * x * (3 - 2 * x)
+
+
+# ---------------------------------------------------------------- backgrounds
+def cover(im: Image.Image, w: int, h: int, focus=(0.5, 0.4)) -> Image.Image:
+    s = max(w / im.width, h / im.height)
+    r = im.resize((max(w, round(im.width * s)), max(h, round(im.height * s))), Image.LANCZOS)
+    x = min(max(0, round(r.width * focus[0] - w / 2)), r.width - w)
+    y = min(max(0, round(r.height * focus[1] - h / 2)), r.height - h)
+    return r.crop((x, y, x + w, y + h))
+
+
+def darken(im: Image.Image, k: float) -> Image.Image:
+    return Image.blend(im, Image.new("RGB", im.size), k) if k > 0 else im
+
+
+def finish(im: Image.Image, bg: dict) -> Image.Image:
+    if bg.get("blur"):
+        im = im.filter(ImageFilter.GaussianBlur(bg["blur"]))
+    if bg.get("bw"):
+        im = ImageOps.grayscale(im).convert("RGB")
+    if bg.get("tint"):
+        im = Image.blend(im, Image.new("RGB", im.size, ImageColorRGB(bg["tint"])), 0.45)
+    return darken(im, bg.get("dark", 0))
+
+
+def build_canvas(bg: dict, proj: Path) -> Image.Image:
+    CW, CH = round(W * 1.25), round(H * 1.25)
+    if "img" in bg:
+        im = Image.open(proj / bg["img"]).convert("RGB")
+        focus = bg.get("focus", (0.5, 0.35))
+        if bg.get("mode", "full") == "full":
+            return finish(cover(im, CW, CH, focus), bg)
+        back = darken(cover(im, CW, CH, focus).filter(ImageFilter.GaussianBlur(40)), 0.5)
+        fh = round(CH * 0.8)
+        fg = ImageOps.expand(im.resize((round(im.width * fh / im.height), fh), Image.LANCZOS),
+                             border=16, fill="white")
+        sh = Image.new("RGBA", (fg.width + 80, fg.height + 80), (0, 0, 0, 0))
+        ImageDraw.Draw(sh).rectangle([40, 40, 40 + fg.width, 40 + fg.height], fill=(0, 0, 0, 190))
+        sh = sh.filter(ImageFilter.GaussianBlur(18))
+        sh.paste(fg, (28, 28))
+        sh = sh.rotate(bg.get("rot", -2.5), expand=True, resample=Image.BICUBIC)
+        cx = {"left": 0.3, "center": 0.5, "right": 0.7}[bg.get("side", "center")] * CW
+        back.paste(sh, (round(cx - sh.width / 2), round(CH / 2 - sh.height / 2)), sh)
+        return finish(back, {k: v for k, v in bg.items() if k != "blur"})
+    if "split" in bg:
+        fa, fb = bg.get("focus", [(0.5, 0.35), (0.5, 0.35)])
+        a = cover(Image.open(proj / bg["split"][0]).convert("RGB"), CW // 2, CH, fa)
+        b = cover(Image.open(proj / bg["split"][1]).convert("RGB"), CW - CW // 2, CH, fb)
+        c = Image.new("RGB", (CW, CH))
+        c.paste(a, (0, 0))
+        c.paste(b, (CW // 2, 0))
+        ImageDraw.Draw(c).rectangle([CW // 2 - 6, 0, CW // 2 + 6, CH], fill=RED)
+        return finish(c, bg)
+    top = Image.new("RGB", (1, 2))
+    top.putpixel((0, 0), ImageColorRGB(bg.get("color", "#1a0008")))
+    top.putpixel((0, 1), (0, 0, 0))
+    return finish(top.resize((CW, CH), Image.BICUBIC), bg)
+
+
+def ImageColorRGB(hexstr: str):
+    from PIL import ImageColor
+    return ImageColor.getrgb(hexstr)
+
+
+class Clip:
+    """Streams frames of a video file, already scaled/cropped to W x H."""
+
+    def __init__(self, path: Path, start: float, dur: float, reverse: bool):
+        vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},"
+              "eq=contrast=1.08:saturation=0.85")
+        if reverse:
+            vf += ",reverse"
+        self.p = subprocess.Popen(
+            [FFMPEG, "-v", "error", "-ss", f"{start:.3f}", "-t", f"{dur + 0.4:.3f}", "-i", str(path),
+             "-vf", vf, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
+        self.last = Image.new("RGB", (W, H))
+
+    def next(self) -> Image.Image:
+        b = self.p.stdout.read(W * H * 3)
+        if len(b) == W * H * 3:
+            self.last = Image.frombytes("RGB", (W, H), b)
+        return self.last
+
+    def close(self):
+        self.p.kill()
+
+
+def view(canvas: Image.Image, zoom: float, cx: float, cy: float) -> Image.Image:
+    CW, CH = canvas.size
+    vw, vh = CW / zoom, CH / zoom
+    cx = min(max(cx, vw / 2), CW - vw / 2)
+    cy = min(max(cy, vh / 2), CH - vh / 2)
+    if canvas.size == (W, H) and zoom == 1:
+        return canvas
+    return canvas.transform((W, H), Image.AFFINE,
+                            (vw / W, 0, cx - vw / 2, 0, vh / H, cy - vh / 2), Image.BILINEAR)
+
+
+# ---------------------------------------------------------------- overlays
+def shadowed(img: Image.Image, off=8, blur=10, alpha=170) -> Image.Image:
+    out = Image.new("RGBA", (img.width + off + blur * 2, img.height + off + blur * 2), (0, 0, 0, 0))
+    sh = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    sh.putalpha(img.getchannel("A").point(lambda a: a * alpha // 255))
+    out.paste(sh, (blur + off, blur + off), sh)
+    out = out.filter(ImageFilter.GaussianBlur(blur / 2))
+    out.alpha_composite(img, (blur, blur))
+    return out
+
+
+def text_sprite(text, size, color=WHITE, box=None, rot=0, fonts=IMPACT, max_w=W * 0.88):
+    while True:
+        f = font(fonts, size)
+        sw = 0 if box else max(4, size // 14)
+        l, t, r, b = f.getbbox(text, stroke_width=sw)
+        if r - l <= max_w or size < 30:
+            break
+        size = int(size * 0.9)
+    pad = int(size * 0.22) if box else sw + 4
+    img = Image.new("RGBA", (r - l + 2 * pad, b - t + 2 * pad), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    if box:
+        d.rounded_rectangle([0, 0, img.width - 1, img.height - 1], radius=int(size * 0.1), fill=box)
+    d.text((pad - l, pad - t), text, font=f, fill=color, stroke_width=sw, stroke_fill="black")
+    img = shadowed(img)
+    return img.rotate(rot, expand=True, resample=Image.BICUBIC) if rot else img
+
+
+def lower_sprite(title, sub):
+    ft, fs = font(BLACK, 66), font(BOLD, 48)
+    tw = ft.getbbox(title)[2]
+    sw = fs.getbbox(sub)[2] if sub else 0
+    w, h = max(tw, sw) + 90, 180 if sub else 110
+    img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    d.rectangle([0, 0, w, h], fill=(10, 10, 10, 215))
+    d.rectangle([0, 0, 16, h], fill=RED)
+    d.text((44, 14), title, font=ft, fill=WHITE)
+    if sub:
+        d.text((46, 102), sub, font=fs, fill=YELLOW)
+    return shadowed(img)
+
+
+def vs_sprite():
+    s = 230
+    img = Image.new("RGBA", (s, s), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    d.ellipse([6, 6, s - 6, s - 6], fill=RED, outline=WHITE, width=10)
+    f = font(IMPACT, 120)
+    l, t, r, b = f.getbbox("VS")
+    d.text(((s - (r - l)) / 2 - l, (s - (b - t)) / 2 - t), "VS", font=f, fill=WHITE)
+    return shadowed(img)
+
+
+# ---------------------------------------------------------------- captions
+def caption_tokens(words, cmap):
+    spans = {}
+    for k, v in cmap.items():
+        a, _, b = k.partition("-")
+        spans[int(a)] = (int(b or a), v)
+    toks, i = [], 0
+    while i < len(words):
+        if i in spans:
+            j, text = spans[i]
+        else:
+            j, text = i, words[i]["w"]
+        toks.append({"text": text.upper(), "start": words[i]["start"], "end": words[j]["end"]})
+        i = j + 1
+    return toks
+
+
+def caption_groups(toks, max_words=3, gap=0.3):
+    groups, cur = [], []
+    for t in toks:
+        if cur and (len(cur) >= max_words or t["start"] - cur[-1]["end"] > gap):
+            groups.append(cur)
+            cur = []
+        cur.append(t)
+    if cur:
+        groups.append(cur)
+    for n, g in enumerate(groups):
+        nxt = groups[n + 1][0]["start"] if n + 1 < len(groups) else g[-1]["end"] + 0.4
+        g_end = nxt if nxt - g[-1]["end"] < 0.6 else g[-1]["end"] + 0.25
+        groups[n] = {"toks": g, "start": g[0]["start"], "end": g_end}
+    return groups
+
+
+@functools.lru_cache(maxsize=512)
+def caption_sprite(texts: tuple, active: int, size=68):
+    f = font(BLACK, size)
+    sw = 10
+    space = f.getbbox(" ")[2] + 6
+    widths = [f.getbbox(t, stroke_width=sw)[2] for t in texts]
+    total = sum(widths) + space * (len(texts) - 1)
+    if total > W * 0.86:
+        return caption_sprite.__wrapped__(texts, active, int(size * W * 0.86 / total))
+    hgt = f.getbbox("AYgj", stroke_width=sw)[3] + 10
+    img = Image.new("RGBA", (total + 20, hgt + 10), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    x = 10
+    for i, (t, w) in enumerate(zip(texts, widths)):
+        d.text((x, 4), t, font=f, fill=YELLOW if i == active else WHITE,
+               stroke_width=sw, stroke_fill="black")
+        x += w + space
+    return shadowed(img, off=5, blur=6)
+
+
+# ---------------------------------------------------------------- render
+def paste_center(frame, spr, cx, cy, alpha=1.0, scale=1.0):
+    if scale != 1.0:
+        spr = spr.resize((max(1, round(spr.width * scale)), max(1, round(spr.height * scale))),
+                         Image.BILINEAR)
+    if alpha < 1.0:
+        spr = spr.copy()
+        spr.putalpha(spr.getchannel("A").point(lambda a: int(a * alpha)))
+    frame.paste(spr, (round(cx - spr.width / 2), round(cy - spr.height / 2)), spr)
+
+
+def render(slug: str, preview: bool = False) -> Path:
+    global W, H, FPS
+    proj = ROOT / "projects" / slug
+    edit = json.loads((proj / "edit.json").read_text(encoding="utf-8"))
+    W, H = edit.get("size", [1920, 1080])
+    FPS = edit.get("fps", 30)
+    words = json.loads((proj / "out" / "words.json").read_text(encoding="utf-8"))
+    D = words[-1]["end"] + edit.get("tail", 1.2)
+    lead = edit.get("cut_lead", 0.05)
+
+    def wt(i):  # time of word i
+        return words[i]["start"]
+
+    shots = edit["shots"]
+    for n, s in enumerate(shots):
+        s["t0"] = 0.0 if n == 0 else max(0.0, wt(s["at"]) - lead)
+    for n, s in enumerate(shots):
+        s["t1"] = shots[n + 1]["t0"] if n + 1 < len(shots) else D
+        for ov in s.get("overlays", []):
+            ov["t0"] = max(s["t0"], wt(ov["at"]) - 0.03) if "at" in ov else s["t0"]
+            ov["t1"] = min(s["t1"], wt(ov["until"]) - 0.05) if "until" in ov else s["t1"]
+            if ov["kind"] == "stamp":
+                ov["spr"] = text_sprite(ov["text"], ov.get("size", 150), ov.get("color", WHITE),
+                                        ov.get("box"), ov.get("rot", 0))
+            elif ov["kind"] == "lower":
+                ov["spr"] = lower_sprite(ov["title"], ov.get("sub", ""))
+            elif ov["kind"] == "vs":
+                ov["spr"] = vs_sprite()
+            if ov.get("tag"):
+                ov["tag_spr"] = text_sprite(ov["tag"], 42, WHITE, box=RED, fonts=BOLD)
+
+    groups = caption_groups(caption_tokens(words, edit.get("captions", {}).get("map", {})),
+                            edit.get("captions", {}).get("max_words", 3))
+
+    vign = Image.new("L", (W, H), 0)
+    ImageDraw.Draw(vign).ellipse([-W * 0.25, -H * 0.35, W * 1.25, H * 1.35], fill=255)
+    vign = vign.filter(ImageFilter.GaussianBlur(160)).point(lambda v: int((255 - v) * 0.75))
+    black, white = Image.new("RGB", (W, H)), Image.new("RGB", (W, H), "white")
+
+    out = proj / "out"
+    silent = out / "_video_silent.mp4"
+    enc = subprocess.Popen(
+        [FFMPEG, "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
+         "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast" if preview else "medium",
+         "-crf", "20", "-pix_fmt", "yuv420p", str(silent)], stdin=subprocess.PIPE)
+
+    nframes = int(D * FPS)
+    cur, canvas, clip = None, None, None
+    rnd = random.Random(7)
+    t_start = time.time()
+    for fi in range(nframes):
+        t = fi / FPS
+        s = next(x for x in shots if x["t0"] <= t < x["t1"] or x is shots[-1])
+        if s is not cur:
+            if clip:
+                clip.close()
+            clip, canvas, cur = None, None, s
+            bg = s["bg"]
+            if "vid" in bg:
+                clip = Clip(proj / bg["vid"], bg.get("start", 0), s["t1"] - s["t0"], bg.get("reverse"))
+            else:
+                canvas = build_canvas(bg, proj)
+        lf = int(round((t - s["t0"]) * FPS))
+        prog = (t - s["t0"]) / max(0.001, s["t1"] - s["t0"])
+        bg = s["bg"]
+        punch = 1 + 0.07 * max(0.0, 1 - lf / 6) if s.get("punch", True) else 1.0
+        shake = [0.0, 0.0]
+        for ov in s.get("overlays", []):
+            k = int((t - ov["t0"]) * FPS)
+            if ov.get("shake") and 0 <= k < 9:
+                shake = [rnd.uniform(-1, 1) * 18 * (1 - k / 9), rnd.uniform(-1, 1) * 18 * (1 - k / 9)]
+        if clip:
+            src = finish(clip.next(), {"dark": bg.get("dark", 0), "bw": bg.get("bw")})
+            frame = view(src, punch * (1 + 0.04 * prog), W / 2 + shake[0], H / 2 + shake[1])
+        else:
+            z0, z1 = bg.get("zoom", [1.0, 1.1])
+            z = (z0 + (z1 - z0) * smooth(prog)) * punch
+            px, py = bg.get("pan", [0, 0])
+            CW, CH = canvas.size
+            frame = view(canvas, z, CW / 2 + px * CW * 0.08 * prog + shake[0],
+                         CH / 2 + py * CH * 0.08 * prog + shake[1])
+        if frame is canvas or (clip and frame is clip.last):
+            frame = frame.copy()
+        frame.paste(black, (0, 0), vign)
+
+        for ov in s.get("overlays", []):
+            if not (ov["t0"] <= t < ov["t1"]):
+                continue
+            k = (t - ov["t0"]) * FPS
+            pop, alpha = 1 + 0.35 * (1 - ease(k / 5)), min(1.0, (k + 1) / 3)
+            cx, cy = ov.get("xy", POS.get(ov.get("pos", "center"), POS["center"]))
+            cx, cy = cx * W + (shake[0] if ov.get("shake") else 0), cy * H + (shake[1] if ov.get("shake") else 0)
+            if ov["kind"] == "lower":
+                spr = ov["spr"]
+                x = 70 - 700 * (1 - ease(k / 7))
+                frame.paste(spr, (round(x), H - 420), spr)
+                continue
+            if ov["kind"] == "counter":
+                v = ov["value"] * ease((t - ov["t0"]) / 0.7)
+                spr = text_sprite(f'{ov.get("prefix", "")}{int(v):,}', ov.get("size", 190),
+                                  ov.get("color", "#3CFF7A"))
+                paste_center(frame, spr, cx, cy, alpha, pop if k < 5 else 1.0)
+                spr_h = spr.height
+            else:
+                paste_center(frame, ov["spr"], cx, cy, alpha, pop if k < 5 else 1.0)
+                spr_h = ov["spr"].height
+            if ov.get("tag_spr"):
+                paste_center(frame, ov["tag_spr"], cx, cy - spr_h / 2 - 34, alpha)
+
+        if s.get("flash") and lf < 4:
+            frame = Image.blend(frame, white, [0.85, 0.55, 0.3, 0.12][lf])
+
+        g = next((g for g in groups if g["start"] - 0.03 <= t < g["end"]), None)
+        if g:
+            act = max((i for i, tk in enumerate(g["toks"]) if tk["start"] - 0.03 <= t), default=0)
+            spr = caption_sprite(tuple(tk["text"] for tk in g["toks"]), act)
+            frame.paste(spr, (round(W / 2 - spr.width / 2), H - 70 - spr.height), spr)
+
+        enc.stdin.write(frame.tobytes())
+        if fi % 150 == 0:
+            print(f"  frame {fi}/{nframes}  ({time.time() - t_start:.0f}s)", flush=True)
+    if clip:
+        clip.close()
+    enc.stdin.close()
+    enc.wait()
+
+    # ---- audio: voice + ducked music + sfx on the cuts
+    sfx_files = edit.get("sfx", {})
+    events = {k: [] for k in sfx_files}
+    for s in shots:
+        if s.get("sfx") in events:
+            events[s["sfx"]].append(max(0.0, s["t0"] - (0.18 if s["sfx"] == "whoosh" else 0.0)))
+        for ov in s.get("overlays", []):
+            if ov.get("sfx") in events:
+                events[ov["sfx"]].append(ov["t0"])
+    cmd = [FFMPEG, "-y", "-v", "error", "-i", str(silent), "-i", str(out / "voiceover.mp3")]
+    music = edit.get("music")
+    if music:
+        cmd += ["-i", str(proj / music["file"])]
+    st = "aresample=48000,aformat=channel_layouts=stereo"
+    fc = [f"[1:a]{st},volume=1.15,apad,asplit=2[vo][vosc]"]
+    mix = ["[vo]"]
+    idx = 2
+    if music:
+        fc.append(f"[2:a]{st},atrim={music.get('start', 0)}:{music.get('start', 0) + D},"
+                  f"asetpts=PTS-STARTPTS,volume={music.get('volume', 0.22)},afade=t=in:d=0.6,"
+                  f"afade=t=out:st={D - 1.6:.2f}:d=1.6[mu0]")
+        fc.append("[mu0][vosc]sidechaincompress=threshold=0.03:ratio=5:attack=15:release=280[mu]")
+        mix.append("[mu]")
+        idx = 3
+    else:
+        fc.append("[vosc]anullsink")
+    for name, times in events.items():
+        if not times:
+            continue
+        cmd += ["-i", str(proj / sfx_files[name])]
+        vol = edit.get("sfx_volume", {}).get(name, 0.5)
+        labels = "".join(f"[{name}{n}]" for n in range(len(times)))
+        fc.append(f"[{idx}:a]{st},volume={vol},asplit={len(times)}{labels}")
+        for n, tm in enumerate(times):
+            ms = int(tm * 1000)
+            fc.append(f"[{name}{n}]adelay={ms}:all=1[{name}d{n}]")
+            mix.append(f"[{name}d{n}]")
+        idx += 1
+    fc.append(f"{''.join(mix)}amix=inputs={len(mix)}:normalize=0:duration=longest,"
+              f"alimiter=limit=0.95[aout]")
+    final = out / "video.mp4"
+    cmd += ["-filter_complex", ";".join(fc), "-map", "0:v", "-map", "[aout]", "-c:v", "copy",
+            "-c:a", "aac", "-b:a", "192k", "-t", f"{D:.3f}", "-movflags", "+faststart", str(final)]
+    subprocess.run(cmd, check=True)
+    silent.unlink(missing_ok=True)
+    print(f"wrote {final}  ({D:.1f}s, {nframes} frames, {time.time() - t_start:.0f}s)")
+    return final
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("slug")
+    ap.add_argument("--words", action="store_true", help="print numbered words and exit")
+    ap.add_argument("--preview", action="store_true", help="faster, lower-quality encode")
+    a = ap.parse_args()
+    if a.words:
+        words = json.loads((ROOT / "projects" / a.slug / "out" / "words.json").read_text("utf-8"))
+        print("  ".join(f"{i}:{w['w']}@{w['start']}" for i, w in enumerate(words)))
+        return 0
+    render(a.slug, a.preview)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import argparse
 import asyncio
+import json
 import re
 import sys
 from pathlib import Path
@@ -31,6 +32,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 
 def narration(md: str) -> str:
+    md = re.sub(r"<!--.*?-->", "", md, flags=re.S)  # source notes / comments
     keep = []
     for line in md.splitlines():
         s = line.strip()
@@ -51,15 +53,22 @@ async def list_voices() -> None:
 
 
 async def speak(text: str, voice: str, rate: str, mp3: Path, srt: Path) -> None:
-    com = edge_tts.Communicate(text, voice, rate=rate)
+    """Write the mp3, a word-level .srt, and words.json ([{w, start, end}] in seconds),
+    which tools/render_video.py uses to cut shots exactly on the spoken word."""
+    com = edge_tts.Communicate(text, voice, rate=rate, boundary="WordBoundary")
     sub = edge_tts.SubMaker()
+    words = []
     with mp3.open("wb") as f:
         async for chunk in com.stream():
             if chunk["type"] == "audio":
                 f.write(chunk["data"])
-            elif chunk["type"] in ("WordBoundary", "SentenceBoundary"):
+            elif chunk["type"] == "WordBoundary":
                 sub.feed(chunk)
+                start = chunk["offset"] / 1e7
+                words.append({"w": chunk["text"], "start": round(start, 3),
+                              "end": round(start + chunk["duration"] / 1e7, 3)})
     srt.write_text(sub.get_srt(), encoding="utf-8")
+    (mp3.parent / "words.json").write_text(json.dumps(words, indent=1), encoding="utf-8")
 
 
 def main() -> int:
