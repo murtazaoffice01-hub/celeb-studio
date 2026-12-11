@@ -15,7 +15,8 @@ Before any command below: `git pull` so you have the latest daily research.
 | **"new topics"** / "naye topics" / "aaj ke topics" | Read `research/LATEST.md`. Present the 3 topics in Roman Urdu: title (A + B), score, why now, why it lasts, thumbnail idea, comparable competitor video. If `LATEST.md` is more than 36 hours old, say so and offer to run the research now. |
 | **"research abhi karo"** | Run `playbook/daily-research.md` end to end, then present the top 3. |
 | **"video banao <topic # or name>"** | Run `playbook/video-package.md`. Ask only what's missing. |
-| **"is ki voice banao"** | `python tools/voiceover.py <slug>` (defaults: Andrew, `+25%` rate, `+2Hz` pitch = energetic; writes mp3 + `out/words.json` word timings) |
+| **"is ki voice banao"** | **Premium (the creator's choice):** if `.env` has `AI33_API_KEY`, run `python tools/voice_ai33.py <slug>` (voice from `AI33_VOICE`, speed 1.1). It writes the same `out/voiceover.mp3` + `out/words.json` with the same word numbering, so the edit doesn't change. If there's no key, say so and offer the free voice: `python tools/voiceover.py <slug>` (Andrew, `+25%`, `+2Hz`). Never ask the creator to paste the key in chat — they put it in `.env` themselves. |
+| **"voice dhoondo <style>"** | `python tools/voice_ai33.py --find "<style words>"` — show names + preview links. Library voices or a clone of the creator's OWN voice only. **Never clone a real creator or celebrity** (SLOAN, Ryan Neptune, anyone): it's impersonation and gets channels removed. Offer the closest library voice instead. |
 | **"video render karo <slug>"** | Write `projects/<slug>/edit.json` (shots anchored to word indices — see the docstring of `tools/render_video.py` and `projects/ray-j-sample/edit.json`), then `python tools/render_video.py <slug>`. See **Edit style** below. Frame-check before handing over. Stock from Storyblocks goes in `projects/<slug>/assets/` (git-ignored, never commit). |
 | **"thumbnail ideas <slug>"** | `python tools/pick_style.py --story <type> ...` + write `thumbnail.md` |
 | **"ye video bana li" / "upload kar di"** | Append to `produced.md`: date, subject, title used, link if given. Commit + push. |
@@ -35,7 +36,13 @@ Before any command below: `git pull` so you have the latest daily research.
 - **Music:** hip-hop beat with dynamics (intro → drop → breakdown), low (`volume` ≈ 0.14, ducked
   under the voice). Line the drop up with the story start, and use `music.cuts` to drop the beat
   out right before a big reveal.
-- **Voice:** energetic, ~190 wpm (`--rate +25%`).
+- **Voice:** AI33 Pro (ElevenLabs library voice), energetic and conversational — a storyteller
+  talking to a friend, NOT a news reporter. ~185–195 wpm. The free Edge voice sounds like
+  "reporting"; use it only when there's no AI33 key, and say so.
+- **Photos are never stretched or cropped into the face.** Default `"mode": "fit"`: the whole
+  photo centred on a blurred copy of itself; small photos (< 800 px tall) automatically become a
+  tilted print card. Zoom on photos is capped at 1.06. `"full"` (edge-to-edge) only for landscape
+  photos.
 - Cut every 1.5–3 s; picture changes on the word it illustrates.
 
 ## Where things are

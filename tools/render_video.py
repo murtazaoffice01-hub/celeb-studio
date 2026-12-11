@@ -13,7 +13,10 @@ Output: projects/<slug>/out/video.mp4 (1920x1080, 30 fps, H.264 + AAC)
 
 edit.json shot fields
     at        word index where the shot starts (first shot always starts at 0s)
-    bg        {"img": path, "mode": "full"|"card", "focus": [x,y], "zoom": [z0,z1],
+    bg        {"img": path, "mode": "fit"|"card"|"full", "focus": [x,y], "zoom": [z0,z1],
+               fit (default) = whole photo centred on a blurred copy of itself, never cropped;
+               "full" crops edge-to-edge and is only honoured for landscape photos;
+               photo shots zoom at most 1.06 so faces are never cut
                "side": "left"|"center"|"right", "blur": r, "dark": 0..1, "bw": bool}
               {"vid": path, "start": sec, "reverse": bool, "dark": 0..1, "bw": bool}
               {"split": [pathA, pathB], "focus": [[x,y],[x,y]]}
@@ -105,15 +108,44 @@ def finish(im: Image.Image, bg: dict) -> Image.Image:
     return darken(im, bg.get("dark", 0))
 
 
+def fit_on_blur(im: Image.Image, w: int, h: int, frac=0.9, side="center") -> Image.Image:
+    """The WHOLE photo, never cropped, centred on a blurred, darkened copy of itself."""
+    back = darken(cover(im, w, h, (0.5, 0.4)).filter(ImageFilter.GaussianBlur(45)), 0.55)
+    s = min(w * frac / im.width, h * frac / im.height)
+    fg = im.resize((max(1, round(im.width * s)), max(1, round(im.height * s))), Image.LANCZOS)
+    pad = 40
+    sh = Image.new("RGBA", (fg.width + 2 * pad, fg.height + 2 * pad), (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rectangle([pad + 10, pad + 14, pad + fg.width + 10, pad + fg.height + 14],
+                                 fill=(0, 0, 0, 200))
+    sh = sh.filter(ImageFilter.GaussianBlur(20))
+    sh.paste(fg, (pad, pad))
+    cx = {"left": 0.32, "center": 0.5, "right": 0.68}[side] * w
+    back.paste(sh, (round(cx - sh.width / 2), round(h / 2 - sh.height / 2)), sh)
+    return back
+
+
+def img_mode(im: Image.Image, bg: dict) -> str:
+    """Photos are shown whole. "full" (edge-to-edge crop) only for real landscape images."""
+    mode = bg.get("mode", "fit")
+    if mode == "full" and im.width / im.height < 1.45:
+        mode = "fit"
+    if mode == "fit" and im.height < 800:  # small photo: a tilted print card looks intentional
+        mode = "card"
+    return mode
+
+
 def build_canvas(bg: dict, proj: Path) -> Image.Image:
     CW, CH = round(W * 1.25), round(H * 1.25)
     if "img" in bg:
         im = Image.open(proj / bg["img"]).convert("RGB")
         focus = bg.get("focus", (0.5, 0.35))
-        if bg.get("mode", "full") == "full":
+        mode = img_mode(im, bg)
+        if mode == "full":
             return finish(cover(im, CW, CH, focus), bg)
+        if mode == "fit":
+            return finish(fit_on_blur(im, CW, CH, 0.86, bg.get("side", "center")), bg)
         back = darken(cover(im, CW, CH, focus).filter(ImageFilter.GaussianBlur(40)), 0.5)
-        fh = round(CH * 0.8)
+        fh = min(round(CH * 0.78), round(im.height * 1.8))
         fg = ImageOps.expand(im.resize((round(im.width * fh / im.height), fh), Image.LANCZOS),
                              border=16, fill="white")
         sh = Image.new("RGBA", (fg.width + 80, fg.height + 80), (0, 0, 0, 0))
@@ -125,9 +157,8 @@ def build_canvas(bg: dict, proj: Path) -> Image.Image:
         back.paste(sh, (round(cx - sh.width / 2), round(CH / 2 - sh.height / 2)), sh)
         return finish(back, {k: v for k, v in bg.items() if k != "blur"})
     if "split" in bg:
-        fa, fb = bg.get("focus", [(0.5, 0.35), (0.5, 0.35)])
-        a = cover(Image.open(proj / bg["split"][0]).convert("RGB"), CW // 2, CH, fa)
-        b = cover(Image.open(proj / bg["split"][1]).convert("RGB"), CW - CW // 2, CH, fb)
+        a = fit_on_blur(Image.open(proj / bg["split"][0]).convert("RGB"), CW // 2, CH, 0.86)
+        b = fit_on_blur(Image.open(proj / bg["split"][1]).convert("RGB"), CW - CW // 2, CH, 0.86)
         c = Image.new("RGB", (CW, CH))
         c.paste(a, (0, 0))
         c.paste(b, (CW // 2, 0))
@@ -406,7 +437,10 @@ def render(slug: str, preview: bool = False) -> Path:
             src = finish(clip.next(), {"dark": bg.get("dark", 0), "bw": bg.get("bw")})
             frame = view(src, punch * (1 + 0.04 * prog), W / 2 + shake[0], H / 2 + shake[1])
         else:
-            z0, z1 = bg.get("zoom", [1.0, 1.1])
+            z0, z1 = bg.get("zoom", [1.0, 1.05])
+            if "split" in bg or ("img" in bg and bg.get("mode", "fit") != "full"):
+                # whole-photo shots: only a slow, gentle push, never a crop into the face
+                z0, z1 = min(z0, 1.03), min(z1, 1.06)
             z = (z0 + (z1 - z0) * smooth(prog)) * punch
             px, py = bg.get("pan", [0, 0])
             CW, CH = canvas.size
