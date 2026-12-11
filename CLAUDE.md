@@ -15,13 +15,28 @@ Before any command below: `git pull` so you have the latest daily research.
 | **"new topics"** / "naye topics" / "aaj ke topics" | Read `research/LATEST.md`. Present the 3 topics in Roman Urdu: title (A + B), score, why now, why it lasts, thumbnail idea, comparable competitor video. If `LATEST.md` is more than 36 hours old, say so and offer to run the research now. |
 | **"research abhi karo"** | Run `playbook/daily-research.md` end to end, then present the top 3. |
 | **"video banao <topic # or name>"** | Run `playbook/video-package.md`. Ask only what's missing. |
-| **"is ki voice banao"** | `python tools/voiceover.py <slug> --rate +12%` (writes mp3 + `out/words.json` word timings) |
-| **"video render karo <slug>"** | Write `projects/<slug>/edit.json` (shots anchored to word indices — see the docstring of `tools/render_video.py` and `projects/ray-j-sample/edit.json`), then `python tools/render_video.py <slug>`. Young audience: cut every 1.5–3 s, every name/year/number spoken gets an on-screen stamp on that exact word. Frame-check before handing over. Stock from Storyblocks goes in `projects/<slug>/assets/` (git-ignored, never commit). |
+| **"is ki voice banao"** | `python tools/voiceover.py <slug>` (defaults: Andrew, `+25%` rate, `+2Hz` pitch = energetic; writes mp3 + `out/words.json` word timings) |
+| **"video render karo <slug>"** | Write `projects/<slug>/edit.json` (shots anchored to word indices — see the docstring of `tools/render_video.py` and `projects/ray-j-sample/edit.json`), then `python tools/render_video.py <slug>`. See **Edit style** below. Frame-check before handing over. Stock from Storyblocks goes in `projects/<slug>/assets/` (git-ignored, never commit). |
 | **"thumbnail ideas <slug>"** | `python tools/pick_style.py --story <type> ...` + write `thumbnail.md` |
 | **"ye video bana li" / "upload kar di"** | Append to `produced.md`: date, subject, title used, link if given. Commit + push. |
 | **"subject dhoondo"** | Pick 5 men from `library/subjects/index.json` not in `produced.md`; for each, check `library/competitors/*.csv` coverage and give a quick score. |
 | **"library update karo"** | `python tools/build_library.py`, then update `library/VIRAL-DNA.md` if conclusions changed. |
 | **"report dikhao"** | Summarise `research/<latest date>/report.md` — the whole niche picture today. |
+
+## Edit style (the creator's rules, from feedback on the first sample)
+
+- **Hip-hop edit, not pop.** `"style": "hiphop"`: straight cuts, RGB-glitch on some cuts, film grain,
+  dark contrasty grade. No white flashes, no screen shake, no bouncing text.
+- **No whoosh/impact/hit sound effects.** The only SFX is a soft, slowed cash sound on a money
+  amount (`sfx_tempo` ≈ 0.75, volume ≈ 0.3).
+- **Minimal text, maximum visuals.** Allowed on screen: word captions, a small name lower-third the
+  first time a person appears, a small year tag (`date`), the money counter, and the final title.
+  No big stamps. Every beat of the story gets real footage or a photo instead.
+- **Music:** hip-hop beat with dynamics (intro → drop → breakdown), low (`volume` ≈ 0.14, ducked
+  under the voice). Line the drop up with the story start, and use `music.cuts` to drop the beat
+  out right before a big reveal.
+- **Voice:** energetic, ~190 wpm (`--rate +25%`).
+- Cut every 1.5–3 s; picture changes on the word it illustrates.
 
 ## Where things are
 

@@ -23,9 +23,18 @@ edit.json shot fields
     overlays  list of:
               {"kind": "stamp", "text", "at", "until", "size", "color", "box", "rot", "shake",
                "pos": "center"|"top"|"upper"|"lower" or "xy": [x,y], "tag": "small label"}
-              {"kind": "counter", "value", "prefix", "at", "tag", "color"}
+              {"kind": "counter", "value", "prefix", "at", "tag", "color", "count_s"}
               {"kind": "lower", "title", "sub", "at"}
+              {"kind": "date", "text", "at"}   small year tag, top-left
               {"kind": "vs"}
+    glitch    RGB-split glitch for 3 frames on the cut (hip-hop style)
+
+edit.json top-level
+    style       "hiphop" (default): no pop/flash, overlays fade+slide in, film grain,
+                dark contrasty grade, punchier voice. "pop": the old bouncy style.
+    music       {"file", "start", "volume", "cuts": [[word_a, word_b], ...]}
+                cuts = the beat drops out between those words (hip-hop "stop" before a reveal)
+    sfx         {"name": file}; sfx_volume {"name": v}; sfx_tempo {"name": 0.5..1}
 """
 from __future__ import annotations
 
@@ -213,6 +222,32 @@ def lower_sprite(title, sub):
     return shadowed(img)
 
 
+def date_sprite(text):
+    f = font(BLACK, 54)
+    l, t, r, b = f.getbbox(text)
+    w, h = r - l + 70, b - t + 34
+    img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    d.rectangle([0, 0, w, h], fill=(8, 8, 8, 200))
+    d.rectangle([0, 0, 10, h], fill=RED)
+    d.text((40 - l, 17 - t), text, font=f, fill=WHITE)
+    return shadowed(img, off=4, blur=6)
+
+
+def glitch(frame: Image.Image, k: int, rnd: random.Random) -> Image.Image:
+    """RGB split + a few displaced slices; k = frame index into the glitch (0..2)."""
+    from PIL import ImageChops
+    amt = [26, 14, 6][k]
+    r, g, b = frame.split()
+    out = Image.merge("RGB", (ImageChops.offset(r, -amt, 0), g, ImageChops.offset(b, amt, 0)))
+    for _ in range(3 - k):
+        y = rnd.randrange(0, H - 80)
+        hgt = rnd.randrange(12, 70)
+        band = out.crop((0, y, W, y + hgt))
+        out.paste(ImageChops.offset(band, rnd.choice([-1, 1]) * rnd.randrange(30, 90), 0), (0, y))
+    return out
+
+
 def vs_sprite():
     s = 230
     img = Image.new("RGBA", (s, s), (0, 0, 0, 0))
@@ -294,6 +329,7 @@ def render(slug: str, preview: bool = False) -> Path:
     edit = json.loads((proj / "edit.json").read_text(encoding="utf-8"))
     W, H = edit.get("size", [1920, 1080])
     FPS = edit.get("fps", 30)
+    hiphop = edit.get("style", "hiphop") == "hiphop"
     words = json.loads((proj / "out" / "words.json").read_text(encoding="utf-8"))
     D = words[-1]["end"] + edit.get("tail", 1.2)
     lead = edit.get("cut_lead", 0.05)
@@ -314,6 +350,8 @@ def render(slug: str, preview: bool = False) -> Path:
                                         ov.get("box"), ov.get("rot", 0))
             elif ov["kind"] == "lower":
                 ov["spr"] = lower_sprite(ov["title"], ov.get("sub", ""))
+            elif ov["kind"] == "date":
+                ov["spr"] = date_sprite(ov["text"])
             elif ov["kind"] == "vs":
                 ov["spr"] = vs_sprite()
             if ov.get("tag"):
@@ -329,10 +367,14 @@ def render(slug: str, preview: bool = False) -> Path:
 
     out = proj / "out"
     silent = out / "_video_silent.mp4"
+    # hip-hop look: crushed blacks, cool shadows / warm highlights, moving film grain
+    grade = ("eq=contrast=1.12:saturation=0.82:gamma=0.96,"
+             "colorbalance=rs=-0.04:bs=0.06:rh=0.05:bh=-0.04,noise=alls=9:allf=t")
     enc = subprocess.Popen(
         [FFMPEG, "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
-         "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast" if preview else "medium",
-         "-crf", "20", "-pix_fmt", "yuv420p", str(silent)], stdin=subprocess.PIPE)
+         "-r", str(FPS), "-i", "-"] + (["-vf", grade] if hiphop else []) +
+        ["-c:v", "libx264", "-preset", "veryfast" if preview else "medium",
+         "-crf", "19", "-pix_fmt", "yuv420p", str(silent)], stdin=subprocess.PIPE)
 
     nframes = int(D * FPS)
     cur, canvas, clip = None, None, None
@@ -353,7 +395,8 @@ def render(slug: str, preview: bool = False) -> Path:
         lf = int(round((t - s["t0"]) * FPS))
         prog = (t - s["t0"]) / max(0.001, s["t1"] - s["t0"])
         bg = s["bg"]
-        punch = 1 + 0.07 * max(0.0, 1 - lf / 6) if s.get("punch", True) else 1.0
+        punch_amt = 0.03 if hiphop else 0.07
+        punch = 1 + punch_amt * max(0.0, 1 - lf / 6) if s.get("punch", True) else 1.0
         shake = [0.0, 0.0]
         for ov in s.get("overlays", []):
             k = int((t - ov["t0"]) * FPS)
@@ -377,16 +420,28 @@ def render(slug: str, preview: bool = False) -> Path:
             if not (ov["t0"] <= t < ov["t1"]):
                 continue
             k = (t - ov["t0"]) * FPS
-            pop, alpha = 1 + 0.35 * (1 - ease(k / 5)), min(1.0, (k + 1) / 3)
+            if hiphop:   # fade + slide up, no bounce
+                pop, alpha = 1.0, min(1.0, (k + 1) / 7)
+                rise = 26 * (1 - ease(k / 8))
+            else:
+                pop, alpha = 1 + 0.35 * (1 - ease(k / 5)), min(1.0, (k + 1) / 3)
+                rise = 0
             cx, cy = ov.get("xy", POS.get(ov.get("pos", "center"), POS["center"]))
-            cx, cy = cx * W + (shake[0] if ov.get("shake") else 0), cy * H + (shake[1] if ov.get("shake") else 0)
+            cx, cy = cx * W + (shake[0] if ov.get("shake") else 0), cy * H + (shake[1] if ov.get("shake") else 0) + rise
             if ov["kind"] == "lower":
                 spr = ov["spr"]
-                x = 70 - 700 * (1 - ease(k / 7))
+                x = 70 - 700 * (1 - ease(k / 9))
                 frame.paste(spr, (round(x), H - 420), spr)
                 continue
+            if ov["kind"] == "date":
+                spr = ov["spr"]
+                if alpha < 1:
+                    spr = spr.copy()
+                    spr.putalpha(spr.getchannel("A").point(lambda a: int(a * alpha)))
+                frame.paste(spr, (60, round(56 + rise)), spr)
+                continue
             if ov["kind"] == "counter":
-                v = ov["value"] * ease((t - ov["t0"]) / 0.7)
+                v = ov["value"] * smooth((t - ov["t0"]) / ov.get("count_s", 0.7))
                 spr = text_sprite(f'{ov.get("prefix", "")}{int(v):,}', ov.get("size", 190),
                                   ov.get("color", "#3CFF7A"))
                 paste_center(frame, spr, cx, cy, alpha, pop if k < 5 else 1.0)
@@ -399,6 +454,8 @@ def render(slug: str, preview: bool = False) -> Path:
 
         if s.get("flash") and lf < 4:
             frame = Image.blend(frame, white, [0.85, 0.55, 0.3, 0.12][lf])
+        if s.get("glitch") and lf < 3:
+            frame = glitch(frame, lf, rnd)
 
         g = next((g for g in groups if g["start"] - 0.03 <= t < g["end"]), None)
         if g:
@@ -428,12 +485,17 @@ def render(slug: str, preview: bool = False) -> Path:
     if music:
         cmd += ["-i", str(proj / music["file"])]
     st = "aresample=48000,aformat=channel_layouts=stereo"
-    fc = [f"[1:a]{st},volume=1.15,apad,asplit=2[vo][vosc]"]
+    vfx = (",highpass=f=70,equalizer=f=180:t=q:w=1:g=2,equalizer=f=3200:t=q:w=1.2:g=3,"
+           "acompressor=threshold=0.08:ratio=3.5:attack=4:release=90:makeup=1.6") if hiphop else ""
+    fc = [f"[1:a]{st}{vfx},volume=1.1,apad,asplit=2[vo][vosc]"]
     mix = ["[vo]"]
     idx = 2
     if music:
+        cuts = "".join(
+            f",volume=0:enable='between(t,{wt(a) - 0.12:.3f},{wt(b) - 0.04:.3f})'"
+            for a, b in music.get("cuts", []))
         fc.append(f"[2:a]{st},atrim={music.get('start', 0)}:{music.get('start', 0) + D},"
-                  f"asetpts=PTS-STARTPTS,volume={music.get('volume', 0.22)},afade=t=in:d=0.6,"
+                  f"asetpts=PTS-STARTPTS,volume={music.get('volume', 0.22)}{cuts},afade=t=in:d=0.6,"
                   f"afade=t=out:st={D - 1.6:.2f}:d=1.6[mu0]")
         fc.append("[mu0][vosc]sidechaincompress=threshold=0.03:ratio=5:attack=15:release=280[mu]")
         mix.append("[mu]")
@@ -445,15 +507,17 @@ def render(slug: str, preview: bool = False) -> Path:
             continue
         cmd += ["-i", str(proj / sfx_files[name])]
         vol = edit.get("sfx_volume", {}).get(name, 0.5)
+        tempo = edit.get("sfx_tempo", {}).get(name)
+        slow = f",atempo={tempo},afade=t=in:d=0.08" if tempo else ""
         labels = "".join(f"[{name}{n}]" for n in range(len(times)))
-        fc.append(f"[{idx}:a]{st},volume={vol},asplit={len(times)}{labels}")
+        fc.append(f"[{idx}:a]{st}{slow},volume={vol},asplit={len(times)}{labels}")
         for n, tm in enumerate(times):
             ms = int(tm * 1000)
             fc.append(f"[{name}{n}]adelay={ms}:all=1[{name}d{n}]")
             mix.append(f"[{name}d{n}]")
         idx += 1
     fc.append(f"{''.join(mix)}amix=inputs={len(mix)}:normalize=0:duration=longest,"
-              f"alimiter=limit=0.95[aout]")
+              f"loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[aout]")  # YouTube loudness
     final = out / "video.mp4"
     cmd += ["-filter_complex", ";".join(fc), "-map", "0:v", "-map", "[aout]", "-c:v", "copy",
             "-c:a", "aac", "-b:a", "192k", "-t", f"{D:.3f}", "-movflags", "+faststart", str(final)]

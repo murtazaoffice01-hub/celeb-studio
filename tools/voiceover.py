@@ -52,10 +52,10 @@ async def list_voices() -> None:
             print(f"{v['ShortName']:40} {v['Gender']}")
 
 
-async def speak(text: str, voice: str, rate: str, mp3: Path, srt: Path) -> None:
+async def speak(text: str, voice: str, rate: str, mp3: Path, srt: Path, pitch: str = "+0Hz") -> None:
     """Write the mp3, a word-level .srt, and words.json ([{w, start, end}] in seconds),
     which tools/render_video.py uses to cut shots exactly on the spoken word."""
-    com = edge_tts.Communicate(text, voice, rate=rate, boundary="WordBoundary")
+    com = edge_tts.Communicate(text, voice, rate=rate, pitch=pitch, boundary="WordBoundary")
     sub = edge_tts.SubMaker()
     words = []
     with mp3.open("wb") as f:
@@ -75,7 +75,9 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("slug", nargs="?")
     ap.add_argument("--voice", default="en-US-AndrewMultilingualNeural")
-    ap.add_argument("--rate", default="+0%")
+    ap.add_argument("--rate", default="+25%",
+                    help="+25%% is the energetic young-audience pace (~190 wpm)")
+    ap.add_argument("--pitch", default="+2Hz", help="slight lift = more energy")
     ap.add_argument("--list", action="store_true")
     a = ap.parse_args()
     if a.list:
@@ -92,7 +94,7 @@ def main() -> int:
     out.mkdir(parents=True, exist_ok=True)
     words = len(text.split())
     print(f"{words} words ≈ {words / 150:.1f} min at 150 wpm. Voice: {a.voice}")
-    asyncio.run(speak(text, a.voice, a.rate, out / "voiceover.mp3", out / "voiceover.srt"))
+    asyncio.run(speak(text, a.voice, a.rate, out / "voiceover.mp3", out / "voiceover.srt", a.pitch))
     print(f"wrote {out / 'voiceover.mp3'} and voiceover.srt")
     return 0
 

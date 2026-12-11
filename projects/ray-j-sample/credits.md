@@ -11,8 +11,11 @@ Paste the "Photos" block into the YouTube description (CC licences require attri
 
 ## Stock (Storyblocks, licensed on the creator's account — do NOT commit these files)
 Video: 358294065 paparazzi, 354299414 VHS camcorder, 352694508 VHS static, 2066973 wedding rings,
-352941225 counting cash, 349200246 courtroom, 359079536 scales of justice (351892015 gavel: unused).
-Audio: 192335 "Serious Dark Trap Hip Hop Beat" (Marlon Botelho), 355245332 whoosh, 355143924 impact.
+352941225 counting cash, 349200246 courtroom, 359079536 scales of justice, 347614819 signing papers,
+351657891 LA at night, 346863725 TV studio camera, 10927373 + 10933371 newborn feet,
+348380998 wedding, 10846225 couple in crisis, 354012438 phone at night (351892015 gavel: unused).
+Audio (v2): 189496 "Dark Action Scene Trap Hip Hop Beat" (Marlon Botelho), 47628 money count bills.
+v1 only, no longer used: 192335 music, 355245332 whoosh, 355143924 impact.
 
 ## Facts
 See the source list at the bottom of script.md. "$5M" is the *reported* 2007 Vivid settlement

@@ -1,882 +1,882 @@
 [
  {
   "w": "Ray",
-  "start": 0.089,
-  "end": 0.257
+  "start": 0.079,
+  "end": 0.258
  },
  {
   "w": "J",
-  "start": 0.257,
-  "end": 0.48
+  "start": 0.258,
+  "end": 0.506
  },
  {
   "w": "has",
-  "start": 0.491,
-  "end": 0.603
+  "start": 0.516,
+  "end": 0.635
  },
  {
   "w": "been",
-  "start": 0.603,
-  "end": 0.714
+  "start": 0.635,
+  "end": 0.734
  },
  {
   "w": "married",
-  "start": 0.714,
-  "end": 1.004
+  "start": 0.734,
+  "end": 0.982
  },
  {
   "w": "once",
-  "start": 1.004,
-  "end": 1.496
+  "start": 0.982,
+  "end": 1.409
  },
  {
   "w": "Four",
-  "start": 1.875,
-  "end": 1.931
+  "start": 1.736,
+  "end": 1.776
  },
  {
   "w": "divorce",
-  "start": 1.942,
-  "end": 2.377
+  "start": 1.776,
+  "end": 2.123
  },
  {
   "w": "filings",
-  "start": 2.388,
-  "end": 2.958
+  "start": 2.123,
+  "end": 2.659
  },
  {
   "w": "And",
-  "start": 3.304,
-  "end": 3.359
+  "start": 2.966,
+  "end": 3.016
  },
  {
   "w": "the",
-  "start": 3.359,
-  "end": 3.393
+  "start": 3.026,
+  "end": 3.065
  },
  {
   "w": "most",
-  "start": 3.393,
-  "end": 3.661
+  "start": 3.065,
+  "end": 3.323
  },
  {
   "w": "famous",
-  "start": 3.672,
-  "end": 4.029
+  "start": 3.333,
+  "end": 3.651
  },
  {
   "w": "woman",
-  "start": 4.029,
-  "end": 4.341
+  "start": 3.651,
+  "end": 3.929
  },
  {
   "w": "he",
-  "start": 4.509,
-  "end": 4.643
+  "start": 4.077,
+  "end": 4.196
  },
  {
   "w": "ever",
-  "start": 4.654,
-  "end": 4.888
+  "start": 4.196,
+  "end": 4.405
  },
  {
   "w": "dated",
-  "start": 4.888,
-  "end": 5.19
+  "start": 4.405,
+  "end": 4.653
  },
  {
   "w": "became",
-  "start": 5.19,
-  "end": 5.659
+  "start": 4.653,
+  "end": 5.069
  },
  {
   "w": "a",
-  "start": 5.804,
-  "end": 5.848
+  "start": 5.179,
+  "end": 5.228
  },
  {
   "w": "billionaire",
-  "start": 5.859,
-  "end": 6.507
+  "start": 5.238,
+  "end": 5.833
  },
  {
   "w": "It",
-  "start": 6.864,
-  "end": 6.908
+  "start": 6.151,
+  "end": 6.19
  },
  {
   "w": "starts",
-  "start": 6.909,
-  "end": 7.154
+  "start": 6.2,
+  "end": 6.409
  },
  {
   "w": "in",
-  "start": 7.154,
-  "end": 7.188
+  "start": 6.409,
+  "end": 6.448
  },
  {
   "w": "the",
-  "start": 7.188,
-  "end": 7.254
+  "start": 6.448,
+  "end": 6.518
  },
  {
   "w": "early",
-  "start": 7.266,
-  "end": 7.567
+  "start": 6.528,
+  "end": 6.776
  },
  {
   "w": "two-thousands",
-  "start": 7.567,
-  "end": 8.393
+  "start": 6.776,
+  "end": 7.48
  },
  {
   "w": "Ray",
-  "start": 8.761,
-  "end": 8.951
+  "start": 7.808,
+  "end": 7.976
  },
  {
   "w": "J",
-  "start": 8.951,
-  "end": 9.341
+  "start": 7.976,
+  "end": 8.353
  },
  {
   "w": "Brandy's",
-  "start": 9.565,
-  "end": 9.933
+  "start": 8.581,
+  "end": 8.899
  },
  {
   "w": "little",
-  "start": 9.933,
-  "end": 10.067
+  "start": 8.899,
+  "end": 9.028
  },
  {
   "w": "brother",
-  "start": 10.067,
-  "end": 10.413
+  "start": 9.038,
+  "end": 9.335
  },
  {
   "w": "is",
-  "start": 10.826,
-  "end": 10.915
+  "start": 9.702,
+  "end": 9.792
  },
  {
   "w": "dating",
-  "start": 10.926,
-  "end": 11.183
+  "start": 9.792,
+  "end": 10.02
  },
  {
   "w": "a",
-  "start": 11.183,
-  "end": 11.25
+  "start": 10.02,
+  "end": 10.079
  },
  {
   "w": "girl",
-  "start": 11.261,
-  "end": 11.641
+  "start": 10.089,
+  "end": 10.377
  },
  {
   "w": "nobody",
-  "start": 11.652,
-  "end": 12.054
+  "start": 10.377,
+  "end": 10.744
  },
  {
   "w": "knows",
-  "start": 12.054,
-  "end": 12.455
+  "start": 10.754,
+  "end": 11.052
  },
  {
   "w": "yet",
-  "start": 12.455,
-  "end": 12.79
+  "start": 11.052,
+  "end": 11.349
  },
  {
   "w": "Her",
-  "start": 13.147,
-  "end": 13.225
+  "start": 11.667,
+  "end": 11.736
  },
  {
   "w": "name",
-  "start": 13.237,
-  "end": 13.505
+  "start": 11.746,
+  "end": 11.984
  },
  {
   "w": "Kim",
-  "start": 13.862,
-  "end": 14.018
+  "start": 12.302,
+  "end": 12.431
  },
  {
   "w": "Kardashian",
-  "start": 14.029,
-  "end": 14.777
+  "start": 12.44,
+  "end": 13.115
  },
  {
   "w": "Twenty",
-  "start": 15.145,
-  "end": 15.435
+  "start": 13.433,
+  "end": 13.681
  },
  {
   "w": "oh",
-  "start": 15.446,
-  "end": 15.58
+  "start": 13.69,
+  "end": 13.819
  },
  {
   "w": "seven",
-  "start": 15.591,
-  "end": 15.982
+  "start": 13.829,
+  "end": 14.196
  },
  {
   "w": "A",
-  "start": 16.339,
-  "end": 16.373
+  "start": 14.514,
+  "end": 14.544
  },
  {
   "w": "tape",
-  "start": 16.384,
-  "end": 16.585
+  "start": 14.554,
+  "end": 14.722
  },
  {
   "w": "the",
-  "start": 16.585,
-  "end": 16.663
+  "start": 14.722,
+  "end": 14.792
  },
  {
   "w": "two",
-  "start": 16.674,
-  "end": 16.909
+  "start": 14.792,
+  "end": 14.99
  },
  {
   "w": "of",
-  "start": 16.909,
-  "end": 17.009
+  "start": 15.0,
+  "end": 15.079
  },
  {
   "w": "them",
-  "start": 17.02,
-  "end": 17.21
+  "start": 15.089,
+  "end": 15.218
  },
  {
   "w": "made",
-  "start": 17.366,
-  "end": 17.6
+  "start": 15.347,
+  "end": 15.575
  },
  {
   "w": "years",
-  "start": 17.6,
-  "end": 18.058
+  "start": 15.575,
+  "end": 16.012
  },
  {
   "w": "earlier",
-  "start": 18.181,
-  "end": 18.627
+  "start": 16.111,
+  "end": 16.498
  },
  {
   "w": "hits",
-  "start": 18.672,
-  "end": 18.895
+  "start": 16.508,
+  "end": 16.687
  },
  {
   "w": "the",
-  "start": 18.906,
-  "end": 18.984
+  "start": 16.696,
+  "end": 16.756
  },
  {
   "w": "internet",
-  "start": 18.984,
-  "end": 19.364
+  "start": 16.756,
+  "end": 17.113
  },
  {
   "w": "Vivid",
-  "start": 19.721,
-  "end": 19.911
+  "start": 17.44,
+  "end": 17.639
  },
  {
   "w": "Entertainment",
-  "start": 19.911,
-  "end": 20.536
+  "start": 17.639,
+  "end": 18.184
  },
  {
   "w": "puts",
-  "start": 20.547,
-  "end": 20.781
+  "start": 18.254,
+  "end": 18.452
  },
  {
   "w": "it",
-  "start": 20.781,
-  "end": 20.837
+  "start": 18.452,
+  "end": 18.502
  },
  {
   "w": "out",
-  "start": 20.848,
-  "end": 21.161
+  "start": 18.502,
+  "end": 18.76
  },
  {
   "w": "Kim",
-  "start": 21.518,
-  "end": 21.696
+  "start": 19.087,
+  "end": 19.236
  },
  {
   "w": "sues",
-  "start": 21.708,
-  "end": 22.199
+  "start": 19.246,
+  "end": 19.692
  },
  {
   "w": "Reports",
-  "start": 22.567,
-  "end": 23.047
+  "start": 20.02,
+  "end": 20.327
  },
  {
   "w": "say",
-  "start": 23.214,
-  "end": 23.616
+  "start": 20.327,
+  "end": 20.556
  },
  {
   "w": "she",
-  "start": 23.784,
-  "end": 23.973
+  "start": 20.565,
+  "end": 20.734
  },
  {
   "w": "settled",
-  "start": 23.973,
-  "end": 24.397
+  "start": 20.734,
+  "end": 21.081
  },
  {
   "w": "for",
-  "start": 24.576,
-  "end": 24.71
+  "start": 21.091,
+  "end": 21.21
  },
  {
   "w": "five",
-  "start": 24.71,
-  "end": 25.279
+  "start": 21.22,
+  "end": 21.667
  },
  {
   "w": "million",
-  "start": 25.29,
-  "end": 25.603
+  "start": 21.677,
+  "end": 21.964
  },
  {
   "w": "dollars",
-  "start": 25.603,
-  "end": 26.116
+  "start": 21.964,
+  "end": 22.431
  },
  {
   "w": "Ray",
-  "start": 26.473,
-  "end": 26.629
+  "start": 22.748,
+  "end": 22.867
  },
  {
   "w": "J",
-  "start": 26.629,
-  "end": 26.864
+  "start": 22.867,
+  "end": 23.095
  },
  {
   "w": "says",
-  "start": 26.875,
-  "end": 27.21
+  "start": 23.105,
+  "end": 23.492
  },
  {
   "w": "that's",
-  "start": 27.21,
-  "end": 27.333
+  "start": 23.492,
+  "end": 23.611
  },
  {
   "w": "a",
-  "start": 27.344,
-  "end": 27.388
+  "start": 23.611,
+  "end": 23.651
  },
  {
   "w": "lie",
-  "start": 27.4,
-  "end": 27.757
+  "start": 23.651,
+  "end": 23.948
  },
  {
   "w": "Sixteen",
-  "start": 28.125,
-  "end": 28.538
+  "start": 24.266,
+  "end": 24.653
  },
  {
   "w": "years",
-  "start": 28.538,
-  "end": 28.75
+  "start": 24.653,
+  "end": 24.851
  },
  {
   "w": "later",
-  "start": 28.75,
-  "end": 29.074
+  "start": 24.851,
+  "end": 25.149
  },
  {
   "w": "they're",
-  "start": 29.241,
-  "end": 29.375
+  "start": 25.308,
+  "end": 25.436
  },
  {
   "w": "still",
-  "start": 29.375,
-  "end": 29.688
+  "start": 25.436,
+  "end": 25.714
  },
  {
   "w": "fighting",
-  "start": 29.699,
-  "end": 30.112
+  "start": 25.714,
+  "end": 26.061
  },
  {
   "w": "In",
-  "start": 30.48,
-  "end": 30.547
+  "start": 26.369,
+  "end": 26.429
  },
  {
   "w": "twenty",
-  "start": 30.547,
-  "end": 30.759
+  "start": 26.439,
+  "end": 26.637
  },
  {
   "w": "twenty-three",
-  "start": 30.77,
-  "end": 31.328
+  "start": 26.637,
+  "end": 27.153
  },
  {
   "w": "Ray",
-  "start": 31.775,
-  "end": 32.009
+  "start": 27.5,
+  "end": 27.689
  },
  {
   "w": "J",
-  "start": 32.009,
-  "end": 32.344
+  "start": 27.698,
+  "end": 27.996
  },
  {
   "w": "says",
-  "start": 32.355,
-  "end": 32.567
+  "start": 28.006,
+  "end": 28.224
  },
  {
   "w": "the",
-  "start": 32.567,
-  "end": 32.645
+  "start": 28.234,
+  "end": 28.304
  },
  {
   "w": "Kardashians",
-  "start": 32.645,
-  "end": 33.359
+  "start": 28.304,
+  "end": 28.948
  },
  {
   "w": "agreed",
-  "start": 33.359,
-  "end": 33.772
+  "start": 28.948,
+  "end": 29.325
  },
  {
   "w": "to",
-  "start": 33.906,
-  "end": 34.018
+  "start": 29.415,
+  "end": 29.524
  },
  {
   "w": "a",
-  "start": 34.018,
-  "end": 34.074
+  "start": 29.524,
+  "end": 29.583
  },
  {
   "w": "six",
-  "start": 34.074,
-  "end": 34.42
+  "start": 29.583,
+  "end": 29.871
  },
  {
   "w": "million",
-  "start": 34.42,
-  "end": 34.833
+  "start": 29.881,
+  "end": 30.218
  },
  {
   "w": "dollar",
-  "start": 34.844,
-  "end": 35.089
+  "start": 30.228,
+  "end": 30.466
  },
  {
   "w": "deal",
-  "start": 35.089,
-  "end": 35.424
+  "start": 30.466,
+  "end": 30.754
  },
  {
   "w": "Now",
-  "start": 35.77,
-  "end": 35.904
+  "start": 31.071,
+  "end": 31.23
  },
  {
   "w": "that",
-  "start": 35.915,
-  "end": 36.116
+  "start": 31.24,
+  "end": 31.438
  },
  {
   "w": "deal",
-  "start": 36.116,
-  "end": 36.362
+  "start": 31.448,
+  "end": 31.637
  },
  {
   "w": "is",
-  "start": 36.362,
-  "end": 36.451
+  "start": 31.647,
+  "end": 31.726
  },
  {
   "w": "in",
-  "start": 36.451,
-  "end": 36.507
+  "start": 31.726,
+  "end": 31.786
  },
  {
   "w": "court",
-  "start": 36.507,
-  "end": 36.719
+  "start": 31.796,
+  "end": 32.004
  },
  {
   "w": "too",
-  "start": 36.719,
-  "end": 37.02
+  "start": 32.004,
+  "end": 32.282
  },
  {
   "w": "But",
-  "start": 37.4,
-  "end": 37.455
+  "start": 32.599,
+  "end": 32.649
  },
  {
   "w": "the",
-  "start": 37.455,
-  "end": 37.511
+  "start": 32.649,
+  "end": 32.708
  },
  {
   "w": "real",
-  "start": 37.511,
-  "end": 37.801
+  "start": 32.718,
+  "end": 33.016
  },
  {
   "w": "chaos",
-  "start": 37.812,
-  "end": 38.482
+  "start": 33.016,
+  "end": 33.601
  },
  {
   "w": "His",
-  "start": 38.85,
-  "end": 38.951
+  "start": 33.929,
+  "end": 34.018
  },
  {
   "w": "marriage",
-  "start": 38.951,
-  "end": 39.498
+  "start": 34.028,
+  "end": 34.514
  },
  {
   "w": "Twenty",
-  "start": 39.866,
-  "end": 40.1
+  "start": 34.831,
+  "end": 35.02
  },
  {
   "w": "fourteen",
-  "start": 40.112,
-  "end": 40.703
+  "start": 35.03,
+  "end": 35.536
  },
  {
   "w": "Love",
-  "start": 41.06,
-  "end": 41.306
+  "start": 35.863,
+  "end": 36.101
  },
  {
   "w": "and",
-  "start": 41.417,
-  "end": 41.484
+  "start": 36.191,
+  "end": 36.25
  },
  {
   "w": "Hip",
-  "start": 41.484,
-  "end": 41.652
+  "start": 36.25,
+  "end": 36.419
  },
  {
   "w": "Hop",
-  "start": 41.652,
-  "end": 41.908
+  "start": 36.419,
+  "end": 36.637
  },
  {
   "w": "Hollywood",
-  "start": 41.908,
-  "end": 42.355
+  "start": 36.647,
+  "end": 37.044
  },
  {
   "w": "He",
-  "start": 42.723,
-  "end": 42.779
+  "start": 37.381,
+  "end": 37.44
  },
  {
   "w": "meets",
-  "start": 42.779,
-  "end": 42.958
+  "start": 37.441,
+  "end": 37.599
  },
  {
   "w": "Princess",
-  "start": 42.958,
-  "end": 43.437
+  "start": 37.599,
+  "end": 38.006
  },
  {
   "w": "Love",
-  "start": 43.438,
-  "end": 43.795
+  "start": 38.006,
+  "end": 38.333
  },
  {
   "w": "Twenty",
-  "start": 44.152,
-  "end": 44.364
+  "start": 38.661,
+  "end": 38.869
  },
  {
   "w": "sixteen",
-  "start": 44.364,
-  "end": 44.944
+  "start": 38.879,
+  "end": 39.415
  },
  {
   "w": "they",
-  "start": 45.112,
-  "end": 45.212
+  "start": 39.603,
+  "end": 39.683
  },
  {
   "w": "get",
-  "start": 45.212,
-  "end": 45.357
+  "start": 39.683,
+  "end": 39.811
  },
  {
   "w": "married",
-  "start": 45.357,
-  "end": 45.781
+  "start": 39.812,
+  "end": 40.198
  },
  {
   "w": "Then",
-  "start": 46.15,
-  "end": 46.25
+  "start": 40.526,
+  "end": 40.615
  },
  {
   "w": "a",
-  "start": 46.25,
-  "end": 46.317
+  "start": 40.615,
+  "end": 40.665
  },
  {
   "w": "daughter",
-  "start": 46.328,
-  "end": 46.73
+  "start": 40.665,
+  "end": 41.022
  },
  {
   "w": "Melody",
-  "start": 47.098,
-  "end": 47.511
+  "start": 41.359,
+  "end": 41.736
  },
  {
   "w": "Then",
-  "start": 47.879,
-  "end": 48.025
+  "start": 42.073,
+  "end": 42.163
  },
  {
   "w": "a",
-  "start": 48.025,
-  "end": 48.058
+  "start": 42.163,
+  "end": 42.202
  },
  {
   "w": "son",
-  "start": 48.058,
-  "end": 48.471
+  "start": 42.212,
+  "end": 42.589
  },
  {
   "w": "Epik",
-  "start": 48.728,
-  "end": 49.062
+  "start": 42.788,
+  "end": 43.095
  },
  {
   "w": "Then",
-  "start": 49.408,
-  "end": 49.654
+  "start": 43.413,
+  "end": 43.651
  },
  {
   "w": "twenty",
-  "start": 49.788,
-  "end": 50.022
+  "start": 43.77,
+  "end": 44.008
  },
  {
   "w": "twenty",
-  "start": 50.022,
-  "end": 50.379
+  "start": 44.008,
+  "end": 44.325
  },
  {
   "w": "Divorce",
-  "start": 50.748,
-  "end": 51.083
+  "start": 44.653,
+  "end": 45.079
  },
  {
   "w": "filing",
-  "start": 51.094,
-  "end": 51.484
+  "start": 45.188,
+  "end": 45.536
  },
  {
   "w": "number",
-  "start": 51.484,
-  "end": 51.663
+  "start": 45.546,
+  "end": 45.704
  },
  {
   "w": "one",
-  "start": 51.663,
-  "end": 51.92
+  "start": 45.714,
+  "end": 45.913
  },
  {
   "w": "Called",
-  "start": 52.266,
-  "end": 52.455
+  "start": 46.24,
+  "end": 46.399
  },
  {
   "w": "off",
-  "start": 52.455,
-  "end": 52.801
+  "start": 46.399,
+  "end": 46.696
  },
  {
   "w": "Filed",
-  "start": 53.203,
-  "end": 53.415
+  "start": 47.063,
+  "end": 47.242
  },
  {
   "w": "again",
-  "start": 53.426,
-  "end": 53.739
+  "start": 47.242,
+  "end": 47.51
  },
  {
   "w": "Called",
-  "start": 54.074,
-  "end": 54.263
+  "start": 47.817,
+  "end": 47.986
  },
  {
   "w": "off",
-  "start": 54.263,
-  "end": 54.621
+  "start": 47.986,
+  "end": 48.294
  },
  {
   "w": "Filed",
-  "start": 55.011,
-  "end": 55.223
+  "start": 48.661,
+  "end": 48.849
  },
  {
   "w": "again",
-  "start": 55.223,
-  "end": 55.502
+  "start": 48.849,
+  "end": 49.117
  },
  {
   "w": "February",
-  "start": 55.949,
-  "end": 56.562
+  "start": 49.514,
+  "end": 50.099
  },
  {
   "w": "twenty",
-  "start": 56.685,
-  "end": 56.908
+  "start": 50.278,
+  "end": 50.486
  },
  {
   "w": "twenty-four",
-  "start": 56.908,
-  "end": 57.522
+  "start": 50.486,
+  "end": 51.012
  },
  {
   "w": "Filing",
-  "start": 57.946,
-  "end": 58.203
+  "start": 51.379,
+  "end": 51.617
  },
  {
   "w": "number",
-  "start": 58.214,
-  "end": 58.382
+  "start": 51.617,
+  "end": 51.776
  },
  {
   "w": "four",
-  "start": 58.382,
-  "end": 58.739
+  "start": 51.776,
+  "end": 52.073
  },
  {
   "w": "So",
-  "start": 59.118,
-  "end": 59.252
+  "start": 52.391,
+  "end": 52.51
  },
  {
   "w": "how",
-  "start": 59.252,
-  "end": 59.33
+  "start": 52.51,
+  "end": 52.589
  },
  {
   "w": "did",
-  "start": 59.33,
-  "end": 59.442
+  "start": 52.589,
+  "end": 52.698
  },
  {
   "w": "Ray",
-  "start": 59.442,
-  "end": 59.598
+  "start": 52.698,
+  "end": 52.877
  },
  {
   "w": "J",
-  "start": 59.598,
-  "end": 59.955
+  "start": 52.887,
+  "end": 53.234
  },
  {
   "w": "go",
-  "start": 60.089,
-  "end": 60.413
+  "start": 53.403,
+  "end": 53.611
  },
  {
   "w": "from",
-  "start": 60.424,
-  "end": 60.591
+  "start": 53.611,
+  "end": 53.77
  },
  {
   "w": "Kim",
-  "start": 60.592,
-  "end": 60.859
+  "start": 53.77,
+  "end": 53.978
  },
  {
   "w": "K",
-  "start": 60.871,
-  "end": 61.183
+  "start": 53.978,
+  "end": 54.256
  },
  {
   "w": "to",
-  "start": 61.339,
-  "end": 61.451
+  "start": 54.435,
+  "end": 54.534
  },
  {
   "w": "four",
-  "start": 61.462,
-  "end": 61.741
+  "start": 54.544,
+  "end": 54.802
  },
  {
   "w": "divorce",
-  "start": 61.752,
-  "end": 62.065
+  "start": 54.802,
+  "end": 55.089
  },
  {
   "w": "filings",
-  "start": 62.065,
-  "end": 62.645
+  "start": 55.089,
+  "end": 55.595
  },
  {
   "w": "Let's",
-  "start": 63.002,
-  "end": 63.092
+  "start": 55.923,
+  "end": 56.022
  },
  {
   "w": "go",
-  "start": 63.103,
-  "end": 63.214
+  "start": 56.022,
+  "end": 56.121
  },
  {
   "w": "back",
-  "start": 63.214,
-  "end": 63.437
+  "start": 56.121,
+  "end": 56.339
  },
  {
   "w": "to",
-  "start": 63.438,
-  "end": 63.493
+  "start": 56.339,
+  "end": 56.389
  },
  {
   "w": "the",
-  "start": 63.493,
-  "end": 63.56
+  "start": 56.389,
+  "end": 56.448
  },
  {
   "w": "beginning",
-  "start": 63.571,
-  "end": 63.973
+  "start": 56.458,
+  "end": 56.815
  }
 ]
