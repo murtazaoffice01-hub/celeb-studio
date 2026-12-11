@@ -1,0 +1,52 @@
+{
+  "competitors": [
+    {"name": "SLOAN", "handle": "@SLOANHOOKS", "channel_id": "UCfrIwdYuCKe33oq5sLBLanw"},
+    {"name": "Ryan Neptune", "handle": "@Ryan.Neptune", "channel_id": "UC6rq-P_UADxgNNU3kLOFkZg"}
+  ],
+  "watch_channels": [
+    {"name": "Top Art Legends", "handle": "@TopArtLegends", "channel_id": "UCXXzHXz_QhGGl-kXLAVfkYg"},
+    {"name": "Dating History", "handle": "@datinghistory", "channel_id": "UCU1huz3Krye5BCpLjSJG8YQ"}
+  ],
+  "google_news_queries": [
+    "rapper girlfriend",
+    "rapper baby mama",
+    "rapper split",
+    "rapper ex girlfriend",
+    "singer breakup",
+    "actor divorce",
+    "actor girlfriend age gap",
+    "celebrity cheating scandal",
+    "celebrity custody battle",
+    "celebrity secret child",
+    "celebrity ex speaks out",
+    "celebrity engaged",
+    "celebrity paternity",
+    "celebrity restraining order ex",
+    "hip hop relationship drama"
+  ],
+  "rss_feeds": [
+    {"name": "TMZ", "url": "https://www.tmz.com/rss.xml"},
+    {"name": "Page Six", "url": "https://pagesix.com/feed/"},
+    {"name": "E! News", "url": "https://www.eonline.com/syndication/feeds/rssfeeds/topstories.xml"},
+    {"name": "Us Weekly", "url": "https://www.usmagazine.com/feed/"},
+    {"name": "Just Jared", "url": "https://www.justjared.com/feed/"},
+    {"name": "XXL", "url": "https://www.xxlmag.com/feed/"},
+    {"name": "Bossip", "url": "https://bossip.com/feed/"},
+    {"name": "Baller Alert", "url": "https://balleralert.com/feed/"},
+    {"name": "AllHipHop", "url": "https://allhiphop.com/feed/"},
+    {"name": "The Jasmine Brand", "url": "https://thejasminebrand.com/feed/"},
+    {"name": "Hollywood Life", "url": "https://hollywoodlife.com/feed/"},
+    {"name": "Vibe", "url": "https://www.vibe.com/feed/"},
+    {"name": "The Source", "url": "https://thesource.com/feed/"},
+    {"name": "Google Trends US", "url": "https://trends.google.com/trending/rss?geo=US"}
+  ],
+  "subreddits": [
+    "popculturechat",
+    "Fauxmoi",
+    "Deuxmoi",
+    "hiphopheads",
+    "BlackPeopleTwitter",
+    "entertainment",
+    "celebrities"
+  ]
+}

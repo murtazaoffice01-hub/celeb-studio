@@ -1,0 +1,92 @@
+"""Free voiceover (Microsoft Edge neural voices via edge-tts) + matching .srt captions.
+
+Reads projects/<slug>/script.md, keeps only the narration (drops markdown headings, lines
+starting with '>' and anything in [square brackets], which are editor notes), and writes:
+
+    projects/<slug>/out/voiceover.mp3
+    projects/<slug>/out/voiceover.srt
+
+Usage:
+    python tools/voiceover.py <slug>
+    python tools/voiceover.py <slug> --voice en-US-GuyNeural --rate +5%
+    python tools/voiceover.py --list            # show English voices
+
+Good documentary voices: en-US-AndrewMultilingualNeural (default), en-US-GuyNeural,
+en-US-ChristopherNeural, en-US-BrianMultilingualNeural, en-GB-RyanNeural.
+"""
+from __future__ import annotations
+
+import argparse
+import asyncio
+import re
+import sys
+from pathlib import Path
+
+try:
+    import edge_tts
+except ImportError:
+    sys.exit("edge-tts missing. Run: python tools/check_setup.py")
+
+ROOT = Path(__file__).resolve().parent.parent
+
+
+def narration(md: str) -> str:
+    keep = []
+    for line in md.splitlines():
+        s = line.strip()
+        if not s or s.startswith(("#", ">", "|", "---")):
+            continue
+        s = re.sub(r"\[[^\]]*\]", "", s)            # editor notes
+        s = re.sub(r"[*_`]", "", s)                  # markdown emphasis
+        s = re.sub(r"\(\s*https?://[^)]*\)", "", s)  # inline links
+        if s.strip():
+            keep.append(s.strip())
+    return "\n".join(keep)
+
+
+async def list_voices() -> None:
+    for v in await edge_tts.list_voices():
+        if v["Locale"].startswith("en-"):
+            print(f"{v['ShortName']:40} {v['Gender']}")
+
+
+async def speak(text: str, voice: str, rate: str, mp3: Path, srt: Path) -> None:
+    com = edge_tts.Communicate(text, voice, rate=rate)
+    sub = edge_tts.SubMaker()
+    with mp3.open("wb") as f:
+        async for chunk in com.stream():
+            if chunk["type"] == "audio":
+                f.write(chunk["data"])
+            elif chunk["type"] in ("WordBoundary", "SentenceBoundary"):
+                sub.feed(chunk)
+    srt.write_text(sub.get_srt(), encoding="utf-8")
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("slug", nargs="?")
+    ap.add_argument("--voice", default="en-US-AndrewMultilingualNeural")
+    ap.add_argument("--rate", default="+0%")
+    ap.add_argument("--list", action="store_true")
+    a = ap.parse_args()
+    if a.list:
+        asyncio.run(list_voices())
+        return 0
+    if not a.slug:
+        ap.error("give a project slug, e.g. python tools/voiceover.py drake-list")
+    proj = ROOT / "projects" / a.slug
+    script = proj / "script.md"
+    if not script.exists():
+        sys.exit(f"not found: {script}")
+    text = narration(script.read_text(encoding="utf-8"))
+    out = proj / "out"
+    out.mkdir(parents=True, exist_ok=True)
+    words = len(text.split())
+    print(f"{words} words ≈ {words / 150:.1f} min at 150 wpm. Voice: {a.voice}")
+    asyncio.run(speak(text, a.voice, a.rate, out / "voiceover.mp3", out / "voiceover.srt"))
+    print(f"wrote {out / 'voiceover.mp3'} and voiceover.srt")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
