@@ -1,0 +1,16 @@
+{"out": "assets/gfx",
+ "quotes": [
+   {"id": "ig", "text": "My husband has been having an affair. I have been fed lie after lie for months.", "by": "Hila Klein · Instagram · October 22, 2026", "bg": "../ethan-hila-klein/assets/cards/et_selfie.jpg", "size": 70},
+   {"id": "nightmare", "text": "Living a nightmare I can't wake up from.", "by": "Hila Klein · Instagram · October 22, 2026", "bg": "../ethan-hila-klein/assets/cards/et_park.jpg", "size": 82, "rot": 1.2},
+   {"id": "crew", "text": "We're disgusted by Ethan's actions... We all deserved better: Hila, us, and you.", "by": "The H3 crew · statement · October 23, 2026", "bg": "../ethan-hila-klein/assets/cards/et_streamys.jpg", "size": 66},
+   {"id": "theylike", "text": "They didn't give us money because they like us.", "by": "Ethan Klein on the fair use fundraiser · 2016", "bg": "../ethan-hila-klein/assets/cards/et_park.jpg", "size": 76, "rot": 1.4},
+   {"id": "fault", "text": "The affair was entirely my fault. I am sorry for the pain I've caused.", "by": "Ethan Klein · Instagram · November 24, 2026", "bg": "../ethan-hila-klein/assets/cards/et_night.jpg", "size": 70},
+   {"id": "excited", "text": "Never been this excited about anything.", "by": "Ethan Klein on Teddy Fresh · July 2017", "bg": "../ethan-hila-klein/assets/cards/et_dog.jpg", "size": 80, "rot": 1.2}
+ ],
+ "titles": [
+   {"id": "main", "text": "ETHAN & HILA KLEIN", "sub": "THE FULL STORY · IN ORDER · WITH RECEIPTS", "bg": "../ethan-hila-klein/assets/cards/met_selfie.jpg"},
+   {"id": "case", "text": "DIVORCE FILED", "sub": "LA SUPERIOR COURT · CASE 26STFL09971 · FILED NOV 2, 2026", "bg": "../ethan-hila-klein/assets/cards/et_divorce.jpg", "size": 110},
+   {"id": "sep", "text": "OCTOBER 13, 2026", "sub": "DATE OF SEPARATION · PER THE DIVORCE FILING", "bg": "../ethan-hila-klein/assets/cards/wed_silhouette.jpg", "size": 110},
+   {"id": "fund", "text": "$130,000+ IN 3 DAYS", "sub": "FAIR USE FUNDRAISER · STARTED BY PHILIP DEFRANCO · 2016", "bg": "../ethan-hila-klein/assets/cards/et_park.jpg", "size": 100}
+ ]
+}

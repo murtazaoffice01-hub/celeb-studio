@@ -1,0 +1,545 @@
+[
+ {
+  "i": 0,
+  "kind": "sb",
+  "who": "Hila Klein",
+  "src": "assets/v2/V97H7LFUArI.mp4",
+  "src_start": 2.85,
+  "start": 0.0,
+  "end": 19.422
+ },
+ {
+  "i": 1,
+  "kind": "say",
+  "start": 19.772,
+  "end": 31.052
+ },
+ {
+  "i": 2,
+  "kind": "sb",
+  "who": "Ethan Klein",
+  "src": "assets/v2/2pBmLSEHBlw.mp4",
+  "src_start": 1929.15,
+  "start": 31.522,
+  "end": 39.344
+ },
+ {
+  "i": 3,
+  "kind": "say",
+  "start": 39.694,
+  "end": 45.958
+ },
+ {
+  "i": 4,
+  "kind": "sb",
+  "who": "Ethan Klein",
+  "src": "assets/v2/Ec1syKOdlwo.mp4",
+  "src_start": 618.05,
+  "start": 46.428,
+  "end": 53.7
+ },
+ {
+  "i": 5,
+  "kind": "say",
+  "start": 54.05,
+  "end": 65.522
+ },
+ {
+  "i": 6,
+  "kind": "say",
+  "start": 65.642,
+  "end": 70.514
+ },
+ {
+  "i": 7,
+  "kind": "say",
+  "start": 70.634,
+  "end": 87.578
+ },
+ {
+  "i": 8,
+  "kind": "say",
+  "start": 87.698,
+  "end": 91.01
+ },
+ {
+  "i": 9,
+  "kind": "sb",
+  "who": "Hila Klein",
+  "src": "assets/v2/Ec1syKOdlwo.mp4",
+  "src_start": 189.1,
+  "start": 91.48,
+  "end": 98.802
+ },
+ {
+  "i": 10,
+  "kind": "say",
+  "start": 99.152,
+  "end": 104.48
+ },
+ {
+  "i": 11,
+  "kind": "sb",
+  "who": "Ethan Klein",
+  "src": "assets/v2/Ec1syKOdlwo.mp4",
+  "src_start": 460.7,
+  "start": 104.95,
+  "end": 116.222
+ },
+ {
+  "i": 12,
+  "kind": "say",
+  "start": 116.572,
+  "end": 126.748
+ },
+ {
+  "i": 13,
+  "kind": "sb",
+  "who": "Ethan Klein",
+  "src": "assets/v2/Ec1syKOdlwo.mp4",
+  "src_start": 42.6,
+  "start": 127.218,
+  "end": 133.24
+ },
+ {
+  "i": 14,
+  "kind": "say",
+  "start": 133.59,
+  "end": 142.326
+ },
+ {
+  "i": 15,
+  "kind": "sb",
+  "who": "Hila Klein",
+  "src": "assets/v2/Ec1syKOdlwo.mp4",
+  "src_start": 806.2,
+  "start": 142.796,
+  "end": 151.468
+ },
+ {
+  "i": 16,
+  "kind": "say",
+  "start": 151.818,
+  "end": 164.298
+ },
+ {
+  "i": 17,
+  "kind": "say",
+  "start": 164.418,
+  "end": 180.81
+ },
+ {
+  "i": 18,
+  "kind": "say",
+  "start": 180.93,
+  "end": 183.21
+ },
+ {
+  "i": 19,
+  "kind": "sb",
+  "who": "Hila Klein",
+  "src": "assets/v2/DKpAI_7OMy4.mp4",
+  "src_start": 74.4,
+  "start": 183.68,
+  "end": 189.752
+ },
+ {
+  "i": 20,
+  "kind": "say",
+  "start": 190.102,
+  "end": 209.134
+ },
+ {
+  "i": 21,
+  "kind": "say",
+  "start": 209.254,
+  "end": 217.582
+ },
+ {
+  "i": 22,
+  "kind": "sb",
+  "who": "Ethan Klein",
+  "src": "assets/v2/EaJn5wJGr6w.mp4",
+  "src_start": 53.55,
+  "start": 218.052,
+  "end": 221.024
+ },
+ {
+  "i": 23,
+  "kind": "say",
+  "start": 221.374,
+  "end": 236.446
+ },
+ {
+  "i": 24,
+  "kind": "sb",
+  "who": "Ethan Klein",
+  "src": "assets/v2/fEGVOysbC8w.mp4",
+  "src_start": 0.3,
+  "start": 236.916,
+  "end": 244.388
+ },
+ {
+  "i": 25,
+  "kind": "say",
+  "start": 244.738,
+  "end": 251.098
+ },
+ {
+  "i": 26,
+  "kind": "sb",
+  "who": "Ethan Klein",
+  "src": "assets/v2/fEGVOysbC8w.mp4",
+  "src_start": 115.2,
+  "start": 251.568,
+  "end": 260.29
+ },
+ {
+  "i": 27,
+  "kind": "say",
+  "start": 260.64,
+  "end": 280.632
+ },
+ {
+  "i": 28,
+  "kind": "say",
+  "start": 280.752,
+  "end": 295.896
+ },
+ {
+  "i": 29,
+  "kind": "say",
+  "start": 296.016,
+  "end": 312.624
+ },
+ {
+  "i": 30,
+  "kind": "sb",
+  "who": "Ethan Klein",
+  "src": "assets/v2/9eN0CIyF2ok.mp4",
+  "src_start": 21.0,
+  "start": 313.094,
+  "end": 327.367
+ },
+ {
+  "i": 31,
+  "kind": "say",
+  "start": 327.717,
+  "end": 334.341
+ },
+ {
+  "i": 32,
+  "kind": "say",
+  "start": 334.461,
+  "end": 350.277
+ },
+ {
+  "i": 33,
+  "kind": "say",
+  "start": 350.397,
+  "end": 363.645
+ },
+ {
+  "i": 34,
+  "kind": "sb",
+  "who": "Hila Klein",
+  "src": "assets/v2/y7mGWz-RfpY.mp4",
+  "src_start": 1.6,
+  "start": 364.115,
+  "end": 370.687
+ },
+ {
+  "i": 35,
+  "kind": "say",
+  "start": 371.037,
+  "end": 383.565
+ },
+ {
+  "i": 36,
+  "kind": "say",
+  "start": 383.685,
+  "end": 391.269
+ },
+ {
+  "i": 37,
+  "kind": "sb",
+  "who": "Ethan Klein",
+  "src": "assets/v2/EtgxTKuN018.mp4",
+  "src_start": 248.75,
+  "start": 391.739,
+  "end": 397.761
+ },
+ {
+  "i": 38,
+  "kind": "say",
+  "start": 398.111,
+  "end": 405.839
+ },
+ {
+  "i": 39,
+  "kind": "sb",
+  "who": "Ethan Klein",
+  "src": "assets/v2/PCJSDkCH9fs.mp4",
+  "src_start": 88.9,
+  "start": 406.309,
+  "end": 412.131
+ },
+ {
+  "i": 40,
+  "kind": "say",
+  "start": 412.481,
+  "end": 434.945
+ },
+ {
+  "i": 41,
+  "kind": "say",
+  "start": 435.065,
+  "end": 444.545
+ },
+ {
+  "i": 42,
+  "kind": "sb",
+  "who": "Ethan Klein",
+  "src": "assets/v2/PWrDg8cLYgQ.mp4",
+  "src_start": 3.55,
+  "start": 445.015,
+  "end": 449.937
+ },
+ {
+  "i": 43,
+  "kind": "say",
+  "start": 450.287,
+  "end": 461.159
+ },
+ {
+  "i": 44,
+  "kind": "say",
+  "start": 461.279,
+  "end": 476.543
+ },
+ {
+  "i": 45,
+  "kind": "sb",
+  "who": "Hila Klein",
+  "src": "assets/v2/V97H7LFUArI.mp4",
+  "src_start": 397.25,
+  "start": 477.013,
+  "end": 487.085
+ },
+ {
+  "i": 46,
+  "kind": "say",
+  "start": 487.435,
+  "end": 492.547
+ },
+ {
+  "i": 47,
+  "kind": "sb",
+  "who": "Hila Klein",
+  "src": "assets/v2/V97H7LFUArI.mp4",
+  "src_start": 433.05,
+  "start": 493.017,
+  "end": 504.789
+ },
+ {
+  "i": 48,
+  "kind": "say",
+  "start": 505.139,
+  "end": 516.155
+ },
+ {
+  "i": 49,
+  "kind": "sb",
+  "who": "Hila Klein",
+  "src": "assets/v2/V97H7LFUArI.mp4",
+  "src_start": 524.7,
+  "start": 516.625,
+  "end": 522.197
+ },
+ {
+  "i": 50,
+  "kind": "say",
+  "start": 522.547,
+  "end": 535.747
+ },
+ {
+  "i": 51,
+  "kind": "say",
+  "start": 535.867,
+  "end": 543.883
+ },
+ {
+  "i": 52,
+  "kind": "say",
+  "start": 544.003,
+  "end": 562.147
+ },
+ {
+  "i": 53,
+  "kind": "say",
+  "start": 562.267,
+  "end": 578.995
+ },
+ {
+  "i": 54,
+  "kind": "say",
+  "start": 579.115,
+  "end": 602.779
+ },
+ {
+  "i": 55,
+  "kind": "say",
+  "start": 602.899,
+  "end": 622.195
+ },
+ {
+  "i": 56,
+  "kind": "say",
+  "start": 622.315,
+  "end": 629.539
+ },
+ {
+  "i": 57,
+  "kind": "sb",
+  "who": "Hila Klein",
+  "src": "assets/v2/V97H7LFUArI.mp4",
+  "src_start": 25.25,
+  "start": 630.009,
+  "end": 631.981
+ },
+ {
+  "i": 58,
+  "kind": "sb",
+  "who": "Hila Klein",
+  "src": "assets/v2/V97H7LFUArI.mp4",
+  "src_start": 32.95,
+  "start": 632.681,
+  "end": 640.353
+ },
+ {
+  "i": 59,
+  "kind": "sb",
+  "who": "Hila Klein",
+  "src": "assets/v2/V97H7LFUArI.mp4",
+  "src_start": 40.65,
+  "start": 641.053,
+  "end": 654.375
+ },
+ {
+  "i": 60,
+  "kind": "sb",
+  "who": "Hila Klein",
+  "src": "assets/v2/V97H7LFUArI.mp4",
+  "src_start": 68.05,
+  "start": 655.075,
+  "end": 656.847
+ },
+ {
+  "i": 61,
+  "kind": "sb",
+  "who": "Hila Klein",
+  "src": "assets/v2/V97H7LFUArI.mp4",
+  "src_start": 1552.55,
+  "start": 657.547,
+  "end": 662.519
+ },
+ {
+  "i": 62,
+  "kind": "say",
+  "start": 662.869,
+  "end": 689.269
+ },
+ {
+  "i": 63,
+  "kind": "say",
+  "start": 689.389,
+  "end": 700.117
+ },
+ {
+  "i": 64,
+  "kind": "sb",
+  "who": "Ethan Klein",
+  "src": "assets/v2/2pBmLSEHBlw.mp4",
+  "src_start": 1011.28,
+  "start": 700.587,
+  "end": 702.129
+ },
+ {
+  "i": 65,
+  "kind": "say",
+  "start": 702.479,
+  "end": 713.879
+ },
+ {
+  "i": 66,
+  "kind": "sb",
+  "who": "Ethan Klein",
+  "src": "assets/v2/2pBmLSEHBlw.mp4",
+  "src_start": 1773.4,
+  "start": 714.349,
+  "end": 733.171
+ },
+ {
+  "i": 67,
+  "kind": "say",
+  "start": 733.521,
+  "end": 735.825
+ },
+ {
+  "i": 68,
+  "kind": "sb",
+  "who": "Ethan Klein",
+  "src": "assets/v2/2pBmLSEHBlw.mp4",
+  "src_start": 1996.25,
+  "start": 736.295,
+  "end": 745.067
+ },
+ {
+  "i": 69,
+  "kind": "say",
+  "start": 745.417,
+  "end": 762.721
+ },
+ {
+  "i": 70,
+  "kind": "say",
+  "start": 762.841,
+  "end": 785.233
+ },
+ {
+  "i": 71,
+  "kind": "say",
+  "start": 785.353,
+  "end": 792.457
+ },
+ {
+  "i": 72,
+  "kind": "sb",
+  "who": "Ethan Klein",
+  "src": "assets/v2/2pBmLSEHBlw.mp4",
+  "src_start": 2331.35,
+  "start": 792.927,
+  "end": 794.599
+ },
+ {
+  "i": 73,
+  "kind": "say",
+  "start": 794.949,
+  "end": 800.325
+ },
+ {
+  "i": 74,
+  "kind": "sb",
+  "who": "Ethan Klein",
+  "src": "assets/v2/Ec1syKOdlwo.mp4",
+  "src_start": 1001.75,
+  "start": 800.795,
+  "end": 803.667
+ },
+ {
+  "i": 75,
+  "kind": "say",
+  "start": 804.017,
+  "end": 813.353
+ }
+]

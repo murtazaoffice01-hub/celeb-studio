@@ -1,0 +1,2680 @@
+{
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "style": "hiphop",
+ "look": "natural",
+ "captions": {
+  "show": false
+ },
+ "transition": 0.35,
+ "cut_lead": 0.05,
+ "tail": 2.0,
+ "music": {
+  "file": "../nick-cannon-list/assets/audio/music_blacked.mp3",
+  "start": 0,
+  "volume": 0.09
+ },
+ "shots": [
+  {
+   "at": 0,
+   "bg": {
+    "vid": "assets/v2/V97H7LFUArI.mp4",
+    "start": 2.8,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "Hila Klein \u00b7 \"an update\" \u00b7 November 2026"
+    },
+    {
+     "kind": "lower",
+     "title": "HILA KLEIN",
+     "sub": "Married to Ethan since 2012",
+     "at": 5
+    }
+   ]
+  },
+  {
+   "at": 24,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/met_selfie.jpg",
+    "mode": "card",
+    "rot": -2.5,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 43,
+   "bg": {
+    "vid": "assets/v2/V97H7LFUArI.mp4",
+    "start": 19.175,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "Hila Klein \u00b7 \"an update\" \u00b7 November 2026"
+    }
+   ]
+  },
+  {
+   "at": 54,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/2pBmLSEHBlw.mp4",
+    "start": 61.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "lower",
+     "title": "ETHAN KLEIN",
+     "sub": "h3h3Productions \u00b7 H3 Podcast",
+     "at": 61
+    }
+   ]
+  },
+  {
+   "at": 63,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/et_streamys.jpg",
+    "mode": "card",
+    "rot": 2.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 71,
+   "bg": {
+    "vid": "assets/v2/fEGVOysbC8w.mp4",
+    "start": 21.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 80,
+   "bg": {
+    "vid": "assets/v2/2pBmLSEHBlw.mp4",
+    "start": 1929.1,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "Ethan Klein \u00b7 \"I'm back\" stream \u00b7 December 2026"
+    }
+   ]
+  },
+  {
+   "at": 106,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/met_beanie.jpg",
+    "mode": "card",
+    "rot": -1.8,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 116,
+   "bg": {
+    "vid": "assets/v2/Ec1syKOdlwo.mp4",
+    "start": 101.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 126,
+   "bg": {
+    "vid": "assets/v2/Ec1syKOdlwo.mp4",
+    "start": 618.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "h3h3Productions \u00b7 How We Met (2017)"
+    }
+   ]
+  },
+  {
+   "at": 142,
+   "bg": {
+    "vid": "assets/v2/Ec1syKOdlwo.mp4",
+    "start": 21.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 151,
+   "bg": {
+    "vid": "assets/v2/9eN0CIyF2ok.mp4",
+    "start": 100.5,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 159,
+   "bg": {
+    "vid": "assets/v2/PWrDg8cLYgQ.mp4",
+    "start": 31.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 165,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/wed_silhouette.jpg",
+    "mode": "card",
+    "rot": 2.4,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 176,
+   "bg": {
+    "img": "assets/gfx/title_main.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   },
+   "flash": true
+  },
+  {
+   "at": 190,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/met_beanie.jpg",
+    "mode": "card",
+    "rot": -2.2,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "flash": true,
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2007"
+    }
+   ]
+  },
+  {
+   "at": 196,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/met_red.jpg",
+    "mode": "card",
+    "rot": 1.6,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 208,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/CrKkjXMYFzs.mp4",
+    "start": 20.5,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 218,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/CrKkjXMYFzs.mp4",
+    "start": 26.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 238,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/met_idf_bus.jpg",
+    "mode": "card",
+    "rot": -2.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "lower",
+     "title": "HILA HACMON",
+     "sub": "Israeli soldier \u00b7 19",
+     "at": 246
+    }
+   ]
+  },
+  {
+   "at": 248,
+   "bg": {
+    "vid": "assets/v2/Ec1syKOdlwo.mp4",
+    "start": 189.05,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "h3h3Productions \u00b7 How We Met (2017)"
+    }
+   ]
+  },
+  {
+   "at": 265,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/met_idf_group.jpg",
+    "mode": "card",
+    "rot": 2.2,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 278,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/met_idf_friend.jpg",
+    "mode": "card",
+    "rot": -1.6,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 286,
+   "bg": {
+    "vid": "assets/v2/Ec1syKOdlwo.mp4",
+    "start": 460.65,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "h3h3Productions \u00b7 How We Met (2017)"
+    }
+   ]
+  },
+  {
+   "at": 309,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/et_young.jpg",
+    "mode": "card",
+    "rot": 2.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 323,
+   "bg": {
+    "vid": "assets/v2/Ec1syKOdlwo.mp4",
+    "start": 171.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 338,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/met_tent.jpg",
+    "mode": "card",
+    "rot": -2.5,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 355,
+   "bg": {
+    "vid": "assets/v2/Ec1syKOdlwo.mp4",
+    "start": 30.5,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "h3h3Productions \u00b7 How We Met (2017)"
+    }
+   ]
+  },
+  {
+   "at": 364,
+   "bg": {
+    "vid": "assets/v2/Ec1syKOdlwo.mp4",
+    "start": 63.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 372,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/et_young2.jpg",
+    "mode": "card",
+    "rot": 2.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 383,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/met_beer.jpg",
+    "mode": "card",
+    "rot": -1.8,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 390,
+   "bg": {
+    "vid": "assets/v2/Ec1syKOdlwo.mp4",
+    "start": 806.15,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "h3h3Productions \u00b7 How We Met (2017)"
+    }
+   ]
+  },
+  {
+   "at": 415,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/met_hila_mom.jpg",
+    "mode": "card",
+    "rot": 2.4,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 424,
+   "bg": {
+    "vid": "assets/v2/Ec1syKOdlwo.mp4",
+    "start": 351.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 430,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/EMaaMq8T7Cg.mp4",
+    "start": 41.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 443,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/EMaaMq8T7Cg.mp4",
+    "start": 32.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 453,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/CrKkjXMYFzs.mp4",
+    "start": 72.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "flash": true,
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2011"
+    }
+   ]
+  },
+  {
+   "at": 459,
+   "bg": {
+    "vid": "assets/v2/EaJn5wJGr6w.mp4",
+    "start": 9.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 463,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/CrKkjXMYFzs.mp4",
+    "start": 105.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 473,
+   "bg": {
+    "vid": "assets/v2/EaJn5wJGr6w.mp4",
+    "start": 22.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 487,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/CrKkjXMYFzs.mp4",
+    "start": 132.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 494,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/wed_kiss.jpg",
+    "mode": "card",
+    "rot": -2.2,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2012"
+    }
+   ]
+  },
+  {
+   "at": 504,
+   "bg": {
+    "vid": "assets/v2/DKpAI_7OMy4.mp4",
+    "start": 74.35,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "H3 Podcast \u00b7 wedding photos on air (2021)"
+    }
+   ]
+  },
+  {
+   "at": 513,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/wed_carry.jpg",
+    "mode": "card",
+    "rot": 1.6,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 523,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/CrKkjXMYFzs.mp4",
+    "start": 101.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 531,
+   "bg": {
+    "vid": "assets/v2/EaJn5wJGr6w.mp4",
+    "start": 62.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 542,
+   "bg": {
+    "vid": "assets/v2/EaJn5wJGr6w.mp4",
+    "start": 82.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 547,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/FhQYnvK3khM.mp4",
+    "start": 165.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "MAY 2015"
+    }
+   ]
+  },
+  {
+   "at": 561,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/FhQYnvK3khM.mp4",
+    "start": 210.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 567,
+   "bg": {
+    "vid": "assets/v2/fEGVOysbC8w.mp4",
+    "start": 31.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2016"
+    }
+   ]
+  },
+  {
+   "at": 579,
+   "bg": {
+    "vid": "assets/v2/EaJn5wJGr6w.mp4",
+    "start": 45.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 585,
+   "bg": {
+    "vid": "assets/v2/EaJn5wJGr6w.mp4",
+    "start": 53.5,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "Hila Klein \u00b7 Reacting to our first video"
+    }
+   ]
+  },
+  {
+   "at": 593,
+   "bg": {
+    "vid": "assets/v2/fEGVOysbC8w.mp4",
+    "start": 61.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "flash": true
+  },
+  {
+   "at": 602,
+   "bg": {
+    "vid": "assets/v2/fEGVOysbC8w.mp4",
+    "start": 181.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "APRIL 2016"
+    }
+   ]
+  },
+  {
+   "at": 611,
+   "bg": {
+    "vid": "assets/v2/fEGVOysbC8w.mp4",
+    "start": 184.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 623,
+   "bg": {
+    "vid": "assets/v2/fEGVOysbC8w.mp4",
+    "start": 91.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 634,
+   "bg": {
+    "vid": "assets/v2/fEGVOysbC8w.mp4",
+    "start": 141.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "MAY 2016"
+    }
+   ]
+  },
+  {
+   "at": 641,
+   "bg": {
+    "vid": "assets/v2/fEGVOysbC8w.mp4",
+    "start": 0.25,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "h3h3Productions \u00b7 We're Being Sued (2016)"
+    }
+   ]
+  },
+  {
+   "at": 662,
+   "bg": {
+    "vid": "assets/v2/fEGVOysbC8w.mp4",
+    "start": 251.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 668,
+   "bg": {
+    "vid": "assets/v2/EaJn5wJGr6w.mp4",
+    "start": 100.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 683,
+   "bg": {
+    "vid": "assets/v2/fEGVOysbC8w.mp4",
+    "start": 115.15,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "h3h3Productions \u00b7 We're Being Sued (2016)"
+    }
+   ]
+  },
+  {
+   "at": 707,
+   "bg": {
+    "vid": "assets/v2/fEGVOysbC8w.mp4",
+    "start": 211.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 729,
+   "bg": {
+    "img": "assets/gfx/title_fund.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 742,
+   "bg": {
+    "vid": "assets/v2/fEGVOysbC8w.mp4",
+    "start": 271.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 748,
+   "bg": {
+    "img": "assets/gfx/quote_theylike.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 759,
+   "bg": {
+    "vid": "assets/v2/fEGVOysbC8w.mp4",
+    "start": 291.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 774,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/et_selfie.jpg",
+    "mode": "card",
+    "rot": -2.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 795,
+   "bg": {
+    "vid": "assets/v2/fEGVOysbC8w.mp4",
+    "start": 150.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 804,
+   "bg": {
+    "vid": "assets/v2/EaJn5wJGr6w.mp4",
+    "start": 30.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 816,
+   "bg": {
+    "vid": "assets/v2/fEGVOysbC8w.mp4",
+    "start": 341.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 826,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/9eN0CIyF2ok.mp4",
+    "start": 121.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 835,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/9eN0CIyF2ok.mp4",
+    "start": 131.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 838,
+   "bg": {
+    "vid": "assets/v2/9eN0CIyF2ok.mp4",
+    "start": 100.5,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "AUG 23, 2017"
+    }
+   ]
+  },
+  {
+   "at": 851,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/9eN0CIyF2ok.mp4",
+    "start": 250.5,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 861,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/9eN0CIyF2ok.mp4",
+    "start": 40.5,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "AUG 24, 2017"
+    }
+   ]
+  },
+  {
+   "at": 867,
+   "bg": {
+    "vid": "assets/v2/9eN0CIyF2ok.mp4",
+    "start": 20.95,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "h3h3Productions \u00b7 WE WON THE LAWSUIT! (2017)"
+    }
+   ]
+  },
+  {
+   "at": 879,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/9eN0CIyF2ok.mp4",
+    "start": 41.5,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 885,
+   "bg": {
+    "vid": "assets/v2/9eN0CIyF2ok.mp4",
+    "start": 31.654,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "h3h3Productions \u00b7 WE WON THE LAWSUIT! (2017)"
+    }
+   ]
+  },
+  {
+   "at": 891,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/won_court.jpg",
+    "mode": "card",
+    "rot": 2.2,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 907,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/9eN0CIyF2ok.mp4",
+    "start": 52.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 917,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/AaUG2wU_CJM.mp4",
+    "start": 2.0,
+    "crop": [
+     0.14,
+     0.14,
+     0.98,
+     0.98
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "flash": true
+  },
+  {
+   "at": 926,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/DKpAI_7OMy4.mp4",
+    "start": 46.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "DEC 2016"
+    }
+   ]
+  },
+  {
+   "at": 937,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/DKpAI_7OMy4.mp4",
+    "start": 20.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 944,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/DKpAI_7OMy4.mp4",
+    "start": 181.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 948,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/AaUG2wU_CJM.mp4",
+    "start": 141.0,
+    "crop": [
+     0.14,
+     0.14,
+     0.98,
+     0.98
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 958,
+   "bg": {
+    "vid": "assets/v2/y7mGWz-RfpY.mp4",
+    "start": 52.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 968,
+   "bg": {
+    "vid": "assets/v2/y7mGWz-RfpY.mp4",
+    "start": 21.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "JULY 2017"
+    }
+   ]
+  },
+  {
+   "at": 980,
+   "bg": {
+    "img": "assets/gfx/quote_excited.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 990,
+   "bg": {
+    "vid": "assets/v2/y7mGWz-RfpY.mp4",
+    "start": 0.5,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 996,
+   "bg": {
+    "vid": "assets/v2/y7mGWz-RfpY.mp4",
+    "start": 1.55,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "Hila Klein \u00b7 vlog"
+    }
+   ]
+  },
+  {
+   "at": 1021,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/DKpAI_7OMy4.mp4",
+    "start": 12.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1034,
+   "bg": {
+    "vid": "assets/v2/y7mGWz-RfpY.mp4",
+    "start": 105.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1048,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/et_streamys.jpg",
+    "mode": "card",
+    "rot": -1.6,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1058,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/et_dog.jpg",
+    "mode": "card",
+    "rot": 2.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "flash": true
+  },
+  {
+   "at": 1063,
+   "bg": {
+    "vid": "assets/v2/EtgxTKuN018.mp4",
+    "start": 11.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "DEC 2018"
+    }
+   ]
+  },
+  {
+   "at": 1075,
+   "bg": {
+    "vid": "assets/v2/EtgxTKuN018.mp4",
+    "start": 31.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1083,
+   "bg": {
+    "vid": "assets/v2/EtgxTKuN018.mp4",
+    "start": 248.7,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "h3h3Productions \u00b7 we're pregnant (2018)"
+    }
+   ]
+  },
+  {
+   "at": 1099,
+   "bg": {
+    "vid": "assets/v2/EtgxTKuN018.mp4",
+    "start": 101.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2019"
+    }
+   ]
+  },
+  {
+   "at": 1107,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/PCJSDkCH9fs.mp4",
+    "start": 4.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "FEB 2022"
+    }
+   ]
+  },
+  {
+   "at": 1114,
+   "bg": {
+    "vid": "assets/v2/PCJSDkCH9fs.mp4",
+    "start": 88.85,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "Ethan Klein \u00b7 2022"
+    }
+   ]
+  },
+  {
+   "at": 1124,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/et_selfie.jpg",
+    "mode": "card",
+    "rot": -2.5,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "FEB 2023"
+    }
+   ]
+  },
+  {
+   "at": 1135,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/DKpAI_7OMy4.mp4",
+    "start": 82.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1153,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/F4KdTyUx0J8.mp4",
+    "start": 25.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1159,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/PCJSDkCH9fs.mp4",
+    "start": 135.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1166,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/et_park.jpg",
+    "mode": "card",
+    "rot": 2.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1187,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/wed_kiss2.jpg",
+    "mode": "card",
+    "rot": -1.8,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1194,
+   "bg": {
+    "vid": "assets/v2/PWrDg8cLYgQ.mp4",
+    "start": 31.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "flash": true,
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "JULY 2026"
+    }
+   ]
+  },
+  {
+   "at": 1214,
+   "bg": {
+    "vid": "assets/v2/PWrDg8cLYgQ.mp4",
+    "start": 22.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "counter",
+     "value": 600000,
+     "prefix": "$",
+     "at": 1219,
+     "tag": "NEW STUDIO",
+     "size": 118
+    }
+   ]
+  },
+  {
+   "at": 1223,
+   "bg": {
+    "vid": "assets/v2/PWrDg8cLYgQ.mp4",
+    "start": 30.5,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "H3 Show \u00b7 July 2026"
+    }
+   ]
+  },
+  {
+   "at": 1234,
+   "bg": {
+    "vid": "assets/v2/PWrDg8cLYgQ.mp4",
+    "start": 46.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1245,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/F4KdTyUx0J8.mp4",
+    "start": 22.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1257,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/V97H7LFUArI.mp4",
+    "start": 6.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1266,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/et_selfie.jpg",
+    "mode": "card",
+    "rot": 2.4,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "flash": true
+  },
+  {
+   "at": 1284,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/V97H7LFUArI.mp4",
+    "start": 121.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1292,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/V97H7LFUArI.mp4",
+    "start": 201.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "OCT 13, 2026"
+    }
+   ]
+  },
+  {
+   "at": 1304,
+   "bg": {
+    "vid": "assets/v2/V97H7LFUArI.mp4",
+    "start": 397.2,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "Hila Klein \u00b7 \"an update\" \u00b7 November 2026"
+    }
+   ]
+  },
+  {
+   "at": 1333,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/V97H7LFUArI.mp4",
+    "start": 241.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1355,
+   "bg": {
+    "vid": "assets/v2/V97H7LFUArI.mp4",
+    "start": 433.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "Hila Klein \u00b7 \"an update\" \u00b7 November 2026"
+    }
+   ]
+  },
+  {
+   "at": 1374,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/2pBmLSEHBlw.mp4",
+    "start": 246.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1391,
+   "bg": {
+    "vid": "assets/v2/PWrDg8cLYgQ.mp4",
+    "start": 56.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1417,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/V97H7LFUArI.mp4",
+    "start": 291.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1429,
+   "bg": {
+    "vid": "assets/v2/V97H7LFUArI.mp4",
+    "start": 524.65,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "Hila Klein \u00b7 \"an update\" \u00b7 November 2026"
+    }
+   ]
+  },
+  {
+   "at": 1450,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/wed_kiss.jpg",
+    "mode": "card",
+    "rot": -2.2,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1459,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/V97H7LFUArI.mp4",
+    "start": 331.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1474,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/2pBmLSEHBlw.mp4",
+    "start": 291.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1485,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/et_night.jpg",
+    "mode": "card",
+    "rot": 1.6,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1498,
+   "bg": {
+    "img": "assets/gfx/title_sep.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 1508,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/et_streamys.jpg",
+    "mode": "card",
+    "rot": -2.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1516,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/AaUG2wU_CJM.mp4",
+    "start": 112.0,
+    "crop": [
+     0.14,
+     0.14,
+     0.98,
+     0.98
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "OCT 22, 2026"
+    }
+   ]
+  },
+  {
+   "at": 1530,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/AaUG2wU_CJM.mp4",
+    "start": 42.0,
+    "crop": [
+     0.14,
+     0.14,
+     0.98,
+     0.98
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1538,
+   "bg": {
+    "img": "assets/gfx/quote_ig.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 1554,
+   "bg": {
+    "img": "assets/gfx/quote_nightmare.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 1572,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/AaUG2wU_CJM.mp4",
+    "start": 92.0,
+    "crop": [
+     0.14,
+     0.14,
+     0.98,
+     0.98
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "OCT 23, 2026"
+    }
+   ]
+  },
+  {
+   "at": 1578,
+   "bg": {
+    "img": "assets/gfx/quote_crew.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 1593,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/2pBmLSEHBlw.mp4",
+    "start": 301.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1607,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/F4KdTyUx0J8.mp4",
+    "start": 32.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1611,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/wed_album.jpg",
+    "mode": "card",
+    "rot": 2.2,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1622,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/DKpAI_7OMy4.mp4",
+    "start": 231.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1630,
+   "bg": {
+    "vid": "assets/v2/fEGVOysbC8w.mp4",
+    "start": 31.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1645,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/wed_carry2.jpg",
+    "mode": "card",
+    "rot": -1.6,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1661,
+   "bg": {
+    "vid": "assets/v2/EtgxTKuN018.mp4",
+    "start": 61.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1671,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/V97H7LFUArI.mp4",
+    "start": 211.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1699,
+   "bg": {
+    "img": "assets/gfx/title_case.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   },
+   "flash": true
+  },
+  {
+   "at": 1708,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/et_divorce.jpg",
+    "mode": "card",
+    "rot": 2.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1723,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/met_idf_bus.jpg",
+    "mode": "card",
+    "rot": -2.5,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "stamp",
+     "text": "HILA HACMON",
+     "at": 1732,
+     "size": 58,
+     "box": "#E0161E",
+     "pos": "lower"
+    }
+   ]
+  },
+  {
+   "at": 1733,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/2pBmLSEHBlw.mp4",
+    "start": 331.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "NOV 9, 2026"
+    }
+   ]
+  },
+  {
+   "at": 1740,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/2pBmLSEHBlw.mp4",
+    "start": 341.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1757,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/V97H7LFUArI.mp4",
+    "start": 16.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "NOV 19, 2026"
+    }
+   ]
+  },
+  {
+   "at": 1767,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/V97H7LFUArI.mp4",
+    "start": 101.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1776,
+   "bg": {
+    "vid": "assets/v2/V97H7LFUArI.mp4",
+    "start": 25.2,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "Hila Klein \u00b7 \"an update\" \u00b7 November 2026"
+    }
+   ]
+  },
+  {
+   "at": 1784,
+   "bg": {
+    "vid": "assets/v2/V97H7LFUArI.mp4",
+    "start": 32.9,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "Hila Klein \u00b7 \"an update\" \u00b7 November 2026"
+    }
+   ]
+  },
+  {
+   "at": 1795,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/et_young2.jpg",
+    "mode": "card",
+    "rot": 2.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1804,
+   "bg": {
+    "vid": "assets/v2/V97H7LFUArI.mp4",
+    "start": 40.6,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "Hila Klein \u00b7 \"an update\" \u00b7 November 2026"
+    }
+   ]
+  },
+  {
+   "at": 1821,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/wed_silhouette.jpg",
+    "mode": "card",
+    "rot": -1.8,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1830,
+   "bg": {
+    "vid": "assets/v2/V97H7LFUArI.mp4",
+    "start": 48.655,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "Hila Klein \u00b7 \"an update\" \u00b7 November 2026"
+    }
+   ]
+  },
+  {
+   "at": 1847,
+   "bg": {
+    "vid": "assets/v2/V97H7LFUArI.mp4",
+    "start": 68.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "Hila Klein \u00b7 \"an update\" \u00b7 November 2026"
+    }
+   ]
+  },
+  {
+   "at": 1851,
+   "bg": {
+    "vid": "assets/v2/V97H7LFUArI.mp4",
+    "start": 1552.5,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "Hila Klein \u00b7 \"an update\" \u00b7 November 2026"
+    }
+   ]
+  },
+  {
+   "at": 1867,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/V97H7LFUArI.mp4",
+    "start": 261.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "NOV 23, 2026"
+    }
+   ]
+  },
+  {
+   "at": 1892,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/2pBmLSEHBlw.mp4",
+    "start": 311.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "NOV 24, 2026"
+    }
+   ]
+  },
+  {
+   "at": 1903,
+   "bg": {
+    "img": "assets/gfx/quote_fault.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 1919,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/DxvQ12HcD60.mp4",
+    "start": 161.0,
+    "crop": [
+     0.12,
+     0.0,
+     1.0,
+     0.88
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "DEC 2026"
+    }
+   ]
+  },
+  {
+   "at": 1935,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/won_court.jpg",
+    "mode": "card",
+    "rot": 2.4,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1955,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/2pBmLSEHBlw.mp4",
+    "start": 2.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "flash": true,
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "DEC 10, 2026"
+    }
+   ]
+  },
+  {
+   "at": 1967,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/2pBmLSEHBlw.mp4",
+    "start": 52.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1980,
+   "bg": {
+    "vid": "assets/v2/2pBmLSEHBlw.mp4",
+    "start": 1011.23,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "Ethan Klein \u00b7 \"I'm back\" stream \u00b7 December 2026"
+    }
+   ]
+  },
+  {
+   "at": 1986,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/et_young2.jpg",
+    "mode": "card",
+    "rot": -2.2,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 2003,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/2pBmLSEHBlw.mp4",
+    "start": 81.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 2011,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/2pBmLSEHBlw.mp4",
+    "start": 161.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 2024,
+   "bg": {
+    "vid": "assets/v2/2pBmLSEHBlw.mp4",
+    "start": 1773.35,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "Ethan Klein \u00b7 \"I'm back\" stream \u00b7 December 2026"
+    }
+   ]
+  },
+  {
+   "at": 2035,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/2pBmLSEHBlw.mp4",
+    "start": 226.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 2043,
+   "bg": {
+    "vid": "assets/v2/2pBmLSEHBlw.mp4",
+    "start": 1785.271,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "Ethan Klein \u00b7 \"I'm back\" stream \u00b7 December 2026"
+    }
+   ]
+  },
+  {
+   "at": 2054,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/V97H7LFUArI.mp4",
+    "start": 151.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 2060,
+   "bg": {
+    "vid": "assets/v2/2pBmLSEHBlw.mp4",
+    "start": 1996.2,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "Ethan Klein \u00b7 \"I'm back\" stream \u00b7 December 2026"
+    }
+   ]
+  },
+  {
+   "at": 2069,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/et_park.jpg",
+    "mode": "card",
+    "rot": 1.6,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 2083,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/V97H7LFUArI.mp4",
+    "start": 332.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "flash": true
+  },
+  {
+   "at": 2089,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/et_divorce.jpg",
+    "mode": "card",
+    "rot": -2.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 2105,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/et_dog.jpg",
+    "mode": "card",
+    "rot": 2.2,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 2112,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/F4KdTyUx0J8.mp4",
+    "start": 72.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 2121,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/2pBmLSEHBlw.mp4",
+    "start": 201.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 2134,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/met_selfie.jpg",
+    "mode": "card",
+    "rot": -1.6,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 2140,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/CrKkjXMYFzs.mp4",
+    "start": 22.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 2149,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/CrKkjXMYFzs.mp4",
+    "start": 73.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 2152,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/wed_kiss2.jpg",
+    "mode": "card",
+    "rot": 2.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 2155,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/9eN0CIyF2ok.mp4",
+    "start": 41.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 2161,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/DKpAI_7OMy4.mp4",
+    "start": 12.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 2166,
+   "bg": {
+    "vid": "assets/v2/PWrDg8cLYgQ.mp4",
+    "start": 31.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 2175,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/V97H7LFUArI.mp4",
+    "start": 46.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 2188,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/et_streamys.jpg",
+    "mode": "card",
+    "rot": -2.5,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 2195,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/V97H7LFUArI.mp4",
+    "start": 176.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 2209,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/2pBmLSEHBlw.mp4",
+    "start": 251.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 2213,
+   "bg": {
+    "vid": "assets/v2/2pBmLSEHBlw.mp4",
+    "start": 2331.3,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "Ethan Klein \u00b7 \"I'm back\" stream \u00b7 December 2026"
+    }
+   ]
+  },
+  {
+   "at": 2217,
+   "bg": {
+    "vid": "assets/v2/Ec1syKOdlwo.mp4",
+    "start": 171.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 2234,
+   "bg": {
+    "vid": "assets/v2/Ec1syKOdlwo.mp4",
+    "start": 1001.7,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "h3h3Productions \u00b7 How We Met (2017)"
+    }
+   ]
+  },
+  {
+   "at": 2247,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/et_young.jpg",
+    "mode": "card",
+    "rot": 2.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 2253,
+   "bg": {
+    "vid": "../ethan-hila-klein/assets/real/2pBmLSEHBlw.mp4",
+    "start": 321.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 2265,
+   "bg": {
+    "img": "../ethan-hila-klein/assets/cards/met_selfie.jpg",
+    "mode": "card",
+    "rot": -1.8,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 2275,
+   "bg": {
+    "img": "assets/gfx/title_main.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  }
+ ]
+}
