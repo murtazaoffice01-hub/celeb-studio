@@ -18,9 +18,12 @@ edit.json shot fields
                "full" crops edge-to-edge and is only honoured for landscape photos;
                photo shots zoom at most 1.06 so faces are never cut
                "side": "left"|"center"|"right", "blur": r, "dark": 0..1, "bw": bool}
-              {"vid": path, "start": sec, "reverse": bool, "dark": 0..1, "bw": bool}
+              {"vid": path, "start": sec, "reverse": bool, "dark": 0..1, "bw": bool,
+               "crop": [x0,y0,x1,y1] fractions (reframe out channel logos / news-frame borders),
+               "fit": true (show the cropped picture whole on a blurred copy), "zoom": [z0,z1]}
               {"split": [pathA, pathB], "focus": [[x,y],[x,y]]}
               {"color": "#hex"}           gradient card
+    cut       true = hard cut into this shot (default is a crossfade of edit "transition" s)
     flash     white flash on the cut
     sfx       "whoosh" | "impact" (names from edit.json "sfx")
     overlays  list of:
@@ -41,6 +44,8 @@ edit.json top-level
     music       {"file", "start", "volume", "cuts": [[word_a, word_b], ...]}
                 cuts = the beat drops out between those words (hip-hop "stop" before a reveal)
     sfx         {"name": file}; sfx_volume {"name": v}; sfx_tempo {"name": 0.5..1}
+    transition  crossfade seconds between shots (default 0.45; 0 = hard cuts)
+    captions    {"show": false} hides the word captions
 """
 from __future__ import annotations
 
@@ -181,8 +186,19 @@ def ImageColorRGB(hexstr: str):
 class Clip:
     """Streams frames of a video file, already scaled/cropped to W x H."""
 
-    def __init__(self, path: Path, start: float, dur: float, reverse: bool):
-        vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}")
+    def __init__(self, path: Path, start: float, dur: float, reverse: bool, crop=None, fit=False):
+        vf = ""
+        if crop:  # [x0, y0, x1, y1] as fractions of the source frame
+            x0, y0, x1, y1 = crop
+            vf = f"crop=iw*{x1 - x0:.4f}:ih*{y1 - y0:.4f}:iw*{x0:.4f}:ih*{y0:.4f},"
+        if fit:   # the (cropped) picture whole, centred on a blurred copy of itself
+            fw, fh = int(W * 0.9) // 2 * 2, int(H * 0.9) // 2 * 2
+            vf += (f"split[a][b];[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
+                   f"gblur=sigma=28,eq=brightness=-0.13[bg];"
+                   f"[b]scale={fw}:{fh}:force_original_aspect_ratio=decrease[fg];"
+                   f"[bg][fg]overlay=(W-w)/2:(H-h)/2,fps={FPS}")
+        else:
+            vf += f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}"
         if reverse:
             vf += ",reverse"
         self.p = subprocess.Popen(
@@ -241,30 +257,30 @@ def text_sprite(text, size, color=WHITE, box=None, rot=0, fonts=IMPACT, max_w=W 
 
 
 def lower_sprite(title, sub):
-    ft, fs = font(BLACK, 66), font(BOLD, 48)
+    ft, fs = font(BLACK, 46), font(BOLD, 30)
     tw = ft.getbbox(title)[2]
-    sw = fs.getbbox(sub)[2] if sub else 0
-    w, h = max(tw, sw) + 90, 180 if sub else 110
+    sw = fs.getbbox(sub.upper())[2] if sub else 0
+    w, h = max(tw, sw) + 64, 118 if sub else 76
     img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
-    d.rectangle([0, 0, w, h], fill=(10, 10, 10, 215))
-    d.rectangle([0, 0, 16, h], fill=RED)
-    d.text((44, 14), title, font=ft, fill=WHITE)
+    d.rectangle([0, 0, w, h], fill=(12, 12, 12, 225))
+    d.rectangle([0, 0, 8, h], fill=RED)
+    d.text((30, 10), title, font=ft, fill=WHITE)
     if sub:
-        d.text((46, 102), sub, font=fs, fill=YELLOW)
-    return shadowed(img)
+        d.text((31, 72), sub.upper(), font=fs, fill=(235, 235, 235))
+    return shadowed(img, off=3, blur=4, alpha=120)
 
 
 def date_sprite(text):
-    f = font(BLACK, 54)
+    f = font(BLACK, 38)
     l, t, r, b = f.getbbox(text)
-    w, h = r - l + 70, b - t + 34
+    w, h = r - l + 52, b - t + 26
     img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     d.rectangle([0, 0, w, h], fill=(8, 8, 8, 200))
-    d.rectangle([0, 0, 10, h], fill=RED)
-    d.text((40 - l, 17 - t), text, font=f, fill=WHITE)
-    return shadowed(img, off=4, blur=6)
+    d.rectangle([0, 0, 7, h], fill=RED)
+    d.text((28 - l, 13 - t), text, font=f, fill=WHITE)
+    return shadowed(img, off=3, blur=4, alpha=120)
 
 
 def glitch(frame: Image.Image, k: int, rnd: random.Random) -> Image.Image:
@@ -389,8 +405,9 @@ def render(slug: str, preview: bool = False) -> Path:
             elif ov["kind"] == "vs":
                 ov["spr"] = vs_sprite()
             if ov.get("tag"):
-                ov["tag_spr"] = text_sprite(ov["tag"], 42, WHITE, box=RED, fonts=BOLD)
+                ov["tag_spr"] = text_sprite(ov["tag"], 30, WHITE, box=RED, fonts=BOLD)
 
+    show_caps = edit.get("captions", {}).get("show", True)
     groups = caption_groups(caption_tokens(words, edit.get("captions", {}).get("map", {})),
                             edit.get("captions", {}).get("max_words", 3))
 
@@ -411,6 +428,9 @@ def render(slug: str, preview: bool = False) -> Path:
          "-crf", "19", "-pix_fmt", "yuv420p", str(silent)], stdin=subprocess.PIPE)
 
     nframes = int(D * FPS)
+    xf_s = edit.get("transition", 0.45)          # crossfade seconds between shots (0 = hard cut)
+    xf_n = max(0, int(round(xf_s * FPS)))
+    last_base, xf_from = None, None
     cur, canvas, clip = None, None, None
     rnd = random.Random(7)
     t_start = time.time()
@@ -418,12 +438,14 @@ def render(slug: str, preview: bool = False) -> Path:
         t = fi / FPS
         s = next(x for x in shots if x["t0"] <= t < x["t1"] or x is shots[-1])
         if s is not cur:
+            xf_from = last_base if cur is not None else None
             if clip:
                 clip.close()
             clip, canvas, cur = None, None, s
             bg = s["bg"]
             if "vid" in bg:
-                clip = Clip(proj / bg["vid"], bg.get("start", 0), s["t1"] - s["t0"], bg.get("reverse"))
+                clip = Clip(proj / bg["vid"], bg.get("start", 0), s["t1"] - s["t0"] + xf_s, bg.get("reverse"),
+                            bg.get("crop"), bg.get("fit", False))
             else:
                 canvas = build_canvas(bg, proj)
         lf = int(round((t - s["t0"]) * FPS))
@@ -439,7 +461,8 @@ def render(slug: str, preview: bool = False) -> Path:
         if clip:
             src = finish(clip.next(), {"dark": bg.get("dark", 0), "bw": bg.get("bw"),
                                        "blur": bg.get("blur")})
-            frame = view(src, punch * (1 + 0.04 * prog), W / 2 + shake[0], H / 2 + shake[1])
+            z0, z1 = bg.get("zoom", [1.0, 1.04])
+            frame = view(src, punch * (z0 + (z1 - z0) * smooth(prog)), W / 2 + shake[0], H / 2 + shake[1])
         else:
             z0, z1 = bg.get("zoom", [1.0, 1.05])
             if "split" in bg or ("img" in bg and bg.get("mode", "fit") != "full"):
@@ -452,6 +475,9 @@ def render(slug: str, preview: bool = False) -> Path:
                          CH / 2 + py * CH * 0.08 * prog + shake[1])
         if frame is canvas or (clip and frame is clip.last):
             frame = frame.copy()
+        if xf_from is not None and lf < xf_n and not s.get("cut"):
+            frame = Image.blend(xf_from, frame, smooth((lf + 1) / (xf_n + 1)))
+        last_base = frame.copy()
         frame.paste(black, (0, 0), vign)
 
         for ov in s.get("overlays", []):
@@ -469,7 +495,7 @@ def render(slug: str, preview: bool = False) -> Path:
             if ov["kind"] == "lower":
                 spr = ov["spr"]
                 x = 70 - 700 * (1 - ease(k / 9))
-                frame.paste(spr, (round(x), H - 420), spr)
+                frame.paste(spr, (round(x), H - (250 if not show_caps else 420)), spr)
                 continue
             if ov["kind"] == "date":
                 spr = ov["spr"]
@@ -488,14 +514,14 @@ def render(slug: str, preview: bool = False) -> Path:
                 paste_center(frame, ov["spr"], cx, cy, alpha, pop if k < 5 else 1.0)
                 spr_h = ov["spr"].height
             if ov.get("tag_spr"):
-                paste_center(frame, ov["tag_spr"], cx, cy - spr_h / 2 - 34, alpha)
+                paste_center(frame, ov["tag_spr"], cx, cy - spr_h / 2 - 22, alpha)
 
         if s.get("flash") and lf < 4:
             frame = Image.blend(frame, white, [0.85, 0.55, 0.3, 0.12][lf])
         if s.get("glitch") and lf < 3 and gritty:
             frame = glitch(frame, lf, rnd)
 
-        g = next((g for g in groups if g["start"] - 0.03 <= t < g["end"]), None)
+        g = show_caps and next((g for g in groups if g["start"] - 0.03 <= t < g["end"]), None)
         if g:
             act = max((i for i, tk in enumerate(g["toks"]) if tk["start"] - 0.03 <= t), default=0)
             spr = caption_sprite(tuple(tk["text"] for tk in g["toks"]), act)

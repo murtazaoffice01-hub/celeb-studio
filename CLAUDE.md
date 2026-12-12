@@ -29,11 +29,21 @@ Before any command below: `git pull` so you have the latest daily research.
 - **Realistic, not "AI".** `"look": "natural"` (default): real colours, no film grain, no RGB
   glitch, no zoom punch, light vignette. The creator said grain + glitch + dark grade made real
   clips look AI-made. Overlays still fade/slide in (`"style": "hiphop"`); no flashes, shake or bounce.
+- **No word captions** (`"captions": {"show": false}`). On-screen text is only: a small name
+  lower-third, a small year tag, the money counter, the final title. Keep text compact and crisp
+  (the renderer's sizes); never big stamps.
+- **Smooth, never jumpy.** Every shot crossfades into the next (`"transition": 0.45`). Every shot
+  has a slow zoom, alternating in (`[1.0, 1.06]`) and out (`[1.07, 1.0]`), on clips and photos.
+  Shots of 2–5 s; if a picture would last under 2 s, merge it with a neighbour.
+- **No channel logos on screen.** Reframe them out with `"crop"` (E! NEWS bottom-right, AP / Rap-Up
+  / TVC top-right, show bugs bottom-left). News packages that show a photo inside a studio frame:
+  crop to the photo and add `"fit": true` so it sits whole on a blurred copy. Credit every source
+  in the YouTube description (credits.md has the list).
 - **No black VHS / static / "PLAY" screens.** They read as irrelevant black filler. Every shot shows
   a person or a real thing from the story.
 - **No whoosh/impact/hit sound effects.** The only SFX is a soft, slowed cash sound on a money
   amount (`sfx_tempo` ≈ 0.75, volume ≈ 0.3).
-- **Minimal text, maximum visuals.** Allowed on screen: word captions, a small name lower-third the
+- **Minimal text, maximum visuals.** Allowed on screen (no word captions): a small name lower-third the
   first time a person appears, a small year tag (`date`), the money counter, and the final title.
   No big stamps. Every beat of the story gets real footage or a photo instead.
 - **Music:** hip-hop beat with dynamics (intro → drop → breakdown), low (`volume` ≈ 0.14, ducked
@@ -47,7 +57,7 @@ Before any command below: `git pull` so you have the latest daily research.
   tilted print card. Zoom on photos is capped at 1.06. `"full"` (edge-to-edge) only for landscape
   photos.
 - **Pacing: a shot every 3–5 s** (average ~3 s), not faster — 1.5 s cuts disturbed the viewer.
-  Glitch only on 4–5 big moments, not every cut. Picture changes on the word it illustrates.
+  Picture changes on the word it illustrates.
 - **Real footage first: stock at the minimum (0–15%), ideally none.** Show the person being talked about: interviews,
   official music videos, the reality show, news segments, event photos. Find clips with
   `python -m yt_dlp "ytsearch8:<name> <topic>"`, ask the creator before downloading, download
