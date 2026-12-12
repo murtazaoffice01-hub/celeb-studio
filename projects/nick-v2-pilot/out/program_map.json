@@ -1,0 +1,131 @@
+[
+ {
+  "i": 0,
+  "kind": "sb",
+  "who": "Nick Cannon",
+  "src": "../nick-cannon-list/assets/v2/WR-wo2hHMig.mp4",
+  "src_start": 16.56,
+  "start": 0.0,
+  "end": 3.442
+ },
+ {
+  "i": 1,
+  "kind": "say",
+  "start": 3.792,
+  "end": 8.592
+ },
+ {
+  "i": 2,
+  "kind": "say",
+  "start": 8.712,
+  "end": 15.264
+ },
+ {
+  "i": 3,
+  "kind": "say",
+  "start": 15.384,
+  "end": 18.768
+ },
+ {
+  "i": 4,
+  "kind": "sb",
+  "who": "Nick Cannon",
+  "src": "../nick-cannon-list/assets/v2/WR-wo2hHMig.mp4",
+  "src_start": 57.27,
+  "start": 19.238,
+  "end": 21.71
+ },
+ {
+  "i": 5,
+  "kind": "say",
+  "start": 22.06,
+  "end": 29.308
+ },
+ {
+  "i": 6,
+  "kind": "sb",
+  "who": "Nick Cannon",
+  "src": "../nick-cannon-list/assets/v2/WR-wo2hHMig.mp4",
+  "src_start": 82.46,
+  "start": 29.778,
+  "end": 34.43
+ },
+ {
+  "i": 7,
+  "kind": "say",
+  "start": 34.78,
+  "end": 38.02
+ },
+ {
+  "i": 8,
+  "kind": "say",
+  "start": 38.14,
+  "end": 59.308
+ },
+ {
+  "i": 9,
+  "kind": "sb",
+  "who": "Christina Milian",
+  "src": "../nick-cannon-list/assets/v2/KFbPnbA55M4.mp4",
+  "src_start": 65.25,
+  "start": 59.778,
+  "end": 71.3
+ },
+ {
+  "i": 10,
+  "kind": "say",
+  "start": 71.65,
+  "end": 75.13
+ },
+ {
+  "i": 11,
+  "kind": "sb",
+  "who": "Christina Milian",
+  "src": "../nick-cannon-list/assets/v2/KFbPnbA55M4.mp4",
+  "src_start": 85.35,
+  "start": 75.6,
+  "end": 85.872
+ },
+ {
+  "i": 12,
+  "kind": "say",
+  "start": 86.222,
+  "end": 89.942
+ },
+ {
+  "i": 13,
+  "kind": "sb",
+  "who": "Nick Cannon",
+  "src": "../nick-cannon-list/assets/v2/y9mDcpQWkkE.mp4",
+  "src_start": 56.4,
+  "start": 90.412,
+  "end": 95.784
+ },
+ {
+  "i": 14,
+  "kind": "sb",
+  "who": "Nick Cannon",
+  "src": "../nick-cannon-list/assets/v2/y9mDcpQWkkE.mp4",
+  "src_start": 85.05,
+  "start": 96.484,
+  "end": 98.956
+ },
+ {
+  "i": 15,
+  "kind": "say",
+  "start": 99.306,
+  "end": 108.45
+ },
+ {
+  "i": 16,
+  "kind": "say",
+  "start": 108.57,
+  "end": 134.874
+ },
+ {
+  "i": 17,
+  "kind": "say",
+  "start": 134.994,
+  "end": 176.634
+ }
+]

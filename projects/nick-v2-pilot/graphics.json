@@ -1,0 +1,17 @@
+{"out": "assets/gfx",
+ "tree": {"title": "6 WOMEN · 12 KIDS",
+   "center": {"name": "NICK CANNON", "img": "../nick-cannon-list/assets/cards/today_moms.jpg", "crop": [0.462, 0.06, 0.538, 0.282]},
+   "people": [
+     {"name": "MARIAH CAREY", "sub": "2 KIDS", "img": "../nick-cannon-list/assets/cards/today_moms.jpg", "crop": [0.056, 0.365, 0.183, 0.63]},
+     {"name": "BRITTANY BELL", "sub": "3 KIDS", "img": "../nick-cannon-list/assets/cards/today_moms.jpg", "crop": [0.667, 0.365, 0.794, 0.63]},
+     {"name": "ABBY DE LA ROSA", "sub": "3 KIDS", "img": "../nick-cannon-list/assets/cards/today_moms.jpg", "crop": [0.208, 0.365, 0.336, 0.63]},
+     {"name": "ALYSSA SCOTT", "sub": "2 KIDS", "img": "../nick-cannon-list/assets/cards/today_moms.jpg", "crop": [0.36, 0.365, 0.488, 0.63]},
+     {"name": "BRE TIESI", "sub": "1 KID", "img": "../nick-cannon-list/assets/cards/today_moms.jpg", "crop": [0.514, 0.365, 0.641, 0.63]},
+     {"name": "LANISHA COLE", "sub": "1 KID", "img": "../nick-cannon-list/assets/cards/today_moms.jpg", "crop": [0.82, 0.365, 0.947, 0.63]}]},
+ "quotes": [
+   {"id": "stern", "text": "She told me there was no tape.", "by": "Nick Cannon on Kim Kardashian · The Howard Stern Show, 2012", "bg": "../nick-cannon-list/assets/cards/zo_check.jpg", "size": 84},
+   {"id": "headline", "text": "Mariah Carey doesn't know who Kim Kardashian is.", "by": "Splash News headline · April 2014", "bg": "../nick-cannon-list/assets/cards/cnn_smile.jpg", "size": 70, "rot": 1.2},
+   {"id": "selita", "text": "He's all about the bling and having a big wedding. Me? I'm all about the courthouse.", "by": "Selita Ebanks · 2007", "bg": "assets/stills/selita_nick.jpg", "size": 64}],
+ "titles": [
+   {"id": "list", "text": "THE NICK CANNON LIST", "sub": "IN ORDER. WITH RECEIPTS.", "bg": "../nick-cannon-list/assets/cards/e_beanie.jpg"},
+   {"id": "marry", "text": "SELITA, WILL YOU MARRY ME?", "sub": "MTV SCREEN · TIMES SQUARE · MAY 7, 2007", "bg": "assets/stills/selita_nick2.jpg", "size": 100}]}

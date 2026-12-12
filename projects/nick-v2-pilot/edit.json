@@ -1,0 +1,982 @@
+{
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "style": "hiphop",
+ "look": "natural",
+ "captions": {
+  "show": false
+ },
+ "transition": 0.35,
+ "cut_lead": 0.05,
+ "tail": 1.8,
+ "music": {
+  "file": "../nick-cannon-list/assets/audio/music_backthen.mp3",
+  "start": 0,
+  "volume": 0.09
+ },
+ "shots": [
+  {
+   "at": 0,
+   "bg": {
+    "vid": "../nick-cannon-list/assets/v2/WR-wo2hHMig.mp4",
+    "start": 8.75,
+    "crop": [
+     0.02,
+     0.08,
+     0.92,
+     0.98
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "Netflix \u00b7 Raising the Cannons (2026)"
+    }
+   ]
+  },
+  {
+   "at": 5,
+   "bg": {
+    "vid": "../nick-cannon-list/assets/v2/WR-wo2hHMig.mp4",
+    "start": 18.1,
+    "crop": [
+     0.02,
+     0.08,
+     0.92,
+     0.98
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "Netflix \u00b7 Raising the Cannons (2026)"
+    }
+   ]
+  },
+  {
+   "at": 8,
+   "bg": {
+    "img": "assets/gfx/tree_0.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.04
+    ],
+    "pop": false
+   },
+   "cut": true
+  },
+  {
+   "at": 14,
+   "bg": {
+    "vid": "../nick-cannon-list/assets/v2/9ypQQ0DN-ec.mp4",
+    "start": 14.0,
+    "crop": [
+     0.05,
+     0.1,
+     0.85,
+     0.9
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2022",
+     "at": 15
+    }
+   ]
+  },
+  {
+   "at": 25,
+   "bg": {
+    "img": "assets/gfx/tree_1.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.0
+    ],
+    "pop": false
+   },
+   "cut": false
+  },
+  {
+   "at": 27,
+   "bg": {
+    "img": "assets/gfx/tree_2.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.0
+    ],
+    "pop": false
+   },
+   "cut": true
+  },
+  {
+   "at": 29,
+   "bg": {
+    "img": "assets/gfx/tree_3.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.0
+    ],
+    "pop": false
+   },
+   "cut": true
+  },
+  {
+   "at": 33,
+   "bg": {
+    "img": "assets/gfx/tree_4.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.0
+    ],
+    "pop": false
+   },
+   "cut": true
+  },
+  {
+   "at": 35,
+   "bg": {
+    "img": "assets/gfx/tree_5.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.0
+    ],
+    "pop": false
+   },
+   "cut": true
+  },
+  {
+   "at": 38,
+   "bg": {
+    "img": "assets/gfx/tree_6.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.0
+    ],
+    "pop": false
+   },
+   "cut": true
+  },
+  {
+   "at": 40,
+   "bg": {
+    "vid": "../nick-cannon-list/assets/v2/WR-wo2hHMig.mp4",
+    "start": 54.0,
+    "crop": [
+     0.02,
+     0.08,
+     0.92,
+     0.98
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "Netflix \u00b7 Raising the Cannons (2026)"
+    }
+   ]
+  },
+  {
+   "at": 50,
+   "bg": {
+    "vid": "../nick-cannon-list/assets/v2/WR-wo2hHMig.mp4",
+    "start": 57.22,
+    "crop": [
+     0.02,
+     0.08,
+     0.92,
+     0.98
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "Netflix \u00b7 Raising the Cannons (2026)"
+    }
+   ]
+  },
+  {
+   "at": 55,
+   "bg": {
+    "vid": "../nick-cannon-list/assets/real/UqfLVDIZcP8.mp4",
+    "start": 119.9,
+    "crop": [
+     0.03,
+     0.03,
+     0.97,
+     0.97
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 65,
+   "bg": {
+    "img": "../nick-cannon-list/assets/cards/cnn_gown.jpg",
+    "mode": "card",
+    "rot": -2.5,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 71,
+   "bg": {
+    "img": "../nick-cannon-list/assets/cards/love_nc.jpg",
+    "mode": "card",
+    "rot": 2.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 74,
+   "bg": {
+    "img": "assets/stills/selita_nick.jpg",
+    "mode": "card",
+    "rot": -1.8,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 78,
+   "bg": {
+    "vid": "../nick-cannon-list/assets/v2/WR-wo2hHMig.mp4",
+    "start": 82.41,
+    "crop": [
+     0.02,
+     0.08,
+     0.92,
+     0.98
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "Netflix \u00b7 Raising the Cannons (2026)"
+    }
+   ]
+  },
+  {
+   "at": 96,
+   "bg": {
+    "img": "assets/gfx/title_list.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.04
+    ],
+    "pop": false
+   },
+   "flash": true
+  },
+  {
+   "at": 106,
+   "bg": {
+    "vid": "../nick-cannon-list/assets/v2/LCel5idVuZg.mp4",
+    "start": 19.5,
+    "crop": [
+     0.13,
+     0.13,
+     0.87,
+     0.87
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "flash": true,
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2002"
+    },
+    {
+     "kind": "lower",
+     "title": "NICK CANNON",
+     "sub": "Age 22",
+     "at": 107
+    }
+   ]
+  },
+  {
+   "at": 115,
+   "bg": {
+    "vid": "../nick-cannon-list/assets/v2/LCel5idVuZg.mp4",
+    "start": 96.0,
+    "crop": [
+     0.13,
+     0.13,
+     0.87,
+     0.87
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 123,
+   "bg": {
+    "vid": "../nick-cannon-list/assets/real/pYh6aNsS0fE.mp4",
+    "start": 55.2,
+    "crop": [
+     0.0,
+     0.0,
+     0.86,
+     0.86
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2003"
+    }
+   ]
+  },
+  {
+   "at": 135,
+   "bg": {
+    "vid": "../nick-cannon-list/assets/real/pYh6aNsS0fE.mp4",
+    "start": 51.0,
+    "crop": [
+     0.0,
+     0.0,
+     0.86,
+     0.86
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "lower",
+     "title": "CHRISTINA MILIAN",
+     "sub": "Singer & actress",
+     "at": 139
+    }
+   ]
+  },
+  {
+   "at": 141,
+   "bg": {
+    "img": "../nick-cannon-list/assets/cards/love_nc.jpg",
+    "mode": "card",
+    "rot": 2.4,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 155,
+   "bg": {
+    "vid": "../nick-cannon-list/assets/v2/KFbPnbA55M4.mp4",
+    "start": 71.0,
+    "crop": [
+     0.22,
+     0.0,
+     0.78,
+     0.9
+    ],
+    "fit": true,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2019"
+    }
+   ]
+  },
+  {
+   "at": 165,
+   "bg": {
+    "vid": "../nick-cannon-list/assets/v2/KFbPnbA55M4.mp4",
+    "start": 65.2,
+    "crop": [
+     0.22,
+     0.0,
+     0.78,
+     0.9
+    ],
+    "fit": true,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "Christina Milian \u00b7 2019"
+    }
+   ]
+  },
+  {
+   "at": 210,
+   "bg": {
+    "vid": "../nick-cannon-list/assets/v2/KFbPnbA55M4.mp4",
+    "start": 72.2,
+    "crop": [
+     0.22,
+     0.0,
+     0.78,
+     0.9
+    ],
+    "fit": true,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 219,
+   "bg": {
+    "vid": "../nick-cannon-list/assets/v2/KFbPnbA55M4.mp4",
+    "start": 85.3,
+    "crop": [
+     0.22,
+     0.0,
+     0.78,
+     0.9
+    ],
+    "fit": true,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "Christina Milian \u00b7 2019"
+    }
+   ]
+  },
+  {
+   "at": 258,
+   "bg": {
+    "vid": "../nick-cannon-list/assets/v2/y9mDcpQWkkE.mp4",
+    "start": 38.0,
+    "crop": [
+     0.1,
+     0.06,
+     0.9,
+     0.86
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2007"
+    }
+   ]
+  },
+  {
+   "at": 267,
+   "bg": {
+    "vid": "../nick-cannon-list/assets/v2/y9mDcpQWkkE.mp4",
+    "start": 56.35,
+    "crop": [
+     0.1,
+     0.0,
+     0.9,
+     0.8
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "Nick Cannon \u00b7 2007 interview"
+    }
+   ]
+  },
+  {
+   "at": 292,
+   "bg": {
+    "vid": "../nick-cannon-list/assets/v2/y9mDcpQWkkE.mp4",
+    "start": 85.0,
+    "crop": [
+     0.1,
+     0.0,
+     0.9,
+     0.8
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "cut": true,
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "Nick Cannon \u00b7 2007 interview"
+    }
+   ]
+  },
+  {
+   "at": 303,
+   "bg": {
+    "img": "../nick-cannon-list/assets/cards/e_glasses.jpg",
+    "mode": "card",
+    "rot": -2.2,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2023"
+    }
+   ]
+  },
+  {
+   "at": 312,
+   "bg": {
+    "img": "../nick-cannon-list/assets/cards/love_c.jpg",
+    "mode": "card",
+    "rot": 1.6,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "stamp",
+     "text": "1 WOMAN \u00b7 0 KIDS",
+     "at": 324,
+     "size": 58,
+     "box": "#E0161E",
+     "pos": "lower"
+    }
+   ]
+  },
+  {
+   "at": 329,
+   "bg": {
+    "vid": "../nick-cannon-list/assets/v2/CZAWweWhLDY.mp4",
+    "start": 1.0,
+    "crop": [
+     0.04,
+     0.04,
+     0.96,
+     0.96
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "flash": true,
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2006"
+    }
+   ]
+  },
+  {
+   "at": 337,
+   "bg": {
+    "vid": "../nick-cannon-list/assets/v2/CZAWweWhLDY.mp4",
+    "start": 57.0,
+    "crop": [
+     0.04,
+     0.04,
+     0.96,
+     0.96
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "lower",
+     "title": "KIM KARDASHIAN",
+     "sub": "Hyde, Hollywood",
+     "at": 348
+    }
+   ]
+  },
+  {
+   "at": 353,
+   "bg": {
+    "img": "../nick-cannon-list/assets/cards/zo_check.jpg",
+    "mode": "card",
+    "rot": -2.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2012"
+    }
+   ]
+  },
+  {
+   "at": 364,
+   "bg": {
+    "img": "assets/gfx/quote_stern.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 372,
+   "bg": {
+    "vid": "../nick-cannon-list/assets/v2/0fPt8j_Gbvg.mp4",
+    "start": 41.6,
+    "crop": [
+     0.04,
+     0.04,
+     0.96,
+     0.96
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2014"
+    }
+   ]
+  },
+  {
+   "at": 381,
+   "bg": {
+    "vid": "../nick-cannon-list/assets/v2/0fPt8j_Gbvg.mp4",
+    "start": 30.0,
+    "crop": [
+     0.04,
+     0.04,
+     0.96,
+     0.96
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 393,
+   "bg": {
+    "img": "assets/gfx/quote_headline.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 401,
+   "bg": {
+    "img": "assets/stills/kim_nick_car.jpg",
+    "mode": "card",
+    "rot": 2.2,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "stamp",
+     "text": "2 WOMEN \u00b7 0 KIDS",
+     "at": 401,
+     "size": 58,
+     "box": "#E0161E",
+     "pos": "lower"
+    }
+   ]
+  },
+  {
+   "at": 407,
+   "bg": {
+    "img": "assets/stills/sel_a.jpg",
+    "mode": "card",
+    "rot": -1.6,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "flash": true,
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2007"
+    }
+   ]
+  },
+  {
+   "at": 419,
+   "bg": {
+    "img": "assets/stills/sel_b.jpg",
+    "mode": "card",
+    "rot": 2.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "lower",
+     "title": "SELITA EBANKS",
+     "sub": "Victoria's Secret model",
+     "at": 422
+    }
+   ]
+  },
+  {
+   "at": 424,
+   "bg": {
+    "img": "assets/stills/selita_nick2.jpg",
+    "mode": "card",
+    "rot": -2.5,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "MAY 7, 2007",
+     "at": 429
+    }
+   ]
+  },
+  {
+   "at": 436,
+   "bg": {
+    "img": "assets/gfx/title_marry.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 449,
+   "bg": {
+    "img": "assets/stills/selita_nick.jpg",
+    "mode": "card",
+    "rot": 2.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 454,
+   "bg": {
+    "vid": "../nick-cannon-list/assets/v2/y9mDcpQWkkE.mp4",
+    "start": 20.0,
+    "crop": [
+     0.1,
+     0.06,
+     0.9,
+     0.86
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 463,
+   "bg": {
+    "img": "assets/stills/sel_d.jpg",
+    "mode": "card",
+    "rot": -1.8,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "OCT 2007"
+    }
+   ]
+  },
+  {
+   "at": 469,
+   "bg": {
+    "img": "assets/stills/sel_c.jpg",
+    "mode": "card",
+    "rot": 2.4,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 482,
+   "bg": {
+    "img": "assets/gfx/quote_selita.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 504,
+   "bg": {
+    "img": "assets/stills/selita_nick2.jpg",
+    "mode": "card",
+    "rot": -2.2,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "stamp",
+     "text": "3 WOMEN \u00b7 1 RING \u00b7 0 KIDS",
+     "at": 504,
+     "size": 58,
+     "box": "#E0161E",
+     "pos": "lower"
+    }
+   ]
+  },
+  {
+   "at": 511,
+   "bg": {
+    "vid": "../nick-cannon-list/assets/v2/h3fN_AZ9EVM.mp4",
+    "start": 33.0,
+    "crop": [
+     0.0,
+     0.1,
+     0.9,
+     1.0
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2008"
+    }
+   ]
+  },
+  {
+   "at": 519,
+   "bg": {
+    "vid": "../nick-cannon-list/assets/real/UqfLVDIZcP8.mp4",
+    "start": 120.0,
+    "crop": [
+     0.03,
+     0.03,
+     0.97,
+     0.97
+    ],
+    "zoom": [
+     1.0,
+     1.08
+    ]
+   },
+   "flash": true
+  }
+ ]
+}

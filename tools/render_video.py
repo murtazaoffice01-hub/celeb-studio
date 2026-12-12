@@ -23,6 +23,7 @@ edit.json shot fields
                "fit": true (show the cropped picture whole on a blurred copy), "zoom": [z0,z1]}
               {"split": [pathA, pathB], "focus": [[x,y],[x,y]]}
               {"color": "#hex"}           gradient card
+              card photos pop in (scale up with a small overshoot); "pop": false turns it off
     cut       true = hard cut into this shot (default is a crossfade of edit "transition" s)
     flash     white flash on the cut
     sfx       "whoosh" | "impact" (names from edit.json "sfx")
@@ -32,6 +33,7 @@ edit.json shot fields
               {"kind": "counter", "value", "prefix", "at", "tag", "color", "count_s"}
               {"kind": "lower", "title", "sub", "at"}
               {"kind": "date", "text", "at"}   small year tag, top-left
+              {"kind": "src", "text", "at"}    small source label, bottom-right (soundbites)
               {"kind": "vs"}
     glitch    RGB-split glitch for 3 frames on the cut (hip-hop style)
 
@@ -72,6 +74,12 @@ YELLOW, RED, WHITE = "#FFE600", "#FF2B2B", "#FFFFFF"
 POS = {"center": (0.5, 0.45), "top": (0.5, 0.16), "upper": (0.5, 0.3), "lower": (0.5, 0.64)}
 
 W, H, FPS = 1920, 1080, 30
+
+
+def P(proj, rel) -> Path:
+    """A project-relative path, normalised (Windows refuses long paths that still contain '..')."""
+    import os
+    return Path(os.path.normpath(proj / rel))
 
 
 @functools.lru_cache(maxsize=None)
@@ -142,31 +150,45 @@ def img_mode(im: Image.Image, bg: dict) -> str:
     return mode
 
 
+def card_parts(im: Image.Image, bg: dict, CW: int, CH: int):
+    """A photo as a tilted white-border print: (blurred background, print sprite, print centre)."""
+    focus = bg.get("focus", (0.5, 0.35))
+    back = darken(cover(im, CW, CH, focus).filter(ImageFilter.GaussianBlur(40)), 0.5)
+    fh = min(round(CH * 0.74), round(im.height * 1.8), round(CW * 0.66 * im.height / im.width))
+    fg = ImageOps.expand(im.resize((round(im.width * fh / im.height), fh), Image.LANCZOS),
+                         border=16, fill="white")
+    sh = Image.new("RGBA", (fg.width + 80, fg.height + 80), (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rectangle([40, 40, 40 + fg.width, 40 + fg.height], fill=(0, 0, 0, 190))
+    sh = sh.filter(ImageFilter.GaussianBlur(18))
+    sh.paste(fg, (28, 28))
+    sh = sh.rotate(bg.get("rot", -2.5), expand=True, resample=Image.BICUBIC)
+    cx = {"left": 0.3, "center": 0.5, "right": 0.7}[bg.get("side", "center")] * CW
+    return back, sh, (cx, CH / 2)
+
+
+def back_out(t: float) -> float:
+    """0 -> 1 with a small overshoot (a print landing on the table)."""
+    t = min(max(t, 0.0), 1.0) - 1
+    return 1 + 2.2 * t ** 3 + 1.2 * t ** 2
+
+
 def build_canvas(bg: dict, proj: Path) -> Image.Image:
     CW, CH = round(W * 1.25), round(H * 1.25)
     if "img" in bg:
-        im = Image.open(proj / bg["img"]).convert("RGB")
+        im = Image.open(P(proj, bg["img"])).convert("RGB")
         focus = bg.get("focus", (0.5, 0.35))
         mode = img_mode(im, bg)
         if mode == "full":
             return finish(cover(im, CW, CH, focus), bg)
         if mode == "fit":
             return finish(fit_on_blur(im, CW, CH, 0.86, bg.get("side", "center")), bg)
-        back = darken(cover(im, CW, CH, focus).filter(ImageFilter.GaussianBlur(40)), 0.5)
-        fh = min(round(CH * 0.74), round(im.height * 1.8), round(CW * 0.66 * im.height / im.width))
-        fg = ImageOps.expand(im.resize((round(im.width * fh / im.height), fh), Image.LANCZOS),
-                             border=16, fill="white")
-        sh = Image.new("RGBA", (fg.width + 80, fg.height + 80), (0, 0, 0, 0))
-        ImageDraw.Draw(sh).rectangle([40, 40, 40 + fg.width, 40 + fg.height], fill=(0, 0, 0, 190))
-        sh = sh.filter(ImageFilter.GaussianBlur(18))
-        sh.paste(fg, (28, 28))
-        sh = sh.rotate(bg.get("rot", -2.5), expand=True, resample=Image.BICUBIC)
-        cx = {"left": 0.3, "center": 0.5, "right": 0.7}[bg.get("side", "center")] * CW
-        back.paste(sh, (round(cx - sh.width / 2), round(CH / 2 - sh.height / 2)), sh)
+        back, sh, (cx, cy) = card_parts(im, bg, CW, CH)
+        back = back.copy()
+        back.paste(sh, (round(cx - sh.width / 2), round(cy - sh.height / 2)), sh)
         return finish(back, {k: v for k, v in bg.items() if k != "blur"})
     if "split" in bg:
-        a = fit_on_blur(Image.open(proj / bg["split"][0]).convert("RGB"), CW // 2, CH, 0.86)
-        b = fit_on_blur(Image.open(proj / bg["split"][1]).convert("RGB"), CW - CW // 2, CH, 0.86)
+        a = fit_on_blur(Image.open(P(proj, bg["split"][0])).convert("RGB"), CW // 2, CH, 0.86)
+        b = fit_on_blur(Image.open(P(proj, bg["split"][1])).convert("RGB"), CW - CW // 2, CH, 0.86)
         c = Image.new("RGB", (CW, CH))
         c.paste(a, (0, 0))
         c.paste(b, (CW // 2, 0))
@@ -362,6 +384,19 @@ def caption_sprite(texts: tuple, active: int, size=68):
 
 
 # ---------------------------------------------------------------- render
+def src_sprite(text):
+    """Small 'SOURCE' label for a real soundbite or clip, bottom-right."""
+    f = font(BOLD, 26)
+    l, t, r, b = f.getbbox(text.upper())
+    w, h = r - l + 40, b - t + 22
+    img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    d.rectangle([0, 0, w, h], fill=(10, 10, 10, 190))
+    d.rectangle([w - 6, 0, w, h], fill=RED)
+    d.text((16 - l, 11 - t), text.upper(), font=f, fill=(240, 240, 240))
+    return img
+
+
 def paste_center(frame, spr, cx, cy, alpha=1.0, scale=1.0):
     if scale != 1.0:
         spr = spr.resize((max(1, round(spr.width * scale)), max(1, round(spr.height * scale))),
@@ -402,6 +437,8 @@ def render(slug: str, preview: bool = False) -> Path:
                 ov["spr"] = lower_sprite(ov["title"], ov.get("sub", ""))
             elif ov["kind"] == "date":
                 ov["spr"] = date_sprite(ov["text"])
+            elif ov["kind"] == "src":
+                ov["spr"] = src_sprite(ov["text"])
             elif ov["kind"] == "vs":
                 ov["spr"] = vs_sprite()
             if ov.get("tag"):
@@ -431,7 +468,7 @@ def render(slug: str, preview: bool = False) -> Path:
     xf_s = edit.get("transition", 0.45)          # crossfade seconds between shots (0 = hard cut)
     xf_n = max(0, int(round(xf_s * FPS)))
     last_base, xf_from = None, None
-    cur, canvas, clip = None, None, None
+    cur, canvas, clip, pop_parts, src_canvas = None, None, None, None, None
     rnd = random.Random(7)
     t_start = time.time()
     for fi in range(nframes):
@@ -444,10 +481,16 @@ def render(slug: str, preview: bool = False) -> Path:
             clip, canvas, cur = None, None, s
             bg = s["bg"]
             if "vid" in bg:
-                clip = Clip(proj / bg["vid"], bg.get("start", 0), s["t1"] - s["t0"] + xf_s, bg.get("reverse"),
+                clip = Clip(P(proj, bg["vid"]), bg.get("start", 0), s["t1"] - s["t0"] + xf_s, bg.get("reverse"),
                             bg.get("crop"), bg.get("fit", False))
             else:
                 canvas = build_canvas(bg, proj)
+                pop_parts = None
+                if "img" in bg and bg.get("pop", True) and img_mode(
+                        Image.open(P(proj, bg["img"])), bg) == "card":
+                    im = Image.open(P(proj, bg["img"])).convert("RGB")
+                    b0, spr0, c0 = card_parts(im, bg, *canvas.size)
+                    pop_parts = (finish(b0, {k: v for k, v in bg.items() if k != "blur"}), spr0, c0)
         lf = int(round((t - s["t0"]) * FPS))
         prog = (t - s["t0"]) / max(0.001, s["t1"] - s["t0"])
         bg = s["bg"]
@@ -471,9 +514,21 @@ def render(slug: str, preview: bool = False) -> Path:
             z = (z0 + (z1 - z0) * smooth(prog)) * punch
             px, py = bg.get("pan", [0, 0])
             CW, CH = canvas.size
-            frame = view(canvas, z, CW / 2 + px * CW * 0.08 * prog + shake[0],
+            src_canvas = canvas
+            POP_N = 11
+            if pop_parts and lf < POP_N:   # the print pops in: scale up with a little overshoot
+                b0, spr0, (pcx, pcy) = pop_parts
+                k = back_out((lf + 1) / POP_N)
+                sc = 0.62 + 0.38 * k
+                sp = spr0.resize((max(1, round(spr0.width * sc)), max(1, round(spr0.height * sc))), Image.BILINEAR)
+                a = min(1.0, (lf + 1) / 4)
+                if a < 1:
+                    sp.putalpha(sp.getchannel("A").point(lambda v: int(v * a)))
+                src_canvas = b0.copy()
+                src_canvas.paste(sp, (round(pcx - sp.width / 2), round(pcy - sp.height / 2)), sp)
+            frame = view(src_canvas, z, CW / 2 + px * CW * 0.08 * prog + shake[0],
                          CH / 2 + py * CH * 0.08 * prog + shake[1])
-        if frame is canvas or (clip and frame is clip.last):
+        if frame is canvas or (not clip and frame is src_canvas) or (clip and frame is clip.last):
             frame = frame.copy()
         if xf_from is not None and lf < xf_n and not s.get("cut"):
             frame = Image.blend(xf_from, frame, smooth((lf + 1) / (xf_n + 1)))
@@ -496,6 +551,13 @@ def render(slug: str, preview: bool = False) -> Path:
                 spr = ov["spr"]
                 x = 70 - 700 * (1 - ease(k / 9))
                 frame.paste(spr, (round(x), H - (250 if not show_caps else 420)), spr)
+                continue
+            if ov["kind"] == "src":
+                spr = ov["spr"]
+                if alpha < 1:
+                    spr = spr.copy()
+                    spr.putalpha(spr.getchannel("A").point(lambda a: int(a * alpha)))
+                frame.paste(spr, (W - spr.width - 56, H - spr.height - 56), spr)
                 continue
             if ov["kind"] == "date":
                 spr = ov["spr"]
@@ -547,7 +609,7 @@ def render(slug: str, preview: bool = False) -> Path:
     cmd = [FFMPEG, "-y", "-v", "error", "-i", str(silent), "-i", str(out / "voiceover.mp3")]
     music = edit.get("music")
     if music:
-        cmd += ["-stream_loop", "-1", "-i", str(proj / music["file"])]  # loops under long videos
+        cmd += ["-stream_loop", "-1", "-i", str(P(proj, music["file"]))]  # loops under long videos
     st = "aresample=48000,aformat=channel_layouts=stereo"
     vfx = (",highpass=f=70,equalizer=f=180:t=q:w=1:g=2,equalizer=f=3200:t=q:w=1.2:g=3,"
            "acompressor=threshold=0.08:ratio=3.5:attack=4:release=90:makeup=1.6") if hiphop else ""
@@ -561,7 +623,8 @@ def render(slug: str, preview: bool = False) -> Path:
         fc.append(f"[2:a]{st},atrim={music.get('start', 0)}:{music.get('start', 0) + D},"
                   f"asetpts=PTS-STARTPTS,volume={music.get('volume', 0.22)}{cuts},afade=t=in:d=0.6,"
                   f"afade=t=out:st={D - 1.6:.2f}:d=1.6[mu0]")
-        fc.append("[mu0][vosc]sidechaincompress=threshold=0.03:ratio=5:attack=15:release=280[mu]")
+        duck = music.get("duck", "threshold=0.015:ratio=9:attack=10:release=420")
+        fc.append(f"[mu0][vosc]sidechaincompress={duck}[mu]")
         mix.append("[mu]")
         idx = 3
     else:
@@ -569,7 +632,7 @@ def render(slug: str, preview: bool = False) -> Path:
     for name, times in events.items():
         if not times:
             continue
-        cmd += ["-i", str(proj / sfx_files[name])]
+        cmd += ["-i", str(P(proj, sfx_files[name]))]
         vol = edit.get("sfx_volume", {}).get(name, 0.5)
         tempo = edit.get("sfx_tempo", {}).get(name)
         slow = f",atempo={tempo},afade=t=in:d=0.08" if tempo else ""
