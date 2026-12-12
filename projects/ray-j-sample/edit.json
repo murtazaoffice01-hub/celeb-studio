@@ -69,17 +69,14 @@
    "at": 9,
    "bg": {
     "vid": "assets/real/enews_sue.mp4",
-    "start": 12.5,
-    "blur": 30,
-    "dark": 0.35
+    "start": 12.5
    }
   },
   {
    "at": 20,
-   "glitch": true,
    "bg": {
     "vid": "assets/real/onewish.mp4",
-    "start": 8
+    "start": 79.4
    },
    "overlays": [
     {
@@ -105,16 +102,17 @@
    ]
   },
   {
-   "at": 38,
+   "at": 31,
    "bg": {
-    "vid": "assets/broll/static.mp4",
-    "start": 3,
-    "dark": 0.2
+    "img": "assets/img/kim_2007.jpg",
+    "zoom": [
+     1.0,
+     1.05
+    ]
    }
   },
   {
    "at": 40,
-   "glitch": true,
    "bg": {
     "vid": "assets/real/enews_sue.mp4",
     "start": 79
@@ -136,9 +134,8 @@
   {
    "at": 45,
    "bg": {
-    "vid": "assets/broll/vhs.mp4",
-    "start": 0,
-    "dark": 0.3
+    "vid": "assets/real/shayshay.mp4",
+    "start": 112
    }
   },
   {
@@ -151,9 +148,9 @@
   {
    "at": 64,
    "bg": {
-    "vid": "assets/broll/money.mp4",
-    "start": 0,
-    "dark": 0.45
+    "vid": "assets/real/ap_sue.mp4",
+    "start": 0.5,
+    "dark": 0.35
    },
    "overlays": [
     {
@@ -173,6 +170,19 @@
    "bg": {
     "vid": "assets/real/shayshay.mp4",
     "start": 91
+   }
+  },
+  {
+   "at": 78,
+   "bg": {
+    "split": [
+     "assets/img/rayj_2011.jpg",
+     "assets/img/kim_2009.jpg"
+    ],
+    "zoom": [
+     1.0,
+     1.04
+    ]
    }
   },
   {
@@ -272,7 +282,6 @@
   },
   {
    "at": 136,
-   "glitch": true,
    "bg": {
     "vid": "assets/real/tvc_divorce4.mp4",
     "start": 86
@@ -294,7 +303,6 @@
   },
   {
    "at": 151,
-   "glitch": true,
    "bg": {
     "vid": "assets/real/tvc_divorce4.mp4",
     "start": 31
@@ -316,11 +324,9 @@
   },
   {
    "at": 170,
-   "glitch": true,
    "bg": {
-    "vid": "assets/broll/vhs.mp4",
-    "start": 4,
-    "reverse": true,
+    "vid": "assets/real/onewish.mp4",
+    "start": 159,
     "dark": 0.45
    },
    "overlays": [
@@ -332,5 +338,6 @@
     }
    ]
   }
- ]
+ ],
+ "look": "natural"
 }

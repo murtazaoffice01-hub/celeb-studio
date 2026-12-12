@@ -26,8 +26,11 @@ Before any command below: `git pull` so you have the latest daily research.
 
 ## Edit style (the creator's rules, from feedback on the first sample)
 
-- **Hip-hop edit, not pop.** `"style": "hiphop"`: straight cuts, RGB-glitch on some cuts, film grain,
-  dark contrasty grade. No white flashes, no screen shake, no bouncing text.
+- **Realistic, not "AI".** `"look": "natural"` (default): real colours, no film grain, no RGB
+  glitch, no zoom punch, light vignette. The creator said grain + glitch + dark grade made real
+  clips look AI-made. Overlays still fade/slide in (`"style": "hiphop"`); no flashes, shake or bounce.
+- **No black VHS / static / "PLAY" screens.** They read as irrelevant black filler. Every shot shows
+  a person or a real thing from the story.
 - **No whoosh/impact/hit sound effects.** The only SFX is a soft, slowed cash sound on a money
   amount (`sfx_tempo` ≈ 0.75, volume ≈ 0.3).
 - **Minimal text, maximum visuals.** Allowed on screen: word captions, a small name lower-third the
@@ -45,11 +48,12 @@ Before any command below: `git pull` so you have the latest daily research.
   photos.
 - **Pacing: a shot every 3–5 s** (average ~3 s), not faster — 1.5 s cuts disturbed the viewer.
   Glitch only on 4–5 big moments, not every cut. Picture changes on the word it illustrates.
-- **Real footage first: 75–85% real, 15–25% stock.** Show the person being talked about: interviews,
+- **Real footage first: stock at the minimum (0–15%), ideally none.** Show the person being talked about: interviews,
   official music videos, the reality show, news segments, event photos. Find clips with
   `python -m yt_dlp "ytsearch8:<name> <topic>"`, ask the creator before downloading, download
   720p video-only to `projects/<slug>/assets/real/` (git-ignored), `python tools/clip_grid.py <clip>`, and use
-  3–5 s pieces. Stock only for money, court, a tape/VHS, transitions. Skip frames that show
+  3–5 s pieces. Put the money counter over a real clip of the person (darkened), not over stock cash. Mix in the
+  good photos (whole, on blurred background) for eras with no video. Skip frames that show
   minors in focus or anything sexual. Prefer official channels (artist, network, E!, AP).
   Some videos refuse download (403 / bot check): skip them, never use the creator's cookies.
 

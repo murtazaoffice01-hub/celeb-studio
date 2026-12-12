@@ -33,8 +33,11 @@ edit.json shot fields
     glitch    RGB-split glitch for 3 frames on the cut (hip-hop style)
 
 edit.json top-level
-    style       "hiphop" (default): no pop/flash, overlays fade+slide in, film grain,
-                dark contrasty grade, punchier voice. "pop": the old bouncy style.
+    style       "hiphop" (default): no pop/flash, overlays fade+slide in, punchier voice.
+                "pop": the old bouncy style.
+    look        "natural" (default): real colours, no grain, no glitch, no zoom punch, light
+                vignette: real footage looks real (the creator said grain + glitch looked "AI").
+                "gritty": dark contrasty grade, film grain, glitch cuts, punch-in.
     music       {"file", "start", "volume", "cuts": [[word_a, word_b], ...]}
                 cuts = the beat drops out between those words (hip-hop "stop" before a reveal)
     sfx         {"name": file}; sfx_volume {"name": v}; sfx_tempo {"name": 0.5..1}
@@ -179,8 +182,7 @@ class Clip:
     """Streams frames of a video file, already scaled/cropped to W x H."""
 
     def __init__(self, path: Path, start: float, dur: float, reverse: bool):
-        vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},"
-              "eq=contrast=1.08:saturation=0.85")
+        vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}")
         if reverse:
             vf += ",reverse"
         self.p = subprocess.Popen(
@@ -361,6 +363,7 @@ def render(slug: str, preview: bool = False) -> Path:
     W, H = edit.get("size", [1920, 1080])
     FPS = edit.get("fps", 30)
     hiphop = edit.get("style", "hiphop") == "hiphop"
+    gritty = edit.get("look", "natural") == "gritty"
     words = json.loads((proj / "out" / "words.json").read_text(encoding="utf-8"))
     D = words[-1]["end"] + edit.get("tail", 1.2)
     lead = edit.get("cut_lead", 0.05)
@@ -393,7 +396,7 @@ def render(slug: str, preview: bool = False) -> Path:
 
     vign = Image.new("L", (W, H), 0)
     ImageDraw.Draw(vign).ellipse([-W * 0.25, -H * 0.35, W * 1.25, H * 1.35], fill=255)
-    vign = vign.filter(ImageFilter.GaussianBlur(160)).point(lambda v: int((255 - v) * 0.75))
+    vign = vign.filter(ImageFilter.GaussianBlur(160)).point(lambda v: int((255 - v) * (0.75 if gritty else 0.4)))
     black, white = Image.new("RGB", (W, H)), Image.new("RGB", (W, H), "white")
 
     out = proj / "out"
@@ -403,7 +406,7 @@ def render(slug: str, preview: bool = False) -> Path:
              "colorbalance=rs=-0.04:bs=0.06:rh=0.05:bh=-0.04,noise=alls=9:allf=t")
     enc = subprocess.Popen(
         [FFMPEG, "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
-         "-r", str(FPS), "-i", "-"] + (["-vf", grade] if hiphop else []) +
+         "-r", str(FPS), "-i", "-"] + (["-vf", grade if gritty else "eq=contrast=1.03:saturation=1.02"]) +
         ["-c:v", "libx264", "-preset", "veryfast" if preview else "medium",
          "-crf", "19", "-pix_fmt", "yuv420p", str(silent)], stdin=subprocess.PIPE)
 
@@ -426,7 +429,7 @@ def render(slug: str, preview: bool = False) -> Path:
         lf = int(round((t - s["t0"]) * FPS))
         prog = (t - s["t0"]) / max(0.001, s["t1"] - s["t0"])
         bg = s["bg"]
-        punch_amt = 0.03 if hiphop else 0.07
+        punch_amt = 0.0 if not gritty else (0.03 if hiphop else 0.07)
         punch = 1 + punch_amt * max(0.0, 1 - lf / 6) if s.get("punch", True) else 1.0
         shake = [0.0, 0.0]
         for ov in s.get("overlays", []):
@@ -489,7 +492,7 @@ def render(slug: str, preview: bool = False) -> Path:
 
         if s.get("flash") and lf < 4:
             frame = Image.blend(frame, white, [0.85, 0.55, 0.3, 0.12][lf])
-        if s.get("glitch") and lf < 3:
+        if s.get("glitch") and lf < 3 and gritty:
             frame = glitch(frame, lf, rnd)
 
         g = next((g for g in groups if g["start"] - 0.03 <= t < g["end"]), None)
