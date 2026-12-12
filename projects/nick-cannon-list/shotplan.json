@@ -1,0 +1,2404 @@
+{
+ "base": {
+  "music": {
+   "file": "assets/audio/music_hh.mp3",
+   "volume": 0.12,
+   "start": 3.28
+  },
+  "sfx": {
+   "cash": "assets/audio/cash.mp3"
+  },
+  "sfx_volume": {
+   "cash": 0.3
+  },
+  "sfx_tempo": {
+   "cash": 0.75
+  },
+  "look": "natural",
+  "style": "hiphop",
+  "transition": 0.45,
+  "captions": {
+   "show": false
+  },
+  "tail": 1.4
+ },
+ "names": {
+  "Christina Milian": [
+   "CHRISTINA MILIAN",
+   "Girlfriend · Early 2000s"
+  ],
+  "Kim Kardashian": [
+   "KIM KARDASHIAN",
+   "Dated · 2006"
+  ],
+  "Selita Ebanks": [
+   "SELITA EBANKS",
+   "Fiancée · 2007"
+  ],
+  "Mariah Carey": [
+   "MARIAH CAREY",
+   "Wife · 2008–2016"
+  ],
+  "Brittany Bell": [
+   "BRITTANY BELL",
+   "Mother of 3"
+  ],
+  "Abby De La Rosa": [
+   "ABBY DE LA ROSA",
+   "DJ · Mother of 3"
+  ],
+  "Alyssa Scott": [
+   "ALYSSA SCOTT",
+   "Model · Mother of 2"
+  ],
+  "Bre Tiesi": [
+   "BRE TIESI",
+   "Selling Sunset · Mother of 1"
+  ],
+  "LaNisha Cole": [
+   "LANISHA COLE",
+   "Model · Mother of 1"
+  ]
+ },
+ "years": true,
+ "target": 3.6,
+ "segments": [
+  {
+   "from": "Twelve children",
+   "pool": [
+    {
+     "card": "assets/cards/today_moms.jpg"
+    }
+   ]
+  },
+  {
+   "from": "And in the trailer for",
+   "pool": [
+    {
+     "vid": "assets/real/62RHPPyNb14.mp4",
+     "start": 89.8,
+     "end": 96.6,
+     "crop": [
+      0.12,
+      0,
+      0.92,
+      0.8
+     ]
+    },
+    {
+     "vid": "assets/real/WR-wo2hHMig.mp4",
+     "start": 42.2,
+     "end": 48.2,
+     "crop": [
+      0,
+      0.1,
+      0.86,
+      0.96
+     ]
+    },
+    {
+     "card": "assets/cards/tr_bre_nick.jpg"
+    },
+    {
+     "vid": "assets/real/WR-wo2hHMig.mp4",
+     "start": 64.3,
+     "end": 70.0,
+     "crop": [
+      0,
+      0.1,
+      0.86,
+      0.96
+     ]
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "lower",
+     "title": "NICK CANNON",
+     "sub": "Host · Father of 12"
+    }
+   ]
+  },
+  {
+   "from": "Her mom Mariah Carey Nick",
+   "pool": [
+    {
+     "card": "assets/cards/cnn_smile.jpg"
+    },
+    {
+     "vid": "assets/real/UqfLVDIZcP8.mp4",
+     "start": 117.8,
+     "end": 123.3
+    },
+    {
+     "card": "assets/cards/cnn_laugh.jpg"
+    }
+   ]
+  },
+  {
+   "from": "So how does a kid",
+   "pool": [
+    {
+     "vid": "assets/real/toGHTTAO6bg.mp4",
+     "start": 132.0,
+     "end": 146.5,
+     "crop": [
+      0.05,
+      0,
+      0.93,
+      0.88
+     ]
+    },
+    {
+     "card": "assets/cards/e_bet.jpg"
+    },
+    {
+     "vid": "assets/real/e8cX9PRH9tw.mp4",
+     "start": 197.5,
+     "end": 210.3,
+     "crop": [
+      0.04,
+      0.05,
+      0.86,
+      0.87
+     ]
+    }
+   ]
+  },
+  {
+   "from": "all eight episodes of Raising",
+   "pool": [
+    {
+     "vid": "assets/real/WR-wo2hHMig.mp4",
+     "start": 54.3,
+     "end": 59.4,
+     "crop": [
+      0,
+      0.1,
+      0.86,
+      0.96
+     ]
+    },
+    {
+     "card": "assets/cards/tr_mother.jpg"
+    },
+    {
+     "vid": "assets/real/5vZ5fsBIsAc.mp4",
+     "start": 24.2,
+     "end": 31.6,
+     "crop": [
+      0.08,
+      0,
+      0.88,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "from": "fights The trailer already showed",
+   "pool": [
+    {
+     "card": "assets/cards/tr_hosp.jpg"
+    },
+    {
+     "vid": "assets/real/WR-wo2hHMig.mp4",
+     "start": 44.2,
+     "end": 48.2,
+     "crop": [
+      0,
+      0.1,
+      0.86,
+      0.96
+     ]
+    },
+    {
+     "vid": "assets/real/62RHPPyNb14.mp4",
+     "start": 52.5,
+     "end": 59.5,
+     "crop": [
+      0.12,
+      0,
+      0.92,
+      0.8
+     ]
+    },
+    {
+     "vid": "assets/real/toGHTTAO6bg.mp4",
+     "start": 71.5,
+     "end": 79.5,
+     "crop": [
+      0.05,
+      0,
+      0.93,
+      0.88
+     ]
+    }
+   ]
+  },
+  {
+   "from": "So before the show tells",
+   "pool": [
+    {
+     "vid": "assets/real/5vZ5fsBIsAc.mp4",
+     "start": 182.0,
+     "end": 199.5,
+     "crop": [
+      0.08,
+      0,
+      0.88,
+      0.8
+     ]
+    },
+    {
+     "card": "assets/cards/nc_tree.jpg"
+    },
+    {
+     "vid": "assets/real/toGHTTAO6bg.mp4",
+     "start": 168.0,
+     "end": 183.5,
+     "crop": [
+      0.05,
+      0,
+      0.93,
+      0.88
+     ]
+    },
+    {
+     "vid": "assets/real/f-zeXn5CKEY.mp4",
+     "start": 37.0,
+     "end": 44.6,
+     "crop": [
+      0.1,
+      0,
+      0.85,
+      0.75
+     ]
+    }
+   ]
+  },
+  {
+   "from": "long Nick Cannon was born",
+   "pool": [
+    {
+     "vid": "assets/real/y9mDcpQWkkE.mp4",
+     "start": 38.8,
+     "end": 46.4,
+     "crop": [
+      0.01,
+      0.13,
+      0.99,
+      0.85
+     ]
+    },
+    {
+     "card": "assets/cards/gma_nick.jpg"
+    },
+    {
+     "vid": "assets/real/y9mDcpQWkkE.mp4",
+     "start": 76.0,
+     "end": 89,
+     "crop": [
+      0,
+      0.06,
+      1,
+      0.81
+     ]
+    },
+    {
+     "vid": "assets/real/5vZ5fsBIsAc.mp4",
+     "start": 24.2,
+     "end": 31.6,
+     "crop": [
+      0.08,
+      0,
+      0.88,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "from": "he made a movie called",
+   "pool": [
+    {
+     "vid": "assets/real/pYh6aNsS0fE.mp4",
+     "start": 51.8,
+     "end": 58.9,
+     "crop": [
+      0.02,
+      0,
+      0.84,
+      0.84
+     ]
+    },
+    {
+     "card": "assets/cards/love_nc.jpg"
+    },
+    {
+     "vid": "assets/real/pYh6aNsS0fE.mp4",
+     "start": 60.5,
+     "end": 66,
+     "crop": [
+      0.02,
+      0,
+      0.84,
+      0.84
+     ]
+    },
+    {
+     "card": "assets/cards/love_c.jpg"
+    }
+   ]
+  },
+  {
+   "from": "But it didn't end well",
+   "pool": [
+    {
+     "vid": "assets/real/pYh6aNsS0fE.mp4",
+     "start": 98.0,
+     "end": 104,
+     "crop": [
+      0.02,
+      0,
+      0.84,
+      0.84
+     ]
+    },
+    {
+     "card": "assets/cards/love_c3.jpg"
+    },
+    {
+     "vid": "assets/real/y9mDcpQWkkE.mp4",
+     "start": 60.5,
+     "end": 66.5,
+     "crop": [
+      0,
+      0.06,
+      1,
+      0.81
+     ]
+    },
+    {
+     "vid": "assets/real/pYh6aNsS0fE.mp4",
+     "start": 54.8,
+     "end": 58.9,
+     "crop": [
+      0.02,
+      0,
+      0.84,
+      0.84
+     ]
+    }
+   ]
+  },
+  {
+   "from": "be And here's the part",
+   "pool": [
+    {
+     "vid": "assets/real/toGHTTAO6bg.mp4",
+     "start": 103.5,
+     "end": 111,
+     "crop": [
+      0.05,
+      0,
+      0.93,
+      0.88
+     ]
+    },
+    {
+     "card": "assets/cards/love_nick.jpg"
+    },
+    {
+     "vid": "assets/real/toGHTTAO6bg.mp4",
+     "start": 71.5,
+     "end": 79.5,
+     "crop": [
+      0.05,
+      0,
+      0.93,
+      0.88
+     ]
+    },
+    {
+     "vid": "assets/real/5vZ5fsBIsAc.mp4",
+     "start": 239.0,
+     "end": 252.6,
+     "crop": [
+      0.08,
+      0,
+      0.88,
+      0.8
+     ]
+    },
+    {
+     "vid": "assets/real/QDqDcrEHD6U.mp4",
+     "start": 100.0,
+     "end": 105.8,
+     "crop": [
+      0.12,
+      0,
+      0.84,
+      0.72
+     ]
+    }
+   ]
+  },
+  {
+   "from": "headlines Around 2006 Nick Cannon",
+   "pool": [
+    {
+     "vid": "assets/real/e8cX9PRH9tw.mp4",
+     "start": 212.8,
+     "end": 241,
+     "crop": [
+      0.04,
+      0.05,
+      0.86,
+      0.87
+     ]
+    },
+    {
+     "card": "assets/cards/gma_nick.jpg"
+    },
+    {
+     "vid": "assets/real/e8cX9PRH9tw.mp4",
+     "start": 119.0,
+     "end": 133.5,
+     "crop": [
+      0.04,
+      0.05,
+      0.86,
+      0.87
+     ]
+    },
+    {
+     "vid": "assets/real/ibMymYQ_-QM.mp4",
+     "start": 25.0,
+     "end": 33,
+     "crop": [
+      0.12,
+      0.02,
+      0.86,
+      0.76
+     ]
+    },
+    {
+     "card": "assets/cards/e_beanie.jpg"
+    }
+   ]
+  },
+  {
+   "from": "That interview came out in 2012",
+   "pool": [
+    {
+     "vid": "assets/real/ibMymYQ_-QM.mp4",
+     "start": 77.8,
+     "end": 85.3,
+     "crop": [
+      0.12,
+      0.02,
+      0.86,
+      0.76
+     ]
+    },
+    {
+     "card": "assets/cards/cnn_whitehat.jpg"
+    },
+    {
+     "vid": "assets/real/e8cX9PRH9tw.mp4",
+     "start": 269.0,
+     "end": 278,
+     "crop": [
+      0.04,
+      0.05,
+      0.86,
+      0.87
+     ]
+    }
+   ]
+  },
+  {
+   "from": "Mariah's response became one of",
+   "pool": [
+    {
+     "vid": "assets/real/VgIrbwUwILk.mp4",
+     "start": 60.8,
+     "end": 68.4,
+     "crop": [
+      0.1,
+      0,
+      0.9,
+      0.8
+     ]
+    },
+    {
+     "card": "assets/cards/et_mariah.jpg"
+    },
+    {
+     "vid": "assets/real/UqfLVDIZcP8.mp4",
+     "start": 99.0,
+     "end": 104.5
+    }
+   ]
+  },
+  {
+   "from": "was dating Victoria's Secret model",
+   "pool": [
+    {
+     "vid": "assets/real/y9mDcpQWkkE.mp4",
+     "start": 76.0,
+     "end": 89,
+     "crop": [
+      0,
+      0.06,
+      1,
+      0.81
+     ]
+    },
+    {
+     "vid": "assets/real/y9mDcpQWkkE.mp4",
+     "start": 38.8,
+     "end": 46.4,
+     "crop": [
+      0.01,
+      0.13,
+      0.99,
+      0.85
+     ]
+    },
+    {
+     "card": "assets/cards/uk_nick.jpg"
+    }
+   ]
+  },
+  {
+   "from": "And about five months later",
+   "pool": [
+    {
+     "vid": "assets/real/y9mDcpQWkkE.mp4",
+     "start": 60.5,
+     "end": 66.5,
+     "crop": [
+      0,
+      0.06,
+      1,
+      0.81
+     ]
+    },
+    {
+     "vid": "assets/real/y9mDcpQWkkE.mp4",
+     "start": 66.8,
+     "end": 75.5,
+     "crop": [
+      0.01,
+      0.13,
+      0.99,
+      0.85
+     ]
+    },
+    {
+     "card": "assets/cards/e_berlin.jpg"
+    },
+    {
+     "vid": "assets/real/y9mDcpQWkkE.mp4",
+     "start": 82.0,
+     "end": 89,
+     "crop": [
+      0,
+      0.06,
+      1,
+      0.81
+     ]
+    }
+   ]
+  },
+  {
+   "from": "courthouse Three women now An",
+   "pool": [
+    {
+     "vid": "assets/real/toGHTTAO6bg.mp4",
+     "start": 71.5,
+     "end": 79.5,
+     "crop": [
+      0.05,
+      0,
+      0.93,
+      0.88
+     ]
+    },
+    {
+     "card": "assets/cards/zo_dds.jpg"
+    },
+    {
+     "vid": "assets/real/u7Fy13bEykM.mp4",
+     "start": 64.0,
+     "end": 85,
+     "crop": [
+      0.03,
+      0,
+      0.83,
+      0.8
+     ]
+    },
+    {
+     "card": "assets/cards/cnn_kiss.jpg"
+    }
+   ]
+  },
+  {
+   "from": "The story actually starts back",
+   "pool": [
+    {
+     "vid": "assets/real/u7Fy13bEykM.mp4",
+     "start": 9.0,
+     "end": 44,
+     "crop": [
+      0.03,
+      0,
+      0.83,
+      0.8
+     ]
+    },
+    {
+     "card": "assets/cards/cnn_whitehat.jpg"
+    },
+    {
+     "vid": "assets/real/u7Fy13bEykM.mp4",
+     "start": 44.0,
+     "end": 85,
+     "crop": [
+      0.03,
+      0,
+      0.83,
+      0.8
+     ]
+    },
+    {
+     "vid": "assets/real/u7Fy13bEykM.mp4",
+     "start": 29.0,
+     "end": 44,
+     "crop": [
+      0.03,
+      0,
+      0.83,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "from": "Mariah needed a love interest",
+   "pool": [
+    {
+     "vid": "assets/real/UqfLVDIZcP8.mp4",
+     "start": 117.8,
+     "end": 123.3
+    },
+    {
+     "card": "assets/cards/bb_mc_hug.jpg"
+    },
+    {
+     "vid": "assets/real/UqfLVDIZcP8.mp4",
+     "start": 245.5,
+     "end": 251.5
+    },
+    {
+     "card": "assets/cards/bb_mc_party.jpg"
+    }
+   ]
+  },
+  {
+   "from": "they got married A surprise",
+   "pool": [
+    {
+     "card": "assets/cards/cnn_gown.jpg"
+    },
+    {
+     "vid": "assets/real/zvlg3YXc460.mp4",
+     "start": 221.0,
+     "end": 226.4,
+     "crop": [
+      0.05,
+      0,
+      0.95,
+      0.7
+     ]
+    },
+    {
+     "card": "assets/cards/cnn_close.jpg"
+    },
+    {
+     "vid": "assets/real/VgIrbwUwILk.mp4",
+     "start": 103.8,
+     "end": 109.6,
+     "crop": [
+      0.1,
+      0,
+      0.9,
+      0.8
+     ]
+    },
+    {
+     "card": "assets/cards/e_mc_tux.jpg"
+    },
+    {
+     "vid": "assets/real/UqfLVDIZcP8.mp4",
+     "start": 206.0,
+     "end": 211
+    }
+   ]
+  },
+  {
+   "from": "For a while it worked",
+   "pool": [
+    {
+     "vid": "assets/real/ibMymYQ_-QM.mp4",
+     "start": 77.8,
+     "end": 85.3,
+     "crop": [
+      0.12,
+      0.02,
+      0.86,
+      0.76
+     ]
+    },
+    {
+     "card": "assets/cards/cnn_xxx.jpg"
+    }
+   ]
+  },
+  {
+   "from": "in 2012 Nick got scary news",
+   "pool": [
+    {
+     "vid": "assets/real/zvlg3YXc460.mp4",
+     "start": 63.0,
+     "end": 94,
+     "crop": [
+      0.14,
+      0,
+      0.84,
+      0.7
+     ]
+    },
+    {
+     "card": "assets/cards/gma_hosp.jpg"
+    },
+    {
+     "vid": "assets/real/zvlg3YXc460.mp4",
+     "start": 42.0,
+     "end": 55.5,
+     "crop": [
+      0.14,
+      0,
+      0.84,
+      0.7
+     ]
+    },
+    {
+     "vid": "assets/real/zvlg3YXc460.mp4",
+     "start": 126.0,
+     "end": 137,
+     "crop": [
+      0.14,
+      0,
+      0.84,
+      0.7
+     ]
+    }
+   ]
+  },
+  {
+   "from": "the year before something happy",
+   "pool": [
+    {
+     "card": "assets/cards/qd_oscars.jpg"
+    },
+    {
+     "vid": "assets/real/UqfLVDIZcP8.mp4",
+     "start": 99.0,
+     "end": 104.5
+    },
+    {
+     "vid": "assets/real/zvlg3YXc460.mp4",
+     "start": 207.0,
+     "end": 217.5,
+     "crop": [
+      0.14,
+      0,
+      0.84,
+      0.7
+     ]
+    },
+    {
+     "card": "assets/cards/vg_vow.jpg"
+    }
+   ]
+  },
+  {
+   "from": "old From the outside it",
+   "pool": [
+    {
+     "card": "assets/cards/cnn_redfull.jpg"
+    },
+    {
+     "vid": "assets/real/UqfLVDIZcP8.mp4",
+     "start": 201.0,
+     "end": 211
+    },
+    {
+     "card": "assets/cards/e_mc_butler.jpg"
+    },
+    {
+     "vid": "assets/real/zvlg3YXc460.mp4",
+     "start": 211.0,
+     "end": 217.5,
+     "crop": [
+      0.14,
+      0,
+      0.84,
+      0.7
+     ]
+    }
+   ]
+  },
+  {
+   "from": "confirmed it himself He said",
+   "pool": [
+    {
+     "vid": "assets/real/UKJA2h13KVg.mp4",
+     "start": 8.0,
+     "end": 20.5,
+     "crop": [
+      0.1,
+      0.03,
+      0.84,
+      0.79
+     ]
+    },
+    {
+     "card": "assets/cards/vg_event.jpg"
+    },
+    {
+     "vid": "assets/real/VgIrbwUwILk.mp4",
+     "start": 103.8,
+     "end": 109.6,
+     "crop": [
+      0.1,
+      0,
+      0.9,
+      0.8
+     ]
+    },
+    {
+     "vid": "assets/real/ibMymYQ_-QM.mp4",
+     "start": 25.0,
+     "end": 33,
+     "crop": [
+      0.12,
+      0.02,
+      0.86,
+      0.76
+     ]
+    },
+    {
+     "card": "assets/cards/cnn_reddress.jpg"
+    },
+    {
+     "vid": "assets/real/u7Fy13bEykM.mp4",
+     "start": 74.0,
+     "end": 85,
+     "crop": [
+      0.03,
+      0,
+      0.83,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "from": "money And to be fair",
+   "pool": [
+    {
+     "vid": "assets/real/VgIrbwUwILk.mp4",
+     "start": 60.8,
+     "end": 68.4,
+     "crop": [
+      0.1,
+      0,
+      0.9,
+      0.8
+     ]
+    },
+    {
+     "card": "assets/cards/gma_mc.jpg"
+    },
+    {
+     "vid": "assets/real/UKJA2h13KVg.mp4",
+     "start": 62.3,
+     "end": 69.3,
+     "crop": [
+      0.15,
+      0,
+      0.85,
+      0.66
+     ]
+    }
+   ]
+  },
+  {
+   "from": "In the new Netflix trailer",
+   "pool": [
+    {
+     "vid": "assets/real/WR-wo2hHMig.mp4",
+     "start": 64.3,
+     "end": 70.0,
+     "crop": [
+      0,
+      0.1,
+      0.86,
+      0.96
+     ]
+    },
+    {
+     "card": "assets/cards/cnn_leather.jpg"
+    },
+    {
+     "vid": "assets/real/5vZ5fsBIsAc.mp4",
+     "start": 188.0,
+     "end": 199.5,
+     "crop": [
+      0.08,
+      0,
+      0.88,
+      0.8
+     ]
+    },
+    {
+     "vid": "assets/real/62RHPPyNb14.mp4",
+     "start": 52.5,
+     "end": 59.5,
+     "crop": [
+      0.12,
+      0,
+      0.92,
+      0.8
+     ]
+    },
+    {
+     "card": "assets/cards/cnn_kiss.jpg"
+    }
+   ]
+  },
+  {
+   "from": "kids After Mariah Nick started",
+   "pool": [
+    {
+     "card": "assets/cards/uk_bb_nick.jpg"
+    },
+    {
+     "vid": "assets/real/UKJA2h13KVg.mp4",
+     "start": 12.0,
+     "end": 20.5,
+     "crop": [
+      0.1,
+      0.03,
+      0.84,
+      0.79
+     ]
+    },
+    {
+     "vid": "assets/real/Zo81P8XbsvY.mp4",
+     "start": 191.8,
+     "end": 211,
+     "crop": [
+      0.15,
+      0,
+      0.85,
+      0.7
+     ]
+    },
+    {
+     "card": "assets/cards/nc_tree.jpg"
+    },
+    {
+     "vid": "assets/real/e6dFiG-icmo.mp4",
+     "start": 26.0,
+     "end": 35,
+     "crop": [
+      0.1,
+      0,
+      0.9,
+      0.8
+     ]
+    },
+    {
+     "vid": "assets/real/5vZ5fsBIsAc.mp4",
+     "start": 244.0,
+     "end": 252.6,
+     "crop": [
+      0.08,
+      0,
+      0.88,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "from": "Golden Nick posted the date",
+   "pool": [
+    {
+     "vid": "assets/real/UKJA2h13KVg.mp4",
+     "start": 65.3,
+     "end": 69.3,
+     "crop": [
+      0.15,
+      0,
+      0.85,
+      0.66
+     ]
+    },
+    {
+     "card": "assets/cards/zo_dds.jpg"
+    },
+    {
+     "vid": "assets/real/Zo81P8XbsvY.mp4",
+     "start": 199.8,
+     "end": 211,
+     "crop": [
+      0.15,
+      0,
+      0.85,
+      0.7
+     ]
+    },
+    {
+     "vid": "assets/real/5vZ5fsBIsAc.mp4",
+     "start": 24.2,
+     "end": 31.6,
+     "crop": [
+      0.08,
+      0,
+      0.88,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "from": "Then the next few years",
+   "pool": [
+    {
+     "vid": "assets/real/f-zeXn5CKEY.mp4",
+     "start": 37.0,
+     "end": 44.6,
+     "crop": [
+      0.1,
+      0,
+      0.85,
+      0.75
+     ]
+    },
+    {
+     "card": "assets/cards/zo_turban.jpg"
+    },
+    {
+     "vid": "assets/real/e6dFiG-icmo.mp4",
+     "start": 105.6,
+     "end": 111.6,
+     "crop": [
+      0.1,
+      0,
+      0.9,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "from": "things started moving at a",
+   "pool": [
+    {
+     "vid": "assets/real/e6dFiG-icmo.mp4",
+     "start": 0.2,
+     "end": 13,
+     "crop": [
+      0.15,
+      0,
+      0.93,
+      0.78
+     ]
+    },
+    {
+     "card": "assets/cards/abby_photo.jpg"
+    },
+    {
+     "vid": "assets/real/e6dFiG-icmo.mp4",
+     "start": 64.0,
+     "end": 84,
+     "crop": [
+      0.15,
+      0,
+      0.93,
+      0.78
+     ]
+    }
+   ]
+  },
+  {
+   "from": "women Nine days later on",
+   "pool": [
+    {
+     "card": "assets/cards/today_moms.jpg"
+    },
+    {
+     "vid": "assets/real/5vZ5fsBIsAc.mp4",
+     "start": 298.0,
+     "end": 310.6,
+     "crop": [
+      0.08,
+      0,
+      0.88,
+      0.8
+     ]
+    },
+    {
+     "vid": "assets/real/QDqDcrEHD6U.mp4",
+     "start": 72.6,
+     "end": 81.4,
+     "crop": [
+      0.12,
+      0,
+      0.84,
+      0.72
+     ]
+    },
+    {
+     "card": "assets/cards/e_bet.jpg"
+    }
+   ]
+  },
+  {
+   "from": "And Nick knew how that",
+   "pool": [
+    {
+     "vid": "assets/real/QDqDcrEHD6U.mp4",
+     "start": 106.0,
+     "end": 118.5,
+     "crop": [
+      0.12,
+      0,
+      0.84,
+      0.72
+     ]
+    },
+    {
+     "card": "assets/cards/e_beanie.jpg"
+    },
+    {
+     "vid": "assets/real/QDqDcrEHD6U.mp4",
+     "start": 38.2,
+     "end": 52.4,
+     "crop": [
+      0.12,
+      0,
+      0.84,
+      0.72
+     ]
+    }
+   ]
+  },
+  {
+   "from": "Nick stood in front of",
+   "pool": [
+    {
+     "vid": "assets/real/Zo81P8XbsvY.mp4",
+     "start": 29.5,
+     "end": 73.5,
+     "crop": [
+      0.12,
+      0.02,
+      0.86,
+      0.76
+     ]
+    },
+    {
+     "vid": "assets/real/Zo81P8XbsvY.mp4",
+     "start": 87.0,
+     "end": 109.5,
+     "crop": [
+      0.12,
+      0.02,
+      0.86,
+      0.76
+     ]
+    },
+    {
+     "vid": "assets/real/Zo81P8XbsvY.mp4",
+     "start": 145.0,
+     "end": 157,
+     "crop": [
+      0.12,
+      0.02,
+      0.86,
+      0.76
+     ]
+    },
+    {
+     "vid": "assets/real/Zo81P8XbsvY.mp4",
+     "start": 172.5,
+     "end": 184.5,
+     "crop": [
+      0.12,
+      0.02,
+      0.86,
+      0.76
+     ]
+    }
+   ]
+  },
+  {
+   "from": "February 2022 Nick went on a",
+   "pool": [
+    {
+     "vid": "assets/real/e8cX9PRH9tw.mp4",
+     "start": 119.0,
+     "end": 133.5,
+     "crop": [
+      0.04,
+      0.05,
+      0.86,
+      0.87
+     ]
+    },
+    {
+     "card": "assets/cards/e_red.jpg"
+    },
+    {
+     "vid": "assets/real/e8cX9PRH9tw.mp4",
+     "start": 269.0,
+     "end": 278,
+     "crop": [
+      0.04,
+      0.05,
+      0.86,
+      0.87
+     ]
+    },
+    {
+     "vid": "assets/real/e8cX9PRH9tw.mp4",
+     "start": 219.8,
+     "end": 241,
+     "crop": [
+      0.04,
+      0.05,
+      0.86,
+      0.87
+     ]
+    },
+    {
+     "vid": "assets/real/ibMymYQ_-QM.mp4",
+     "start": 77.8,
+     "end": 85.3,
+     "crop": [
+      0.12,
+      0.02,
+      0.86,
+      0.76
+     ]
+    }
+   ]
+  },
+  {
+   "from": "knows The women didn't always",
+   "pool": [
+    {
+     "vid": "assets/real/e6dFiG-icmo.mp4",
+     "start": 72.0,
+     "end": 84,
+     "crop": [
+      0.15,
+      0,
+      0.93,
+      0.78
+     ]
+    },
+    {
+     "card": "assets/cards/abby_photo.jpg"
+    },
+    {
+     "vid": "assets/real/e6dFiG-icmo.mp4",
+     "start": 84.0,
+     "end": 105,
+     "crop": [
+      0.15,
+      0,
+      0.93,
+      0.78
+     ]
+    }
+   ]
+  },
+  {
+   "from": "Bre Tiesi the real estate",
+   "pool": [
+    {
+     "vid": "assets/real/NC_yjHXAtnI.mp4",
+     "start": 42.5,
+     "end": 48.5,
+     "crop": [
+      0.2,
+      0,
+      0.96,
+      0.76
+     ]
+    },
+    {
+     "card": "assets/cards/tr_bre.jpg"
+    },
+    {
+     "vid": "assets/real/WR-wo2hHMig.mp4",
+     "start": 54.3,
+     "end": 59.4,
+     "crop": [
+      0,
+      0.1,
+      0.86,
+      0.96
+     ]
+    },
+    {
+     "vid": "assets/real/62RHPPyNb14.mp4",
+     "start": 89.8,
+     "end": 96.6,
+     "crop": [
+      0.12,
+      0,
+      0.92,
+      0.8
+     ]
+    },
+    {
+     "card": "assets/cards/nc_bre.jpg"
+    },
+    {
+     "vid": "assets/real/WR-wo2hHMig.mp4",
+     "start": 46.2,
+     "end": 48.2,
+     "crop": [
+      0,
+      0.1,
+      0.86,
+      0.96
+     ]
+    },
+    {
+     "vid": "assets/real/5vZ5fsBIsAc.mp4",
+     "start": 192.0,
+     "end": 199.5,
+     "crop": [
+      0.08,
+      0,
+      0.88,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "from": "Nick's reply He joked that",
+   "pool": [
+    {
+     "vid": "assets/real/62RHPPyNb14.mp4",
+     "start": 52.5,
+     "end": 59.5,
+     "crop": [
+      0.12,
+      0,
+      0.92,
+      0.8
+     ]
+    },
+    {
+     "card": "assets/cards/tr_bre_nick.jpg"
+    },
+    {
+     "vid": "assets/real/toGHTTAO6bg.mp4",
+     "start": 152.0,
+     "end": 166,
+     "crop": [
+      0.05,
+      0,
+      0.93,
+      0.88
+     ]
+    },
+    {
+     "vid": "assets/real/5vZ5fsBIsAc.mp4",
+     "start": 24.2,
+     "end": 31.6,
+     "crop": [
+      0.08,
+      0,
+      0.88,
+      0.8
+     ]
+    },
+    {
+     "card": "assets/cards/nc_bre2.jpg"
+    }
+   ]
+  },
+  {
+   "from": "LaNisha Cole who you might",
+   "pool": [
+    {
+     "card": "assets/cards/today_moms.jpg"
+    },
+    {
+     "vid": "assets/real/5vZ5fsBIsAc.mp4",
+     "start": 239.0,
+     "end": 252.6,
+     "crop": [
+      0.08,
+      0,
+      0.88,
+      0.8
+     ]
+    },
+    {
+     "card": "assets/cards/e_glasses.jpg"
+    }
+   ]
+  },
+  {
+   "from": "And then nine days later",
+   "pool": [
+    {
+     "card": "assets/cards/uk_bb_nick.jpg"
+    },
+    {
+     "vid": "assets/real/Zo81P8XbsvY.mp4",
+     "start": 191.8,
+     "end": 211,
+     "crop": [
+      0.15,
+      0,
+      0.85,
+      0.7
+     ]
+    },
+    {
+     "card": "assets/cards/nc_tree.jpg"
+    },
+    {
+     "vid": "assets/real/QDqDcrEHD6U.mp4",
+     "start": 100.0,
+     "end": 105.8,
+     "crop": [
+      0.12,
+      0,
+      0.84,
+      0.72
+     ]
+    }
+   ]
+  },
+  {
+   "from": "Ten kids Six women Nine",
+   "pool": [
+    {
+     "vid": "assets/real/5vZ5fsBIsAc.mp4",
+     "start": 182.0,
+     "end": 199.5,
+     "crop": [
+      0.08,
+      0,
+      0.88,
+      0.8
+     ]
+    },
+    {
+     "card": "assets/cards/e_bet.jpg"
+    },
+    {
+     "vid": "assets/real/toGHTTAO6bg.mp4",
+     "start": 152.0,
+     "end": 166,
+     "crop": [
+      0.05,
+      0,
+      0.93,
+      0.88
+     ]
+    },
+    {
+     "vid": "assets/real/QDqDcrEHD6U.mp4",
+     "start": 106.0,
+     "end": 118.5,
+     "crop": [
+      0.12,
+      0,
+      0.84,
+      0.72
+     ]
+    }
+   ]
+  },
+  {
+   "from": "Abby De La Rosa gave",
+   "pool": [
+    {
+     "vid": "assets/real/e6dFiG-icmo.mp4",
+     "start": 84.0,
+     "end": 105,
+     "crop": [
+      0.15,
+      0,
+      0.93,
+      0.78
+     ]
+    },
+    {
+     "card": "assets/cards/abby_photo.jpg"
+    },
+    {
+     "vid": "assets/real/e6dFiG-icmo.mp4",
+     "start": 133.8,
+     "end": 141.6,
+     "crop": [
+      0.1,
+      0,
+      0.9,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "from": "passed Alyssa Scott gave birth",
+   "pool": [
+    {
+     "card": "assets/cards/today_moms.jpg"
+    },
+    {
+     "vid": "assets/real/5vZ5fsBIsAc.mp4",
+     "start": 303.0,
+     "end": 310.6,
+     "crop": [
+      0.08,
+      0,
+      0.88,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "from": "women Let's do the math",
+   "pool": [
+    {
+     "card": "assets/cards/nc_tree.jpg"
+    },
+    {
+     "vid": "assets/real/62RHPPyNb14.mp4",
+     "start": 52.5,
+     "end": 59.5,
+     "crop": [
+      0.12,
+      0,
+      0.92,
+      0.8
+     ]
+    },
+    {
+     "vid": "assets/real/toGHTTAO6bg.mp4",
+     "start": 138.0,
+     "end": 146.5,
+     "crop": [
+      0.05,
+      0,
+      0.93,
+      0.88
+     ]
+    },
+    {
+     "card": "assets/cards/zo_check.jpg"
+    }
+   ]
+  },
+  {
+   "from": "The obvious question everybody asked",
+   "pool": [
+    {
+     "vid": "assets/real/F8LE9WkIdH4.mp4",
+     "start": 5.5,
+     "end": 9.4,
+     "crop": [
+      0.05,
+      0,
+      0.79,
+      0.74
+     ],
+     "dark": 0.35
+    },
+    {
+     "vid": "assets/real/toGHTTAO6bg.mp4",
+     "start": 168.0,
+     "end": 183.5,
+     "crop": [
+      0.05,
+      0,
+      0.93,
+      0.88
+     ],
+     "dark": 0.35
+    },
+    {
+     "vid": "assets/real/F8LE9WkIdH4.mp4",
+     "start": 33.5,
+     "end": 39.5,
+     "crop": [
+      0.05,
+      0,
+      0.79,
+      0.74
+     ],
+     "dark": 0.35
+    },
+    {
+     "vid": "assets/real/e8cX9PRH9tw.mp4",
+     "start": 212.8,
+     "end": 241,
+     "crop": [
+      0.04,
+      0.05,
+      0.86,
+      0.87
+     ],
+     "dark": 0.35
+    },
+    {
+     "vid": "assets/real/5vZ5fsBIsAc.mp4",
+     "start": 239.0,
+     "end": 252.6,
+     "crop": [
+      0.08,
+      0,
+      0.88,
+      0.8
+     ],
+     "dark": 0.35
+    },
+    {
+     "vid": "assets/real/zvlg3YXc460.mp4",
+     "start": 63.0,
+     "end": 94,
+     "crop": [
+      0.14,
+      0,
+      0.84,
+      0.7
+     ],
+     "dark": 0.35
+    },
+    {
+     "vid": "assets/real/QDqDcrEHD6U.mp4",
+     "start": 72.6,
+     "end": 81.4,
+     "crop": [
+      0.12,
+      0,
+      0.84,
+      0.72
+     ],
+     "dark": 0.35
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "counter",
+     "value": 3000000,
+     "prefix": "$",
+     "at_phrase": "three million dollars",
+     "tag": "ESTIMATE",
+     "size": 118,
+     "sfx": "cash",
+     "count_s": 1.6
+    }
+   ]
+  },
+  {
+   "from": "June 2024 he made headlines again",
+   "pool": [
+    {
+     "vid": "assets/real/QDqDcrEHD6U.mp4",
+     "start": 38.2,
+     "end": 52.4,
+     "crop": [
+      0.12,
+      0,
+      0.84,
+      0.72
+     ],
+     "dark": 0.35
+    },
+    {
+     "vid": "assets/real/5vZ5fsBIsAc.mp4",
+     "start": 298.0,
+     "end": 310.6,
+     "crop": [
+      0.08,
+      0,
+      0.88,
+      0.8
+     ],
+     "dark": 0.35
+    },
+    {
+     "vid": "assets/real/toGHTTAO6bg.mp4",
+     "start": 132.0,
+     "end": 146.5,
+     "crop": [
+      0.05,
+      0,
+      0.93,
+      0.88
+     ],
+     "dark": 0.35
+    },
+    {
+     "vid": "assets/real/62RHPPyNb14.mp4",
+     "start": 89.8,
+     "end": 96.6,
+     "crop": [
+      0.12,
+      0,
+      0.92,
+      0.8
+     ],
+     "dark": 0.35
+    },
+    {
+     "vid": "assets/real/F8LE9WkIdH4.mp4",
+     "start": 33.5,
+     "end": 39.5,
+     "crop": [
+      0.05,
+      0,
+      0.79,
+      0.74
+     ],
+     "dark": 0.35
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "counter",
+     "value": 10000000,
+     "prefix": "$",
+     "at_phrase": "ten million dollars",
+     "tag": "INSURANCE",
+     "size": 118,
+     "sfx": "cash",
+     "count_s": 1.6
+    }
+   ]
+  },
+  {
+   "from": "Nick has lived with lupus",
+   "pool": [
+    {
+     "vid": "assets/real/zvlg3YXc460.mp4",
+     "start": 126.0,
+     "end": 137,
+     "crop": [
+      0.14,
+      0,
+      0.84,
+      0.7
+     ]
+    },
+    {
+     "card": "assets/cards/gma_hosp.jpg"
+    },
+    {
+     "vid": "assets/real/zvlg3YXc460.mp4",
+     "start": 300.0,
+     "end": 316,
+     "crop": [
+      0.14,
+      0,
+      0.84,
+      0.7
+     ]
+    }
+   ]
+  },
+  {
+   "from": "November 2024 he said on his",
+   "pool": [
+    {
+     "vid": "assets/real/5vZ5fsBIsAc.mp4",
+     "start": 27.2,
+     "end": 31.6,
+     "crop": [
+      0.08,
+      0,
+      0.88,
+      0.8
+     ]
+    },
+    {
+     "card": "assets/cards/e_beanie.jpg"
+    },
+    {
+     "vid": "assets/real/QDqDcrEHD6U.mp4",
+     "start": 110.0,
+     "end": 118.5,
+     "crop": [
+      0.12,
+      0,
+      0.84,
+      0.72
+     ]
+    }
+   ]
+  },
+  {
+   "from": "just three days after the",
+   "pool": [
+    {
+     "card": "assets/cards/e_hosp.jpg"
+    },
+    {
+     "vid": "assets/real/5vZ5fsBIsAc.mp4",
+     "start": 182.0,
+     "end": 199.5,
+     "crop": [
+      0.08,
+      0,
+      0.88,
+      0.8
+     ]
+    },
+    {
+     "card": "assets/cards/e_glasses.jpg"
+    }
+   ]
+  },
+  {
+   "from": "In the trailer you hear",
+   "pool": [
+    {
+     "card": "assets/cards/tr_hosp.jpg"
+    },
+    {
+     "vid": "assets/real/5vZ5fsBIsAc.mp4",
+     "start": 239.0,
+     "end": 252.6,
+     "crop": [
+      0.08,
+      0,
+      0.88,
+      0.8
+     ]
+    },
+    {
+     "card": "assets/cards/tr_mother.jpg"
+    }
+   ]
+  },
+  {
+   "from": "Abby De La Rosa said",
+   "pool": [
+    {
+     "vid": "assets/real/e6dFiG-icmo.mp4",
+     "start": 64.0,
+     "end": 84,
+     "crop": [
+      0.15,
+      0,
+      0.93,
+      0.78
+     ]
+    },
+    {
+     "card": "assets/cards/abby_photo.jpg"
+    },
+    {
+     "vid": "assets/real/e6dFiG-icmo.mp4",
+     "start": 0.2,
+     "end": 13,
+     "crop": [
+      0.15,
+      0,
+      0.93,
+      0.78
+     ]
+    }
+   ]
+  },
+  {
+   "from": "Bre Tiesi said something similar",
+   "pool": [
+    {
+     "vid": "assets/real/NC_yjHXAtnI.mp4",
+     "start": 42.5,
+     "end": 48.5,
+     "crop": [
+      0.2,
+      0,
+      0.96,
+      0.76
+     ]
+    },
+    {
+     "card": "assets/cards/nc_bre.jpg"
+    },
+    {
+     "vid": "assets/real/WR-wo2hHMig.mp4",
+     "start": 42.2,
+     "end": 48.2,
+     "crop": [
+      0,
+      0.1,
+      0.86,
+      0.96
+     ]
+    },
+    {
+     "card": "assets/cards/tr_mother.jpg"
+    }
+   ]
+  },
+  {
+   "from": "family So picture it Six",
+   "pool": [
+    {
+     "card": "assets/cards/today_moms.jpg"
+    },
+    {
+     "vid": "assets/real/WR-wo2hHMig.mp4",
+     "start": 64.3,
+     "end": 70.0,
+     "crop": [
+      0,
+      0.1,
+      0.86,
+      0.96
+     ]
+    },
+    {
+     "vid": "assets/real/5vZ5fsBIsAc.mp4",
+     "start": 298.0,
+     "end": 310.6,
+     "crop": [
+      0.08,
+      0,
+      0.88,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "from": "on November 17th, 2026 And it's intense",
+   "pool": [
+    {
+     "vid": "assets/real/WR-wo2hHMig.mp4",
+     "start": 44.2,
+     "end": 48.2,
+     "crop": [
+      0,
+      0.1,
+      0.86,
+      0.96
+     ]
+    },
+    {
+     "card": "assets/cards/tr_close.jpg"
+    },
+    {
+     "vid": "assets/real/62RHPPyNb14.mp4",
+     "start": 52.5,
+     "end": 59.5,
+     "crop": [
+      0.12,
+      0,
+      0.92,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "from": "Then come the twins Moroccan",
+   "pool": [
+    {
+     "vid": "assets/real/WR-wo2hHMig.mp4",
+     "start": 65.3,
+     "end": 70.0,
+     "crop": [
+      0,
+      0.1,
+      0.86,
+      0.96
+     ]
+    },
+    {
+     "card": "assets/cards/e_mc_tux.jpg"
+    },
+    {
+     "vid": "assets/real/62RHPPyNb14.mp4",
+     "start": 89.8,
+     "end": 96.6,
+     "crop": [
+      0.12,
+      0,
+      0.92,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "from": "Abby accuses him of manipulation",
+   "pool": [
+    {
+     "vid": "assets/real/WR-wo2hHMig.mp4",
+     "start": 54.3,
+     "end": 59.4,
+     "crop": [
+      0,
+      0.1,
+      0.86,
+      0.96
+     ]
+    },
+    {
+     "card": "assets/cards/tr_mother.jpg"
+    }
+   ]
+  },
+  {
+   "from": "And at the end Nick",
+   "pool": [
+    {
+     "vid": "assets/real/toGHTTAO6bg.mp4",
+     "start": 168.0,
+     "end": 183.5,
+     "crop": [
+      0.05,
+      0,
+      0.93,
+      0.88
+     ]
+    },
+    {
+     "card": "assets/cards/gma_nick.jpg"
+    },
+    {
+     "vid": "assets/real/5vZ5fsBIsAc.mp4",
+     "start": 298.0,
+     "end": 310.6,
+     "crop": [
+      0.08,
+      0,
+      0.88,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "from": "consequences So where does Nick",
+   "pool": [
+    {
+     "vid": "assets/real/5vZ5fsBIsAc.mp4",
+     "start": 239.0,
+     "end": 252.6,
+     "crop": [
+      0.08,
+      0,
+      0.88,
+      0.8
+     ]
+    },
+    {
+     "card": "assets/cards/nc_tree.jpg"
+    },
+    {
+     "vid": "assets/real/e6dFiG-icmo.mp4",
+     "start": 0.2,
+     "end": 13,
+     "crop": [
+      0.15,
+      0,
+      0.93,
+      0.78
+     ]
+    },
+    {
+     "vid": "assets/real/VgIrbwUwILk.mp4",
+     "start": 60.8,
+     "end": 68.4,
+     "crop": [
+      0.1,
+      0,
+      0.9,
+      0.8
+     ]
+    },
+    {
+     "card": "assets/cards/uk_bb_nick.jpg"
+    },
+    {
+     "vid": "assets/real/NC_yjHXAtnI.mp4",
+     "start": 42.5,
+     "end": 48.5,
+     "crop": [
+      0.2,
+      0,
+      0.96,
+      0.76
+     ]
+    }
+   ]
+  },
+  {
+   "from": "he walked the red carpet",
+   "pool": [
+    {
+     "vid": "assets/real/e6dFiG-icmo.mp4",
+     "start": 133.8,
+     "end": 141.6,
+     "crop": [
+      0.1,
+      0,
+      0.9,
+      0.8
+     ]
+    },
+    {
+     "card": "assets/cards/abby_photo.jpg"
+    }
+   ]
+  },
+  {
+   "from": "he said something else that",
+   "pool": [
+    {
+     "vid": "assets/real/toGHTTAO6bg.mp4",
+     "start": 132.0,
+     "end": 146.5,
+     "crop": [
+      0.05,
+      0,
+      0.93,
+      0.88
+     ]
+    },
+    {
+     "card": "assets/cards/e_glasses.jpg"
+    },
+    {
+     "vid": "assets/real/5vZ5fsBIsAc.mp4",
+     "start": 24.2,
+     "end": 31.6,
+     "crop": [
+      0.08,
+      0,
+      0.88,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "from": "at the whole list Christina",
+   "pool": [
+    {
+     "card": "assets/cards/love_nc.jpg"
+    },
+    {
+     "vid": "assets/real/pYh6aNsS0fE.mp4",
+     "start": 51.8,
+     "end": 58.9,
+     "crop": [
+      0.02,
+      0,
+      0.84,
+      0.84
+     ]
+    }
+   ]
+  },
+  {
+   "from": "story Kim Kardashian It ended",
+   "pool": [
+    {
+     "vid": "assets/real/e8cX9PRH9tw.mp4",
+     "start": 227.8,
+     "end": 241,
+     "crop": [
+      0.04,
+      0.05,
+      0.86,
+      0.87
+     ]
+    }
+   ]
+  },
+  {
+   "from": "Selita Ebanks A Times Square proposal",
+   "pool": [
+    {
+     "vid": "assets/real/y9mDcpQWkkE.mp4",
+     "start": 60.5,
+     "end": 66.5,
+     "crop": [
+      0,
+      0.06,
+      1,
+      0.81
+     ]
+    }
+   ]
+  },
+  {
+   "from": "five months Mariah Carey A",
+   "pool": [
+    {
+     "card": "assets/cards/cnn_gown.jpg"
+    },
+    {
+     "vid": "assets/real/UqfLVDIZcP8.mp4",
+     "start": 117.8,
+     "end": 123.3
+    }
+   ]
+  },
+  {
+   "from": "And then six mothers Twelve",
+   "pool": [
+    {
+     "card": "assets/cards/today_moms.jpg"
+    }
+   ]
+  },
+  {
+   "from": "Do you see it Nick",
+   "pool": [
+    {
+     "vid": "assets/real/y9mDcpQWkkE.mp4",
+     "start": 38.8,
+     "end": 46.4,
+     "crop": [
+      0.01,
+      0.13,
+      0.99,
+      0.85
+     ]
+    },
+    {
+     "card": "assets/cards/cnn_redfull.jpg"
+    }
+   ]
+  },
+  {
+   "from": "But every time a relationship",
+   "pool": [
+    {
+     "vid": "assets/real/toGHTTAO6bg.mp4",
+     "start": 168.0,
+     "end": 183.5,
+     "crop": [
+      0.05,
+      0,
+      0.93,
+      0.88
+     ]
+    },
+    {
+     "card": "assets/cards/gma_nick.jpg"
+    },
+    {
+     "vid": "assets/real/e8cX9PRH9tw.mp4",
+     "start": 214.8,
+     "end": 241,
+     "crop": [
+      0.04,
+      0.05,
+      0.86,
+      0.87
+     ]
+    }
+   ]
+  },
+  {
+   "from": "him Now his own kids",
+   "pool": [
+    {
+     "vid": "assets/real/WR-wo2hHMig.mp4",
+     "start": 64.3,
+     "end": 70.0,
+     "crop": [
+      0,
+      0.1,
+      0.86,
+      0.96
+     ]
+    }
+   ]
+  },
+  {
+   "from": "have been back together So",
+   "pool": [
+    {
+     "vid": "assets/real/toGHTTAO6bg.mp4",
+     "start": 136.0,
+     "end": 146.5,
+     "crop": [
+      0.05,
+      0,
+      0.93,
+      0.88
+     ]
+    },
+    {
+     "vid": "assets/real/62RHPPyNb14.mp4",
+     "start": 89.8,
+     "end": 96.6,
+     "crop": [
+      0.12,
+      0,
+      0.92,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "from": "in the comments",
+   "pool": [
+    {
+     "img": "assets/cards/tr_close.jpg",
+     "mode": "full"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "stamp",
+     "text": "THE NICK CANNON LIST",
+     "size": 116,
+     "pos": "center",
+     "at_phrase": "in the comments"
+    }
+   ]
+  }
+ ]
+}

@@ -71,7 +71,11 @@ In April 2016, a YouTuber named Matt Hosseinzadeh sued them. He said one of thei
 
 In May 2016, they went public with a video called We're Being Sued.
 
+The video was half serious, half funny, which was exactly their style. But the danger was real. A lawsuit like this can cost a small creator everything, even if they win.
+
 And the internet showed up. Other creators started a fundraiser for their legal costs. In three days, it raised more than one hundred and thirty thousand dollars.
+
+The fundraiser was started by Philip DeFranco, one of the biggest news creators on YouTube at the time. Creators who usually competed with each other were suddenly on the same side. Ethan and Hila's side.
 
 Ethan said, they didn't give us money because they like us. People cared because this case could decide what fair use means for everyone on YouTube.
 
@@ -96,6 +100,10 @@ It grew into a full studio show. Guests. Spin-offs. A crew. And for millions of 
 At the same time, Hila built something of her own.
 
 In July 2017, she launched Teddy Fresh, a clothing brand based in Los Angeles. Ethan tweeted that he had never been this excited about anything. By 2019, Teddy Fresh was in stores like Zumiez. In November 2025, she launched a cosmetics line too, called Teddy Glow.
+
+In November 2021, Teddy Fresh even had a Looney Tunes collection with a pop-up shop in Los Angeles. Fans lined up for it.
+
+That's not a merch table anymore. That's a real company. And it had Hila's name on it.
 
 So now there were two businesses. The podcast, with Ethan at the center. And Teddy Fresh, with Hila at the center. And each one helped the other.
 
@@ -201,6 +209,10 @@ A week later, on November 9th, Ethan filed his response. He agreed to joint cust
 
 And in early December, a judge signed an order splitting one of their investment accounts fifty fifty.
 
+That order covered only that one account, and it had to be split within thirty days. Everything else, the support, the property, the businesses, is still waiting for a judge.
+
+Ethan also asked the court to treat what he earns after the separation as his own. So the fight isn't just about the past. It's about who owns the future of everything they built.
+
 So the couple that once fought a federal lawsuit side by side was now on opposite sides of a court case. Against each other.
 
 ## The show without them
@@ -260,6 +272,8 @@ And Ethan is back on camera. For the first time since 2011, he is doing it witho
 ## The pattern
 
 So let's put the whole story together.
+
+News outlets called it a fourteen year marriage. But the relationship itself started in 2007. That's almost twenty years. Almost half of Hila's life.
 
 2007. A Birthright trip. A Holocaust museum. A soldier and a tourist.
 

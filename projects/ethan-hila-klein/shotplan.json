@@ -1,0 +1,1797 @@
+{
+ "base": {
+  "music": {
+   "file": "assets/audio/music_hh.mp3",
+   "volume": 0.12,
+   "start": 3.28
+  },
+  "sfx": {
+   "cash": "assets/audio/cash.mp3"
+  },
+  "sfx_volume": {
+   "cash": 0.3
+  },
+  "sfx_tempo": {
+   "cash": 0.75
+  },
+  "look": "natural",
+  "style": "hiphop",
+  "transition": 0.45,
+  "captions": {
+   "show": false
+  },
+  "tail": 1.4
+ },
+ "names": {
+  "Ethan and Hila Klein": [
+   "ETHAN KLEIN",
+   "h3h3Productions · H3 Podcast"
+  ],
+  "Hila Hacmon": [
+   "HILA HACMON",
+   "Later Hila Klein"
+  ],
+  "Matt Hosseinzadeh": [
+   "MATT HOSSEINZADEH",
+   "Sued them in 2016"
+  ],
+  "Philip DeFranco": [
+   "PHILIP DEFRANCO",
+   "Started the fundraiser"
+  ],
+  "AB Ayad": [
+   "AB AYAD",
+   "H3 producer"
+  ]
+ },
+ "years": true,
+ "target": 3.7,
+ "segments": [
+  {
+   "from": "In July 2026 Ethan and Hila",
+   "pool": [
+    {
+     "vid": "assets/real/PWrDg8cLYgQ.mp4",
+     "start": 25.8,
+     "end": 32.5,
+     "dark": 0.35
+    },
+    {
+     "vid": "assets/real/PWrDg8cLYgQ.mp4",
+     "start": 46.6,
+     "end": 58,
+     "dark": 0.35
+    },
+    {
+     "vid": "assets/real/PWrDg8cLYgQ.mp4",
+     "start": 33.0,
+     "end": 44.5,
+     "dark": 0.35
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "counter",
+     "value": 600000,
+     "prefix": "$",
+     "at_phrase": "six hundred thousand dollars",
+     "tag": "NEW STUDIO",
+     "size": 118,
+     "sfx": "cash",
+     "count_s": 1.6
+    }
+   ]
+  },
+  {
+   "from": "dollars It was the home",
+   "pool": [
+    {
+     "card": "assets/cards/et_streamys.jpg"
+    },
+    {
+     "vid": "assets/real/9eN0CIyF2ok.mp4",
+     "start": 0.0,
+     "end": 14
+    }
+   ]
+  },
+  {
+   "from": "years Three months later Hila",
+   "pool": [
+    {
+     "vid": "assets/real/V97H7LFUArI.mp4",
+     "start": 5.0,
+     "end": 104
+    },
+    {
+     "card": "assets/cards/et_selfie.jpg"
+    },
+    {
+     "vid": "assets/real/V97H7LFUArI.mp4",
+     "start": 35.0,
+     "end": 104
+    }
+   ]
+  },
+  {
+   "from": "days the show was on",
+   "pool": [
+    {
+     "vid": "assets/real/2pBmLSEHBlw.mp4",
+     "start": 0.0,
+     "end": 120
+    },
+    {
+     "card": "assets/cards/et_dog.jpg"
+    }
+   ]
+  },
+  {
+   "from": "And a love story that",
+   "pool": [
+    {
+     "vid": "assets/real/CrKkjXMYFzs.mp4",
+     "start": 14.0,
+     "end": 33
+    },
+    {
+     "card": "assets/cards/met_selfie.jpg"
+    },
+    {
+     "card": "assets/cards/et_divorce.jpg"
+    }
+   ]
+  },
+  {
+   "from": "court Ethan later said it",
+   "pool": [
+    {
+     "vid": "assets/real/2pBmLSEHBlw.mp4",
+     "start": 20.0,
+     "end": 120
+    },
+    {
+     "vid": "assets/real/2pBmLSEHBlw.mp4",
+     "start": 120.0,
+     "end": 240
+    }
+   ]
+  },
+  {
+   "from": "fault But to understand how",
+   "pool": [
+    {
+     "vid": "assets/real/fEGVOysbC8w.mp4",
+     "start": 15.0,
+     "end": 40
+    },
+    {
+     "card": "assets/cards/et_park.jpg"
+    },
+    {
+     "vid": "assets/real/EaJn5wJGr6w.mp4",
+     "start": 40.0,
+     "end": 215
+    },
+    {
+     "card": "assets/cards/wed_kiss.jpg"
+    }
+   ]
+  },
+  {
+   "from": "So let's go back to",
+   "pool": [
+    {
+     "vid": "assets/real/Ec1syKOdlwo.mp4",
+     "start": 60.0,
+     "end": 105
+    },
+    {
+     "card": "assets/cards/met_beanie.jpg"
+    }
+   ]
+  },
+  {
+   "from": "Here's the thing to keep",
+   "pool": [
+    {
+     "vid": "assets/real/EaJn5wJGr6w.mp4",
+     "start": 70.0,
+     "end": 215
+    },
+    {
+     "card": "assets/cards/et_night.jpg"
+    },
+    {
+     "vid": "assets/real/fEGVOysbC8w.mp4",
+     "start": 48.0,
+     "end": 128
+    },
+    {
+     "vid": "assets/real/PWrDg8cLYgQ.mp4",
+     "start": 12.0,
+     "end": 25
+    },
+    {
+     "vid": "assets/real/F4KdTyUx0J8.mp4",
+     "start": 25.0,
+     "end": 42.5
+    }
+   ]
+  },
+  {
+   "from": "So when he broke the",
+   "pool": [
+    {
+     "vid": "assets/real/2pBmLSEHBlw.mp4",
+     "start": 40.0,
+     "end": 120
+    },
+    {
+     "card": "assets/cards/et_streamys.jpg"
+    },
+    {
+     "vid": "assets/real/V97H7LFUArI.mp4",
+     "start": 55.0,
+     "end": 104
+    },
+    {
+     "card": "assets/cards/wed_silhouette.jpg"
+    }
+   ]
+  },
+  {
+   "from": "the end In 2007 Ethan Klein",
+   "pool": [
+    {
+     "card": "assets/cards/met_red.jpg"
+    },
+    {
+     "vid": "assets/real/Ec1syKOdlwo.mp4",
+     "start": 70.0,
+     "end": 105
+    },
+    {
+     "card": "assets/cards/met_beer.jpg"
+    },
+    {
+     "vid": "assets/real/CrKkjXMYFzs.mp4",
+     "start": 17.0,
+     "end": 33
+    }
+   ]
+  },
+  {
+   "from": "trip During the trip the",
+   "pool": [
+    {
+     "vid": "assets/real/Ec1syKOdlwo.mp4",
+     "start": 21.0,
+     "end": 37
+    },
+    {
+     "card": "assets/cards/met_selfie.jpg"
+    }
+   ]
+  },
+  {
+   "from": "And at the time she",
+   "pool": [
+    {
+     "card": "assets/cards/met_idf3.jpg"
+    },
+    {
+     "vid": "assets/real/ytOl5hbTrCY.mp4",
+     "start": 10.0,
+     "end": 37
+    },
+    {
+     "card": "assets/cards/met_idf_bus.jpg"
+    }
+   ]
+  },
+  {
+   "from": "It's not exactly a movie",
+   "pool": [
+    {
+     "vid": "assets/real/Ec1syKOdlwo.mp4",
+     "start": 170.0,
+     "end": 298
+    },
+    {
+     "card": "assets/cards/et_young.jpg"
+    },
+    {
+     "vid": "assets/real/Ec1syKOdlwo.mp4",
+     "start": 25.0,
+     "end": 37
+    },
+    {
+     "vid": "assets/real/Ec1syKOdlwo.mp4",
+     "start": 85.0,
+     "end": 105
+    }
+   ]
+  },
+  {
+   "from": "places He was about 22",
+   "pool": [
+    {
+     "card": "assets/cards/met_beanie.jpg"
+    },
+    {
+     "card": "assets/cards/met_idf_friend.jpg"
+    },
+    {
+     "card": "assets/cards/et_young2.jpg"
+    }
+   ]
+  },
+  {
+   "from": "Years later on their own",
+   "pool": [
+    {
+     "vid": "assets/real/ytOl5hbTrCY.mp4",
+     "start": 50.0,
+     "end": 235
+    },
+    {
+     "card": "assets/cards/met_tent.jpg"
+    },
+    {
+     "vid": "assets/real/ytOl5hbTrCY.mp4",
+     "start": 90.0,
+     "end": 235
+    },
+    {
+     "card": "assets/cards/met_idf_dad.jpg"
+    },
+    {
+     "vid": "assets/real/ytOl5hbTrCY.mp4",
+     "start": 130.0,
+     "end": 235
+    },
+    {
+     "card": "assets/cards/met_hila_mom.jpg"
+    },
+    {
+     "vid": "assets/real/ytOl5hbTrCY.mp4",
+     "start": 170.0,
+     "end": 235
+    }
+   ]
+  },
+  {
+   "from": "And that matters for this",
+   "pool": [
+    {
+     "vid": "assets/real/Ec1syKOdlwo.mp4",
+     "start": 210.0,
+     "end": 298
+    },
+    {
+     "card": "assets/cards/met_idf_group.jpg"
+    },
+    {
+     "vid": "assets/real/Ec1syKOdlwo.mp4",
+     "start": 240.0,
+     "end": 298
+    }
+   ]
+  },
+  {
+   "from": "For a while the couple",
+   "pool": [
+    {
+     "vid": "assets/real/EMaaMq8T7Cg.mp4",
+     "start": 28.0,
+     "end": 48
+    },
+    {
+     "card": "assets/cards/et_young2.jpg"
+    },
+    {
+     "vid": "assets/real/CrKkjXMYFzs.mp4",
+     "start": 67.0,
+     "end": 77.5
+    },
+    {
+     "vid": "assets/real/EMaaMq8T7Cg.mp4",
+     "start": 50.0,
+     "end": 75
+    },
+    {
+     "vid": "assets/real/EaJn5wJGr6w.mp4",
+     "start": 100.0,
+     "end": 215
+    },
+    {
+     "vid": "assets/real/y7mGWz-RfpY.mp4",
+     "start": 106.0,
+     "end": 117
+    }
+   ]
+  },
+  {
+   "from": "thing work On October 10th, 2012 they",
+   "pool": [
+    {
+     "card": "assets/cards/wed_kiss.jpg"
+    },
+    {
+     "vid": "assets/real/DKpAI_7OMy4.mp4",
+     "start": 80.0,
+     "end": 92
+    },
+    {
+     "card": "assets/cards/wed_carry.jpg"
+    },
+    {
+     "card": "assets/cards/wed_silhouette.jpg"
+    }
+   ]
+  },
+  {
+   "from": "they made a video called",
+   "pool": [
+    {
+     "vid": "assets/real/FhQYnvK3khM.mp4",
+     "start": 28.0,
+     "end": 48
+    },
+    {
+     "vid": "assets/real/FhQYnvK3khM.mp4",
+     "start": 160.0,
+     "end": 198
+    },
+    {
+     "vid": "assets/real/FhQYnvK3khM.mp4",
+     "start": 38.0,
+     "end": 48
+    }
+   ]
+  },
+  {
+   "from": "By 2016 h3h3Productions was one of",
+   "pool": [
+    {
+     "vid": "assets/real/CrKkjXMYFzs.mp4",
+     "start": 108.0,
+     "end": 115
+    },
+    {
+     "vid": "assets/real/EaJn5wJGr6w.mp4",
+     "start": 130.0,
+     "end": 215
+    },
+    {
+     "card": "assets/cards/et_dog.jpg"
+    },
+    {
+     "vid": "assets/real/CrKkjXMYFzs.mp4",
+     "start": 213.0,
+     "end": 224.5
+    },
+    {
+     "vid": "assets/real/EaJn5wJGr6w.mp4",
+     "start": 160.0,
+     "end": 215
+    }
+   ]
+  },
+  {
+   "from": "But in 2016 something happened that",
+   "pool": [
+    {
+     "vid": "assets/real/fEGVOysbC8w.mp4",
+     "start": 58.0,
+     "end": 128
+    }
+   ]
+  },
+  {
+   "from": "In April 2016 a YouTuber named",
+   "pool": [
+    {
+     "vid": "assets/real/fEGVOysbC8w.mp4",
+     "start": 68.0,
+     "end": 128
+    },
+    {
+     "card": "assets/cards/won_court.jpg"
+    },
+    {
+     "vid": "assets/real/fEGVOysbC8w.mp4",
+     "start": 88.0,
+     "end": 128
+    }
+   ]
+  },
+  {
+   "from": "In May 2016 they went public",
+   "pool": [
+    {
+     "vid": "assets/real/fEGVOysbC8w.mp4",
+     "start": 108.0,
+     "end": 128
+    },
+    {
+     "vid": "assets/real/fEGVOysbC8w.mp4",
+     "start": 188.0,
+     "end": 275
+    },
+    {
+     "card": "assets/cards/et_park.jpg"
+    },
+    {
+     "vid": "assets/real/fEGVOysbC8w.mp4",
+     "start": 218.0,
+     "end": 275
+    }
+   ]
+  },
+  {
+   "from": "And the internet showed up",
+   "pool": [
+    {
+     "vid": "assets/real/fEGVOysbC8w.mp4",
+     "start": 238.0,
+     "end": 275,
+     "dark": 0.35
+    },
+    {
+     "vid": "assets/real/fEGVOysbC8w.mp4",
+     "start": 138.0,
+     "end": 162,
+     "dark": 0.35
+    },
+    {
+     "vid": "assets/real/EaJn5wJGr6w.mp4",
+     "start": 180.0,
+     "end": 215,
+     "dark": 0.35
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "counter",
+     "value": 130000,
+     "prefix": "$",
+     "at_phrase": "one hundred and thirty thousand",
+     "tag": "RAISED IN 3 DAYS",
+     "size": 118,
+     "sfx": "cash",
+     "count_s": 1.6
+    }
+   ]
+  },
+  {
+   "from": "dollars The fundraiser was started",
+   "pool": [
+    {
+     "vid": "assets/real/fEGVOysbC8w.mp4",
+     "start": 258.0,
+     "end": 275
+    },
+    {
+     "card": "assets/cards/et_selfie.jpg"
+    },
+    {
+     "vid": "assets/real/fEGVOysbC8w.mp4",
+     "start": 150.0,
+     "end": 162
+    }
+   ]
+  },
+  {
+   "from": "Ethan said they didn't give",
+   "pool": [
+    {
+     "vid": "assets/real/fEGVOysbC8w.mp4",
+     "start": 288.0,
+     "end": 316
+    },
+    {
+     "vid": "assets/real/EaJn5wJGr6w.mp4",
+     "start": 60.0,
+     "end": 215
+    },
+    {
+     "card": "assets/cards/et_streamys.jpg"
+    },
+    {
+     "vid": "assets/real/fEGVOysbC8w.mp4",
+     "start": 25.0,
+     "end": 40
+    },
+    {
+     "vid": "assets/real/fEGVOysbC8w.mp4",
+     "start": 302.0,
+     "end": 316
+    }
+   ]
+  },
+  {
+   "from": "Account That was very them",
+   "pool": [
+    {
+     "card": "assets/cards/et_dog.jpg"
+    },
+    {
+     "vid": "assets/real/fEGVOysbC8w.mp4",
+     "start": 118.0,
+     "end": 128
+    },
+    {
+     "vid": "assets/real/EaJn5wJGr6w.mp4",
+     "start": 140.0,
+     "end": 215
+    }
+   ]
+  },
+  {
+   "from": "camera And on August 23rd, 2017 a",
+   "pool": [
+    {
+     "card": "assets/cards/won_court.jpg"
+    },
+    {
+     "vid": "assets/real/9eN0CIyF2ok.mp4",
+     "start": 42.0,
+     "end": 98
+    },
+    {
+     "vid": "assets/real/9eN0CIyF2ok.mp4",
+     "start": 193.0,
+     "end": 231
+    }
+   ]
+  },
+  {
+   "from": "They posted a video called",
+   "pool": [
+    {
+     "vid": "assets/real/9eN0CIyF2ok.mp4",
+     "start": 22.0,
+     "end": 37
+    },
+    {
+     "vid": "assets/real/9eN0CIyF2ok.mp4",
+     "start": 311.0,
+     "end": 340
+    },
+    {
+     "card": "assets/cards/et_park.jpg"
+    },
+    {
+     "vid": "assets/real/9eN0CIyF2ok.mp4",
+     "start": 67.0,
+     "end": 98
+    },
+    {
+     "vid": "assets/real/9eN0CIyF2ok.mp4",
+     "start": 213.0,
+     "end": 231
+    }
+   ]
+  },
+  {
+   "from": "of 2016 they started something",
+   "pool": [
+    {
+     "vid": "assets/real/AaUG2wU_CJM.mp4",
+     "start": 174.0,
+     "end": 191,
+     "crop": [
+      0.14,
+      0.14,
+      0.98,
+      0.98
+     ]
+    },
+    {
+     "vid": "assets/real/AaUG2wU_CJM.mp4",
+     "start": 124.0,
+     "end": 129.5,
+     "crop": [
+      0.14,
+      0.14,
+      0.98,
+      0.98
+     ]
+    },
+    {
+     "vid": "assets/real/AaUG2wU_CJM.mp4",
+     "start": 145.0,
+     "end": 153,
+     "crop": [
+      0.14,
+      0.14,
+      0.98,
+      0.98
+     ]
+    },
+    {
+     "vid": "assets/real/DKpAI_7OMy4.mp4",
+     "start": 145.0,
+     "end": 162
+    }
+   ]
+  },
+  {
+   "from": "habit At the same time",
+   "pool": [
+    {
+     "vid": "assets/real/y7mGWz-RfpY.mp4",
+     "start": 120.0,
+     "end": 143
+    },
+    {
+     "vid": "assets/real/y7mGWz-RfpY.mp4",
+     "start": 0.0,
+     "end": 28
+    },
+    {
+     "vid": "assets/real/F4KdTyUx0J8.mp4",
+     "start": 15.0,
+     "end": 23.5
+    },
+    {
+     "vid": "assets/real/y7mGWz-RfpY.mp4",
+     "start": 70.0,
+     "end": 83
+    },
+    {
+     "vid": "assets/real/y7mGWz-RfpY.mp4",
+     "start": 12.0,
+     "end": 28
+    },
+    {
+     "vid": "assets/real/TzIbDvl2soo.mp4",
+     "start": 158.0,
+     "end": 171
+    },
+    {
+     "vid": "assets/real/F4KdTyUx0J8.mp4",
+     "start": 25.0,
+     "end": 42.5
+    }
+   ]
+  },
+  {
+   "from": "Teddy Fresh even had a",
+   "pool": [
+    {
+     "vid": "assets/real/y7mGWz-RfpY.mp4",
+     "start": 240.0,
+     "end": 300
+    },
+    {
+     "vid": "assets/real/y7mGWz-RfpY.mp4",
+     "start": 46.0,
+     "end": 65
+    },
+    {
+     "vid": "assets/real/y7mGWz-RfpY.mp4",
+     "start": 135.0,
+     "end": 143
+    }
+   ]
+  },
+  {
+   "from": "there were two businesses The",
+   "pool": [
+    {
+     "vid": "assets/real/AaUG2wU_CJM.mp4",
+     "start": 180.0,
+     "end": 191,
+     "crop": [
+      0.14,
+      0.14,
+      0.98,
+      0.98
+     ]
+    },
+    {
+     "vid": "assets/real/F4KdTyUx0J8.mp4",
+     "start": 30.0,
+     "end": 42.5
+    },
+    {
+     "card": "assets/cards/et_streamys.jpg"
+    }
+   ]
+  },
+  {
+   "from": "other The podcast kept growing",
+   "pool": [
+    {
+     "vid": "assets/real/AaUG2wU_CJM.mp4",
+     "start": 145.0,
+     "end": 153,
+     "crop": [
+      0.14,
+      0.14,
+      0.98,
+      0.98
+     ]
+    },
+    {
+     "vid": "assets/real/PWrDg8cLYgQ.mp4",
+     "start": 33.0,
+     "end": 44.5
+    },
+    {
+     "card": "assets/cards/et_selfie.jpg"
+    },
+    {
+     "vid": "assets/real/AaUG2wU_CJM.mp4",
+     "start": 124.0,
+     "end": 129.5,
+     "crop": [
+      0.14,
+      0.14,
+      0.98,
+      0.98
+     ]
+    },
+    {
+     "vid": "assets/real/DKpAI_7OMy4.mp4",
+     "start": 21.0,
+     "end": 49
+    }
+   ]
+  },
+  {
+   "from": "A show called Frenemies with",
+   "pool": [
+    {
+     "vid": "assets/real/5dMuBxUX38o.mp4",
+     "start": 60.0,
+     "end": 118
+    }
+   ]
+  },
+  {
+   "from": "Moses A politics show called",
+   "pool": [
+    {
+     "vid": "assets/real/DKpAI_7OMy4.mp4",
+     "start": 3.0,
+     "end": 15
+    },
+    {
+     "vid": "assets/real/PWrDg8cLYgQ.mp4",
+     "start": 25.8,
+     "end": 32.5
+    }
+   ]
+  },
+  {
+   "from": "wasn't a side project anymore",
+   "pool": [
+    {
+     "vid": "assets/real/PWrDg8cLYgQ.mp4",
+     "start": 12.0,
+     "end": 25
+    },
+    {
+     "vid": "assets/real/PWrDg8cLYgQ.mp4",
+     "start": 25.8,
+     "end": 32.5
+    },
+    {
+     "vid": "assets/real/PWrDg8cLYgQ.mp4",
+     "start": 349.6,
+     "end": 360
+    },
+    {
+     "vid": "assets/real/2pBmLSEHBlw.mp4",
+     "start": 60.0,
+     "end": 120
+    },
+    {
+     "card": "assets/cards/et_streamys.jpg"
+    }
+   ]
+  },
+  {
+   "from": "Then their family grew At",
+   "pool": [
+    {
+     "vid": "assets/real/EtgxTKuN018.mp4",
+     "start": 15.0,
+     "end": 95
+    },
+    {
+     "card": "assets/cards/et_dog.jpg"
+    },
+    {
+     "vid": "assets/real/EtgxTKuN018.mp4",
+     "start": 120.0,
+     "end": 340
+    },
+    {
+     "vid": "assets/real/PCJSDkCH9fs.mp4",
+     "start": 82.0,
+     "end": 298
+    },
+    {
+     "vid": "assets/real/EtgxTKuN018.mp4",
+     "start": 435.0,
+     "end": 555
+    },
+    {
+     "card": "assets/cards/et_park.jpg"
+    }
+   ]
+  },
+  {
+   "from": "By now the H3 Podcast",
+   "pool": [
+    {
+     "vid": "assets/real/DKpAI_7OMy4.mp4",
+     "start": 145.0,
+     "end": 162
+    },
+    {
+     "card": "assets/cards/wed_album.jpg"
+    },
+    {
+     "vid": "assets/real/F4KdTyUx0J8.mp4",
+     "start": 33.0,
+     "end": 42.5
+    },
+    {
+     "vid": "assets/real/PCJSDkCH9fs.mp4",
+     "start": 122.0,
+     "end": 298
+    }
+   ]
+  },
+  {
+   "from": "In February 2022 Ethan even posted",
+   "pool": [
+    {
+     "vid": "assets/real/PCJSDkCH9fs.mp4",
+     "start": 152.0,
+     "end": 298
+    },
+    {
+     "card": "assets/cards/et_selfie.jpg"
+    },
+    {
+     "vid": "assets/real/PCJSDkCH9fs.mp4",
+     "start": 182.0,
+     "end": 298
+    }
+   ]
+  },
+  {
+   "from": "them And in December 2021 the",
+   "pool": [
+    {
+     "vid": "assets/real/DKpAI_7OMy4.mp4",
+     "start": 21.0,
+     "end": 49
+    },
+    {
+     "card": "assets/cards/wed_kiss2.jpg"
+    },
+    {
+     "vid": "assets/real/DKpAI_7OMy4.mp4",
+     "start": 83.0,
+     "end": 92
+    },
+    {
+     "card": "assets/cards/wed_carry2.jpg"
+    }
+   ]
+  },
+  {
+   "from": "looked Three sons One marriage",
+   "pool": [
+    {
+     "vid": "assets/real/EtgxTKuN018.mp4",
+     "start": 180.0,
+     "end": 340
+    },
+    {
+     "card": "assets/cards/et_night.jpg"
+    },
+    {
+     "vid": "assets/real/EtgxTKuN018.mp4",
+     "start": 475.0,
+     "end": 555
+    },
+    {
+     "card": "assets/cards/et_streamys.jpg"
+    }
+   ]
+  },
+  {
+   "from": "couples on the internet In",
+   "pool": [
+    {
+     "vid": "assets/real/PWrDg8cLYgQ.mp4",
+     "start": 25.8,
+     "end": 32.5,
+     "dark": 0.35
+    },
+    {
+     "vid": "assets/real/PWrDg8cLYgQ.mp4",
+     "start": 46.6,
+     "end": 58,
+     "dark": 0.35
+    },
+    {
+     "vid": "assets/real/PWrDg8cLYgQ.mp4",
+     "start": 341.6,
+     "end": 347.8,
+     "dark": 0.35
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "counter",
+     "value": 600000,
+     "prefix": "$",
+     "at_phrase": "six hundred thousand dollars",
+     "tag": "NEW STUDIO",
+     "size": 118,
+     "sfx": "cash",
+     "count_s": 1.6
+    }
+   ]
+  },
+  {
+   "from": "But according to Hila something",
+   "pool": [
+    {
+     "vid": "assets/real/V97H7LFUArI.mp4",
+     "start": 65.0,
+     "end": 104
+    }
+   ]
+  },
+  {
+   "from": "Let's line up the dates",
+   "pool": [
+    {
+     "vid": "assets/real/V97H7LFUArI.mp4",
+     "start": 80.0,
+     "end": 104
+    },
+    {
+     "vid": "assets/real/2pBmLSEHBlw.mp4",
+     "start": 80.0,
+     "end": 120
+    }
+   ]
+  },
+  {
+   "from": "July 2026 The two of them",
+   "pool": [
+    {
+     "vid": "assets/real/PWrDg8cLYgQ.mp4",
+     "start": 46.6,
+     "end": 58
+    },
+    {
+     "vid": "assets/real/PWrDg8cLYgQ.mp4",
+     "start": 25.8,
+     "end": 32.5
+    }
+   ]
+  },
+  {
+   "from": "future October 2026 The truth comes",
+   "pool": [
+    {
+     "vid": "assets/real/V97H7LFUArI.mp4",
+     "start": 120.0,
+     "end": 144
+    },
+    {
+     "vid": "assets/real/2pBmLSEHBlw.mp4",
+     "start": 140.0,
+     "end": 240
+    },
+    {
+     "card": "assets/cards/et_selfie.jpg"
+    }
+   ]
+  },
+  {
+   "from": "Hila posted a long video",
+   "pool": [
+    {
+     "vid": "assets/real/V97H7LFUArI.mp4",
+     "start": 135.0,
+     "end": 144
+    },
+    {
+     "card": "assets/cards/et_streamys.jpg"
+    },
+    {
+     "vid": "assets/real/V97H7LFUArI.mp4",
+     "start": 150.0,
+     "end": 358
+    },
+    {
+     "vid": "assets/real/2pBmLSEHBlw.mp4",
+     "start": 160.0,
+     "end": 240
+    },
+    {
+     "vid": "assets/real/V97H7LFUArI.mp4",
+     "start": 170.0,
+     "end": 358
+    },
+    {
+     "card": "assets/cards/wed_silhouette.jpg"
+    },
+    {
+     "vid": "assets/real/V97H7LFUArI.mp4",
+     "start": 190.0,
+     "end": 358
+    },
+    {
+     "vid": "assets/real/2pBmLSEHBlw.mp4",
+     "start": 180.0,
+     "end": 240
+    },
+    {
+     "vid": "assets/real/V97H7LFUArI.mp4",
+     "start": 210.0,
+     "end": 358
+    },
+    {
+     "card": "assets/cards/et_dog.jpg"
+    },
+    {
+     "vid": "assets/real/V97H7LFUArI.mp4",
+     "start": 225.0,
+     "end": 358
+    },
+    {
+     "vid": "assets/real/2pBmLSEHBlw.mp4",
+     "start": 200.0,
+     "end": 240
+    }
+   ]
+  },
+  {
+   "from": "Ethan October 13th, 2026 is now the",
+   "pool": [
+    {
+     "card": "assets/cards/et_divorce.jpg"
+    },
+    {
+     "vid": "assets/real/2pBmLSEHBlw.mp4",
+     "start": 150.0,
+     "end": 240
+    }
+   ]
+  },
+  {
+   "from": "On October 22nd Ethan announced the",
+   "pool": [
+    {
+     "vid": "assets/real/2pBmLSEHBlw.mp4",
+     "start": 215.0,
+     "end": 240
+    },
+    {
+     "vid": "assets/real/AaUG2wU_CJM.mp4",
+     "start": 184.0,
+     "end": 191,
+     "crop": [
+      0.14,
+      0.14,
+      0.98,
+      0.98
+     ]
+    }
+   ]
+  },
+  {
+   "from": "Hila posted on Instagram She",
+   "pool": [
+    {
+     "vid": "assets/real/V97H7LFUArI.mp4",
+     "start": 240.0,
+     "end": 358
+    },
+    {
+     "card": "assets/cards/et_park.jpg"
+    },
+    {
+     "vid": "assets/real/V97H7LFUArI.mp4",
+     "start": 260.0,
+     "end": 358
+    },
+    {
+     "vid": "assets/real/2pBmLSEHBlw.mp4",
+     "start": 240.0,
+     "end": 358
+    }
+   ]
+  },
+  {
+   "from": "The next day the crew",
+   "pool": [
+    {
+     "vid": "assets/real/V97H7LFUArI.mp4",
+     "start": 275.0,
+     "end": 358
+    },
+    {
+     "card": "assets/cards/et_night.jpg"
+    },
+    {
+     "vid": "assets/real/V97H7LFUArI.mp4",
+     "start": 290.0,
+     "end": 358
+    },
+    {
+     "card": "assets/cards/et_young2.jpg"
+    }
+   ]
+  },
+  {
+   "from": "involved Ethan posted too He",
+   "pool": [
+    {
+     "vid": "assets/real/2pBmLSEHBlw.mp4",
+     "start": 255.0,
+     "end": 358
+    },
+    {
+     "card": "assets/cards/et_streamys.jpg"
+    },
+    {
+     "vid": "assets/real/2pBmLSEHBlw.mp4",
+     "start": 270.0,
+     "end": 358
+    },
+    {
+     "vid": "assets/real/F4KdTyUx0J8.mp4",
+     "start": 25.0,
+     "end": 42.5
+    },
+    {
+     "vid": "assets/real/V97H7LFUArI.mp4",
+     "start": 305.0,
+     "end": 358
+    },
+    {
+     "vid": "assets/real/2pBmLSEHBlw.mp4",
+     "start": 285.0,
+     "end": 358
+    }
+   ]
+  },
+  {
+   "from": "One of the show's producers",
+   "pool": [
+    {
+     "vid": "assets/real/V97H7LFUArI.mp4",
+     "start": 320.0,
+     "end": 358
+    },
+    {
+     "card": "assets/cards/et_selfie.jpg"
+    },
+    {
+     "vid": "assets/real/V97H7LFUArI.mp4",
+     "start": 335.0,
+     "end": 358
+    }
+   ]
+  },
+  {
+   "from": "So in one week a",
+   "pool": [
+    {
+     "card": "assets/cards/et_park.jpg"
+    },
+    {
+     "vid": "assets/real/2pBmLSEHBlw.mp4",
+     "start": 300.0,
+     "end": 358
+    },
+    {
+     "card": "assets/cards/wed_kiss.jpg"
+    },
+    {
+     "vid": "assets/real/2pBmLSEHBlw.mp4",
+     "start": 315.0,
+     "end": 358
+    }
+   ]
+  },
+  {
+   "from": "November 2nd, 2026 Hila filed for divorce",
+   "pool": [
+    {
+     "card": "assets/cards/et_divorce.jpg"
+    },
+    {
+     "vid": "assets/real/V97H7LFUArI.mp4",
+     "start": 350.0,
+     "end": 358
+    },
+    {
+     "card": "assets/cards/met_idf_bus.jpg"
+    },
+    {
+     "vid": "assets/real/V97H7LFUArI.mp4",
+     "start": 10.0,
+     "end": 104
+    }
+   ]
+  },
+  {
+   "from": "back Hacmon A week later",
+   "pool": [
+    {
+     "vid": "assets/real/2pBmLSEHBlw.mp4",
+     "start": 330.0,
+     "end": 358
+    },
+    {
+     "card": "assets/cards/et_divorce.jpg"
+    },
+    {
+     "vid": "assets/real/2pBmLSEHBlw.mp4",
+     "start": 5.0,
+     "end": 120
+    }
+   ]
+  },
+  {
+   "from": "And in early December a",
+   "pool": [
+    {
+     "vid": "assets/real/V97H7LFUArI.mp4",
+     "start": 25.0,
+     "end": 104
+    },
+    {
+     "vid": "assets/real/2pBmLSEHBlw.mp4",
+     "start": 30.0,
+     "end": 120
+    },
+    {
+     "card": "assets/cards/et_dog.jpg"
+    },
+    {
+     "vid": "assets/real/V97H7LFUArI.mp4",
+     "start": 45.0,
+     "end": 104
+    },
+    {
+     "vid": "assets/real/2pBmLSEHBlw.mp4",
+     "start": 50.0,
+     "end": 120
+    },
+    {
+     "card": "assets/cards/et_streamys.jpg"
+    }
+   ]
+  },
+  {
+   "from": "So the couple that once",
+   "pool": [
+    {
+     "vid": "assets/real/fEGVOysbC8w.mp4",
+     "start": 78.0,
+     "end": 128
+    },
+    {
+     "card": "assets/cards/won_court.jpg"
+    },
+    {
+     "vid": "assets/real/fEGVOysbC8w.mp4",
+     "start": 208.0,
+     "end": 275
+    }
+   ]
+  },
+  {
+   "from": "For a moment it looked",
+   "pool": [
+    {
+     "vid": "assets/real/V97H7LFUArI.mp4",
+     "start": 90.0,
+     "end": 104
+    },
+    {
+     "vid": "assets/real/F4KdTyUx0J8.mp4",
+     "start": 15.0,
+     "end": 23.5
+    },
+    {
+     "vid": "assets/real/V97H7LFUArI.mp4",
+     "start": 108.5,
+     "end": 144
+    },
+    {
+     "card": "assets/cards/et_selfie.jpg"
+    },
+    {
+     "vid": "assets/real/V97H7LFUArI.mp4",
+     "start": 125.0,
+     "end": 144
+    }
+   ]
+  },
+  {
+   "from": "Most celebrity breakups feel far",
+   "pool": [
+    {
+     "vid": "assets/real/fEGVOysbC8w.mp4",
+     "start": 98.0,
+     "end": 128
+    },
+    {
+     "card": "assets/cards/et_park.jpg"
+    },
+    {
+     "vid": "assets/real/fEGVOysbC8w.mp4",
+     "start": 248.0,
+     "end": 275
+    },
+    {
+     "card": "assets/cards/wed_carry.jpg"
+    },
+    {
+     "vid": "assets/real/EtgxTKuN018.mp4",
+     "start": 35.0,
+     "end": 95
+    },
+    {
+     "vid": "assets/real/y7mGWz-RfpY.mp4",
+     "start": 46.0,
+     "end": 65
+    },
+    {
+     "vid": "assets/real/y7mGWz-RfpY.mp4",
+     "start": 5.0,
+     "end": 28
+    }
+   ]
+  },
+  {
+   "from": "wrote that she had been",
+   "pool": [
+    {
+     "vid": "assets/real/V97H7LFUArI.mp4",
+     "start": 150.0,
+     "end": 358
+    },
+    {
+     "card": "assets/cards/et_selfie.jpg"
+    },
+    {
+     "vid": "assets/real/V97H7LFUArI.mp4",
+     "start": 165.0,
+     "end": 358
+    },
+    {
+     "card": "assets/cards/wed_kiss.jpg"
+    }
+   ]
+  },
+  {
+   "from": "The next day November 24th Ethan",
+   "pool": [
+    {
+     "vid": "assets/real/2pBmLSEHBlw.mp4",
+     "start": 220.0,
+     "end": 240
+    },
+    {
+     "card": "assets/cards/et_streamys.jpg"
+    },
+    {
+     "vid": "assets/real/2pBmLSEHBlw.mp4",
+     "start": 125.0,
+     "end": 240
+    },
+    {
+     "vid": "assets/real/V97H7LFUArI.mp4",
+     "start": 180.0,
+     "end": 358
+    }
+   ]
+  },
+  {
+   "from": "on December 10th, 2026 Ethan went live",
+   "pool": [
+    {
+     "vid": "assets/real/2pBmLSEHBlw.mp4",
+     "start": 65.0,
+     "end": 120
+    },
+    {
+     "card": "assets/cards/et_night.jpg"
+    },
+    {
+     "vid": "assets/real/2pBmLSEHBlw.mp4",
+     "start": 135.0,
+     "end": 240
+    },
+    {
+     "vid": "assets/real/2pBmLSEHBlw.mp4",
+     "start": 245.0,
+     "end": 358
+    }
+   ]
+  },
+  {
+   "from": "Think about that first line",
+   "pool": [
+    {
+     "vid": "assets/real/2pBmLSEHBlw.mp4",
+     "start": 265.0,
+     "end": 358
+    },
+    {
+     "vid": "assets/real/CrKkjXMYFzs.mp4",
+     "start": 67.0,
+     "end": 77.5
+    },
+    {
+     "card": "assets/cards/et_young2.jpg"
+    }
+   ]
+  },
+  {
+   "from": "initials And he said this",
+   "pool": [
+    {
+     "vid": "assets/real/2pBmLSEHBlw.mp4",
+     "start": 280.0,
+     "end": 358
+    },
+    {
+     "vid": "assets/real/2pBmLSEHBlw.mp4",
+     "start": 90.0,
+     "end": 120
+    },
+    {
+     "card": "assets/cards/et_young2.jpg"
+    },
+    {
+     "vid": "assets/real/2pBmLSEHBlw.mp4",
+     "start": 170.0,
+     "end": 240
+    },
+    {
+     "vid": "assets/real/2pBmLSEHBlw.mp4",
+     "start": 310.0,
+     "end": 358
+    },
+    {
+     "card": "assets/cards/met_selfie.jpg"
+    },
+    {
+     "vid": "assets/real/2pBmLSEHBlw.mp4",
+     "start": 105.0,
+     "end": 120
+    },
+    {
+     "vid": "assets/real/PWrDg8cLYgQ.mp4",
+     "start": 349.6,
+     "end": 360
+    }
+   ]
+  },
+  {
+   "from": "tuned in Many didn't And",
+   "pool": [
+    {
+     "vid": "assets/real/2pBmLSEHBlw.mp4",
+     "start": 340.0,
+     "end": 358
+    },
+    {
+     "card": "assets/cards/et_night.jpg"
+    },
+    {
+     "vid": "assets/real/2pBmLSEHBlw.mp4",
+     "start": 205.0,
+     "end": 240
+    }
+   ]
+  },
+  {
+   "from": "answer So where are they",
+   "pool": [
+    {
+     "card": "assets/cards/et_divorce.jpg"
+    },
+    {
+     "vid": "assets/real/V97H7LFUArI.mp4",
+     "start": 200.0,
+     "end": 358
+    },
+    {
+     "vid": "assets/real/2pBmLSEHBlw.mp4",
+     "start": 12.0,
+     "end": 120
+    },
+    {
+     "card": "assets/cards/et_dog.jpg"
+    },
+    {
+     "vid": "assets/real/V97H7LFUArI.mp4",
+     "start": 245.0,
+     "end": 358
+    },
+    {
+     "vid": "assets/real/F4KdTyUx0J8.mp4",
+     "start": 35.0,
+     "end": 42.5
+    },
+    {
+     "vid": "assets/real/2pBmLSEHBlw.mp4",
+     "start": 350.0,
+     "end": 358
+    },
+    {
+     "vid": "assets/real/V97H7LFUArI.mp4",
+     "start": 210.0,
+     "end": 358
+    }
+   ]
+  },
+  {
+   "from": "So let's put the whole",
+   "pool": [
+    {
+     "card": "assets/cards/wed_kiss.jpg"
+    },
+    {
+     "card": "assets/cards/et_young.jpg"
+    },
+    {
+     "card": "assets/cards/met_selfie.jpg"
+    }
+   ]
+  },
+  {
+   "from": "2007 A Birthright trip A",
+   "pool": [
+    {
+     "vid": "assets/real/CrKkjXMYFzs.mp4",
+     "start": 14.0,
+     "end": 33
+    },
+    {
+     "card": "assets/cards/met_idf3.jpg"
+    },
+    {
+     "vid": "assets/real/Ec1syKOdlwo.mp4",
+     "start": 21.0,
+     "end": 37
+    }
+   ]
+  },
+  {
+   "from": "A channel with both their",
+   "pool": [
+    {
+     "vid": "assets/real/CrKkjXMYFzs.mp4",
+     "start": 71.0,
+     "end": 77.5
+    },
+    {
+     "card": "assets/cards/wed_carry.jpg"
+    },
+    {
+     "vid": "assets/real/9eN0CIyF2ok.mp4",
+     "start": 52.0,
+     "end": 98
+    }
+   ]
+  },
+  {
+   "from": "2017 again Teddy Fresh Hers",
+   "pool": [
+    {
+     "vid": "assets/real/y7mGWz-RfpY.mp4",
+     "start": 14.0,
+     "end": 28
+    },
+    {
+     "vid": "assets/real/EtgxTKuN018.mp4",
+     "start": 220.0,
+     "end": 340
+    },
+    {
+     "vid": "assets/real/PWrDg8cLYgQ.mp4",
+     "start": 25.8,
+     "end": 32.5
+    }
+   ]
+  },
+  {
+   "from": "thousand dollar studio And then",
+   "pool": [
+    {
+     "vid": "assets/real/2pBmLSEHBlw.mp4",
+     "start": 150.0,
+     "end": 240
+    },
+    {
+     "vid": "assets/real/V97H7LFUArI.mp4",
+     "start": 270.0,
+     "end": 358
+    },
+    {
+     "card": "assets/cards/et_streamys.jpg"
+    },
+    {
+     "vid": "assets/real/2pBmLSEHBlw.mp4",
+     "start": 290.0,
+     "end": 358
+    }
+   ]
+  },
+  {
+   "from": "Klein's whole career was a",
+   "pool": [
+    {
+     "card": "assets/cards/et_selfie.jpg"
+    },
+    {
+     "vid": "assets/real/2pBmLSEHBlw.mp4",
+     "start": 100.0,
+     "end": 120
+    },
+    {
+     "card": "assets/cards/et_park.jpg"
+    },
+    {
+     "vid": "assets/real/2pBmLSEHBlw.mp4",
+     "start": 300.0,
+     "end": 358
+    }
+   ]
+  },
+  {
+   "from": "Can Ethan Klein's career survive",
+   "pool": [
+    {
+     "vid": "assets/real/EaJn5wJGr6w.mp4",
+     "start": 190.0,
+     "end": 215
+    },
+    {
+     "card": "assets/cards/et_selfie.jpg"
+    }
+   ]
+  },
+  {
+   "from": "worked all along Tell me",
+   "pool": [
+    {
+     "img": "assets/cards/et_young2.jpg",
+     "mode": "full"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "stamp",
+     "text": "ETHAN & HILA",
+     "size": 116,
+     "pos": "center",
+     "at_phrase": "worked all along"
+    }
+   ]
+  }
+ ]
+}

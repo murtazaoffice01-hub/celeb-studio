@@ -44,18 +44,30 @@ def norm(s: str) -> str:
 
 
 def find(words: list[str], phrase: str, start: int = 0) -> int:
-    toks = [norm(t) for t in phrase.split() if norm(t)]
-    for i in range(start, len(words) - len(toks) + 1):
-        if words[i:i + len(toks)] == toks:
-            return i
+    """Index of the word where `phrase` starts, at or after word `start`. Matching is done on
+    the joined letters, because the voice service sometimes merges tokens ("18th, 2026")."""
+    target = norm(phrase)
+    if not target:
+        return start
+    pos, starts = 0, []
+    for w in words:
+        starts.append(pos)
+        pos += len(w)
+    joined = "".join(words)
+    k = joined.find(target, starts[start] if start < len(starts) else len(joined))
+    while k != -1:
+        i = max(j for j, p0 in enumerate(starts) if p0 <= k)
+        if starts[i] == k or i >= start:   # phrase may begin inside a merged token
+            return max(i, start)
+        k = joined.find(target, k + 1)
     raise SystemExit(f'phrase not found after word {start}: "{phrase}"')
 
 
-def year_of(words: list[str], i: int) -> str | None:
-    w = words[i]
-    if re.fullmatch(r"(19[89]\d|20[0-3]\d)s?", w):
-        return w.upper() if w.endswith("s") else w
-    return None
+def year_of(raw: str) -> str | None:
+    m = re.search(r"\b(19[89]\d|20[0-3]\d)(s?)\b", raw)
+    if not m:
+        return None
+    return m.group(1) + ("S" if m.group(2) else "")
 
 
 def main() -> None:
@@ -137,7 +149,7 @@ def main() -> None:
     if plan.get("years", True):
         last = {}
         for i in range(len(words)):
-            y = year_of(words, i)
+            y = year_of(wj[i]["w"])
             if y and t[i] - last.get(y, -999) > 45:
                 s = shot_for(shots, i)
                 if not any(o["kind"] in ("date", "counter") for o in s["overlays"]):

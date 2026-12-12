@@ -547,7 +547,7 @@ def render(slug: str, preview: bool = False) -> Path:
     cmd = [FFMPEG, "-y", "-v", "error", "-i", str(silent), "-i", str(out / "voiceover.mp3")]
     music = edit.get("music")
     if music:
-        cmd += ["-i", str(proj / music["file"])]
+        cmd += ["-stream_loop", "-1", "-i", str(proj / music["file"])]  # loops under long videos
     st = "aresample=48000,aformat=channel_layouts=stereo"
     vfx = (",highpass=f=70,equalizer=f=180:t=q:w=1:g=2,equalizer=f=3200:t=q:w=1.2:g=3,"
            "acompressor=threshold=0.08:ratio=3.5:attack=4:release=90:makeup=1.6") if hiphop else ""
