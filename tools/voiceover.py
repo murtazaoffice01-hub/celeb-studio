@@ -75,9 +75,9 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("slug", nargs="?")
     ap.add_argument("--voice", default="en-US-AndrewMultilingualNeural")
-    ap.add_argument("--rate", default="+25%",
-                    help="+25%% is the energetic young-audience pace (~190 wpm)")
-    ap.add_argument("--pitch", default="+2Hz", help="slight lift = more energy")
+    ap.add_argument("--rate", default="+12%",
+                    help="+12%% = natural storytelling pace (~165 wpm); +25%% felt like reading a checklist")
+    ap.add_argument("--pitch", default="+1Hz", help="slight lift = more energy")
     ap.add_argument("--list", action="store_true")
     a = ap.parse_args()
     if a.list:
@@ -93,7 +93,7 @@ def main() -> int:
     out = proj / "out"
     out.mkdir(parents=True, exist_ok=True)
     words = len(text.split())
-    print(f"{words} words ≈ {words / 150:.1f} min at 150 wpm. Voice: {a.voice}")
+    print(f"{words} words ~ {words / 150:.1f} min at 150 wpm. Voice: {a.voice}")
     asyncio.run(speak(text, a.voice, a.rate, out / "voiceover.mp3", out / "voiceover.srt", a.pitch))
     print(f"wrote {out / 'voiceover.mp3'} and voiceover.srt")
     return 0

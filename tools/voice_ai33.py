@@ -11,7 +11,7 @@ Your key: buy credits on ai33.pro, copy the API key, and put this line in a file
 
 Usage:
     python tools/voice_ai33.py --find "young american male energetic storytelling"
-    python tools/voice_ai33.py <slug> --voice elevenlabs_XXXXXXXX --speed 1.12
+    python tools/voice_ai33.py <slug> --voice elevenlabs_XXXXXXXX --speed 1.0
     python tools/voice_ai33.py <slug>                # uses AI33_VOICE from .env
 
 Only use voices from the library or a clone of YOUR OWN voice. Never clone a real
@@ -193,8 +193,8 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("slug", nargs="?")
     ap.add_argument("--voice", help="prefixed voice id, e.g. elevenlabs_XXXX (or AI33_VOICE in .env)")
-    ap.add_argument("--speed", type=float, default=float(env("AI33_SPEED") or 1.1),
-                    help="0.5-1.5; 1.1 = energetic pace")
+    ap.add_argument("--speed", type=float, default=float(env("AI33_SPEED") or 1.0),
+                    help="0.5-1.5; 1.0 = natural pace (the creator found faster too rushed)")
     ap.add_argument("--find", metavar="QUERY", help="search the AI33 voice library")
     ap.add_argument("--provider", default="elevenlabs")
     a = ap.parse_args()

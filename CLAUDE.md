@@ -15,7 +15,7 @@ Before any command below: `git pull` so you have the latest daily research.
 | **"new topics"** / "naye topics" / "aaj ke topics" | Read `research/LATEST.md`. Present the 3 topics in Roman Urdu: title (A + B), score, why now, why it lasts, thumbnail idea, comparable competitor video. If `LATEST.md` is more than 36 hours old, say so and offer to run the research now. |
 | **"research abhi karo"** | Run `playbook/daily-research.md` end to end, then present the top 3. |
 | **"video banao <topic # or name>"** | Run `playbook/video-package.md`. Ask only what's missing. |
-| **"is ki voice banao"** | **Premium (the creator's choice):** if `.env` has `AI33_API_KEY`, run `python tools/voice_ai33.py <slug>` (voice from `AI33_VOICE`, speed 1.1). It writes the same `out/voiceover.mp3` + `out/words.json` with the same word numbering, so the edit doesn't change. If there's no key, say so and offer the free voice: `python tools/voiceover.py <slug>` (Andrew, `+25%`, `+2Hz`). Never ask the creator to paste the key in chat — they put it in `.env` themselves. |
+| **"is ki voice banao"** | **Premium (the creator's choice):** if `.env` has `AI33_API_KEY`, run `python tools/voice_ai33.py <slug>` (voice from `AI33_VOICE`, speed 1.0). It writes the same `out/voiceover.mp3` + `out/words.json` with the same word numbering, so the edit doesn't change. If there's no key, say so and offer the free voice: `python tools/voiceover.py <slug>` (Andrew, `+12%`, `+1Hz`). Never ask the creator to paste the key in chat — they put it in `.env` themselves. |
 | **"voice dhoondo <style>"** | `python tools/voice_ai33.py --find "<style words>"` — show names + preview links. Library voices or a clone of the creator's OWN voice only. **Never clone a real creator or celebrity** (SLOAN, Ryan Neptune, anyone): it's impersonation and gets channels removed. Offer the closest library voice instead. |
 | **"video render karo <slug>"** | Write `projects/<slug>/edit.json` (shots anchored to word indices — see the docstring of `tools/render_video.py` and `projects/ray-j-sample/edit.json`), then `python tools/render_video.py <slug>`. See **Edit style** below. Frame-check before handing over. Stock from Storyblocks goes in `projects/<slug>/assets/` (git-ignored, never commit). |
 | **"thumbnail ideas <slug>"** | `python tools/pick_style.py --story <type> ...` + write `thumbnail.md` |
@@ -37,13 +37,21 @@ Before any command below: `git pull` so you have the latest daily research.
   under the voice). Line the drop up with the story start, and use `music.cuts` to drop the beat
   out right before a big reveal.
 - **Voice:** AI33 Pro (ElevenLabs library voice), energetic and conversational — a storyteller
-  talking to a friend, NOT a news reporter. ~185–195 wpm. The free Edge voice sounds like
+  talking to a friend, NOT a news reporter. ~160–170 wpm — not rushed (the creator said +25% sounded like reading a checklist). The free Edge voice sounds like
   "reporting"; use it only when there's no AI33 key, and say so.
 - **Photos are never stretched or cropped into the face.** Default `"mode": "fit"`: the whole
   photo centred on a blurred copy of itself; small photos (< 800 px tall) automatically become a
   tilted print card. Zoom on photos is capped at 1.06. `"full"` (edge-to-edge) only for landscape
   photos.
-- Cut every 1.5–3 s; picture changes on the word it illustrates.
+- **Pacing: a shot every 3–5 s** (average ~3 s), not faster — 1.5 s cuts disturbed the viewer.
+  Glitch only on 4–5 big moments, not every cut. Picture changes on the word it illustrates.
+- **Real footage first: 75–85% real, 15–25% stock.** Show the person being talked about: interviews,
+  official music videos, the reality show, news segments, event photos. Find clips with
+  `python -m yt_dlp "ytsearch8:<name> <topic>"`, ask the creator before downloading, download
+  720p video-only to `projects/<slug>/assets/real/` (git-ignored), `python tools/clip_grid.py <clip>`, and use
+  3–5 s pieces. Stock only for money, court, a tape/VHS, transitions. Skip frames that show
+  minors in focus or anything sexual. Prefer official channels (artist, network, E!, AP).
+  Some videos refuse download (403 / bot check): skip them, never use the creator's cookies.
 
 ## Where things are
 

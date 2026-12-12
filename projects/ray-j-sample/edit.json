@@ -1,96 +1,336 @@
 {
-  "size": [1920, 1080],
-  "fps": 30,
-  "tail": 1.4,
-  "style": "hiphop",
-  "music": {"file": "assets/audio/music_hh.mp3", "volume": 0.14, "start": 3.85,
-            "cuts": [[38, 40], [151, 154]]},
-  "sfx": {"cash": "assets/audio/cash.mp3"},
-  "sfx_volume": {"cash": 0.32},
-  "sfx_tempo": {"cash": 0.75},
-  "captions": {
-    "max_words": 3,
-    "map": {"25": "2000s", "42-44": "2007", "69-71": "$5 MILLION", "78": "16",
-            "85-86": "2023", "95-97": "$6 MILLION", "112-113": "2014", "116-117": "HIP-HOP",
-            "123-124": "2016", "137-138": "2020", "142": "#1", "152-153": "2024",
-            "156": "#4", "167": "4"}
-  },
-  "shots": [
-    {"at": 0,
-     "bg": {"img": "assets/img/rayj_2011.jpg", "focus": [0.5, 0.33], "zoom": [1.0, 1.12]},
-     "overlays": [{"kind": "lower", "title": "RAY J", "sub": "Singer · Reality TV"}]},
-    {"at": 4, "glitch": true, "bg": {"vid": "assets/broll/rings.mp4", "start": 0, "dark": 0.15}},
-    {"at": 6, "glitch": true, "bg": {"vid": "assets/broll/signing.mp4", "start": 1, "dark": 0.2}},
-    {"at": 9, "bg": {"vid": "assets/broll/paparazzi.mp4", "start": 2, "dark": 0.2}},
-    {"at": 17,
-     "bg": {"img": "assets/img/kim_2014.jpg", "focus": [0.5, 0.15], "zoom": [1.05, 1.18],
-            "blur": 34, "bw": true, "dark": 0.4}},
-
-    {"at": 20, "glitch": true, "bg": {"vid": "assets/broll/la_night.mp4", "start": 2},
-     "overlays": [{"kind": "date", "text": "EARLY 2000s", "at": 24}]},
-    {"at": 26,
-     "bg": {"img": "assets/img/rayj_2011.jpg", "mode": "card", "side": "right",
-            "focus": [0.5, 0.33], "zoom": [1.0, 1.08], "rot": 2.5}},
-    {"at": 28,
-     "bg": {"img": "assets/img/brandy_2004.jpg", "focus": [0.45, 0.2], "zoom": [1.0, 1.1], "pan": [1, 0]},
-     "overlays": [{"kind": "lower", "title": "BRANDY", "sub": "His big sister"}]},
-    {"at": 31,
-     "bg": {"img": "assets/img/kim_2007.jpg", "focus": [0.5, 0.3], "zoom": [1.0, 1.15],
-            "blur": 18, "bw": true, "dark": 0.35}},
-    {"at": 38, "bg": {"vid": "assets/broll/static.mp4", "start": 3, "dark": 0.2}},
-    {"at": 40, "glitch": true,
-     "bg": {"img": "assets/img/kim_2007.jpg", "focus": [0.5, 0.3], "zoom": [1.0, 1.1]},
-     "overlays": [{"kind": "lower", "title": "KIM KARDASHIAN", "sub": "Before the fame", "at": 41}]},
-
-    {"at": 42, "bg": {"vid": "assets/broll/vhs.mp4", "start": 0, "dark": 0.1},
-     "overlays": [{"kind": "date", "text": "2007"}]},
-    {"at": 54, "bg": {"vid": "assets/broll/phone.mp4", "start": 0}},
-    {"at": 57, "glitch": true, "bg": {"vid": "assets/broll/vhs.mp4", "start": 9, "dark": 0.2}},
-    {"at": 62, "bg": {"vid": "assets/broll/court.mp4", "start": 0, "dark": 0.15}},
-    {"at": 64, "bg": {"vid": "assets/broll/money.mp4", "start": 0, "dark": 0.45},
-     "overlays": [{"kind": "counter", "value": 5000000, "prefix": "$", "at": 69, "count_s": 1.6,
-                   "tag": "REPORTED", "size": 170, "sfx": "cash"}]},
-    {"at": 72, "glitch": true,
-     "bg": {"img": "assets/img/rayj_2011.jpg", "focus": [0.5, 0.3], "zoom": [1.15, 1.35]}},
-    {"at": 78,
-     "bg": {"split": ["assets/img/rayj_2011.jpg", "assets/img/kim_2009.jpg"],
-            "focus": [[0.5, 0.33], [0.5, 0.3]], "zoom": [1.0, 1.08]}},
-
-    {"at": 84, "bg": {"vid": "assets/broll/scales.mp4", "start": 0, "dark": 0.2},
-     "overlays": [{"kind": "date", "text": "2023"}]},
-    {"at": 87, "bg": {"vid": "assets/broll/signing.mp4", "start": 12, "dark": 0.2}},
-    {"at": 95, "bg": {"vid": "assets/broll/money.mp4", "start": 7, "dark": 0.45},
-     "overlays": [{"kind": "counter", "value": 6000000, "prefix": "$", "count_s": 1.6,
-                   "tag": "ALLEGED", "size": 170, "sfx": "cash"}]},
-    {"at": 99, "bg": {"vid": "assets/broll/court.mp4", "start": 4, "dark": 0.15}},
-
-    {"at": 106, "glitch": true, "bg": {"vid": "assets/broll/static.mp4", "start": 8, "dark": 0.25}},
-    {"at": 110, "bg": {"vid": "assets/broll/rings.mp4", "start": 2, "dark": 0.15}},
-    {"at": 112, "glitch": true, "bg": {"vid": "assets/broll/tvcam.mp4", "start": 2, "dark": 0.1},
-     "overlays": [{"kind": "date", "text": "2014"},
-                  {"kind": "lower", "title": "LOVE & HIP HOP HOLLYWOOD", "sub": "VH1", "at": 114}]},
-    {"at": 119, "bg": {"vid": "assets/broll/paparazzi.mp4", "start": 7, "dark": 0.2},
-     "overlays": [{"kind": "lower", "title": "PRINCESS LOVE", "sub": "Met on the show", "at": 121}]},
-    {"at": 123, "bg": {"vid": "assets/broll/wedding.mp4", "start": 4},
-     "overlays": [{"kind": "date", "text": "2016"}]},
-    {"at": 128, "bg": {"vid": "assets/broll/baby1.mp4", "start": 2}},
-    {"at": 132, "bg": {"vid": "assets/broll/baby2.mp4", "start": 0}},
-
-    {"at": 136, "glitch": true, "bg": {"vid": "assets/broll/couple.mp4", "start": 2, "dark": 0.15},
-     "overlays": [{"kind": "date", "text": "2020"}]},
-    {"at": 139, "bg": {"vid": "assets/broll/signing.mp4", "start": 3, "dark": 0.2}},
-    {"at": 143, "glitch": true, "bg": {"vid": "assets/broll/couple.mp4", "start": 9, "dark": 0.15}},
-    {"at": 145, "bg": {"vid": "assets/broll/signing.mp4", "start": 17, "dark": 0.2}},
-    {"at": 147, "glitch": true, "bg": {"vid": "assets/broll/couple.mp4", "start": 15, "dark": 0.15}},
-    {"at": 149, "bg": {"vid": "assets/broll/signing.mp4", "start": 21, "dark": 0.2}},
-    {"at": 151, "bg": {"vid": "assets/broll/court.mp4", "start": 7, "dark": 0.2},
-     "overlays": [{"kind": "date", "text": "FEB 2024"}]},
-    {"at": 154, "glitch": true, "bg": {"vid": "assets/broll/signing.mp4", "start": 7, "bw": true, "dark": 0.25}},
-
-    {"at": 157, "bg": {"img": "assets/img/rayj_2011.jpg", "focus": [0.5, 0.33], "zoom": [1.0, 1.1], "dark": 0.15}},
-    {"at": 164, "bg": {"img": "assets/img/kim_2014.jpg", "focus": [0.5, 0.15], "zoom": [1.0, 1.1]}},
-    {"at": 166, "bg": {"vid": "assets/broll/signing.mp4", "start": 9, "bw": true, "dark": 0.3}},
-    {"at": 170, "glitch": true, "bg": {"vid": "assets/broll/vhs.mp4", "start": 4, "reverse": true, "dark": 0.45},
-     "overlays": [{"kind": "stamp", "text": "THE RAY J LIST", "size": 150, "pos": "center"}]}
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "tail": 1.4,
+ "style": "hiphop",
+ "music": {
+  "file": "assets/audio/music_hh.mp3",
+  "volume": 0.14,
+  "start": 3.28,
+  "cuts": [
+   [
+    38,
+    40
+   ],
+   [
+    151,
+    154
+   ]
   ]
+ },
+ "sfx": {
+  "cash": "assets/audio/cash.mp3"
+ },
+ "sfx_volume": {
+  "cash": 0.32
+ },
+ "sfx_tempo": {
+  "cash": 0.75
+ },
+ "captions": {
+  "max_words": 3,
+  "map": {
+   "25": "2000s",
+   "42-44": "2007",
+   "69-71": "$5 MILLION",
+   "78": "16",
+   "85-86": "2023",
+   "95-97": "$6 MILLION",
+   "112-113": "2014",
+   "116-117": "HIP-HOP",
+   "123-124": "2016",
+   "137-138": "2020",
+   "142": "#1",
+   "152-153": "2024",
+   "156": "#4",
+   "167": "4"
+  }
+ },
+ "shots": [
+  {
+   "at": 0,
+   "bg": {
+    "vid": "assets/real/shayshay.mp4",
+    "start": 50
+   },
+   "overlays": [
+    {
+     "kind": "lower",
+     "title": "RAY J",
+     "sub": "Singer · Reality TV",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "bg": {
+    "vid": "assets/real/enews_sue.mp4",
+    "start": 12.5,
+    "blur": 30,
+    "dark": 0.35
+   }
+  },
+  {
+   "at": 20,
+   "glitch": true,
+   "bg": {
+    "vid": "assets/real/onewish.mp4",
+    "start": 8
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "EARLY 2000s",
+     "at": 24
+    }
+   ]
+  },
+  {
+   "at": 28,
+   "bg": {
+    "vid": "assets/real/rapup.mp4",
+    "start": 26
+   },
+   "overlays": [
+    {
+     "kind": "lower",
+     "title": "BRANDY",
+     "sub": "His big sister",
+     "at": 28
+    }
+   ]
+  },
+  {
+   "at": 38,
+   "bg": {
+    "vid": "assets/broll/static.mp4",
+    "start": 3,
+    "dark": 0.2
+   }
+  },
+  {
+   "at": 40,
+   "glitch": true,
+   "bg": {
+    "vid": "assets/real/enews_sue.mp4",
+    "start": 79
+   },
+   "overlays": [
+    {
+     "kind": "lower",
+     "title": "KIM KARDASHIAN",
+     "sub": "Before the fame",
+     "at": 41
+    },
+    {
+     "kind": "date",
+     "text": "2007",
+     "at": 42
+    }
+   ]
+  },
+  {
+   "at": 45,
+   "bg": {
+    "vid": "assets/broll/vhs.mp4",
+    "start": 0,
+    "dark": 0.3
+   }
+  },
+  {
+   "at": 57,
+   "bg": {
+    "vid": "assets/real/enews_sue.mp4",
+    "start": 87.2
+   }
+  },
+  {
+   "at": 64,
+   "bg": {
+    "vid": "assets/broll/money.mp4",
+    "start": 0,
+    "dark": 0.45
+   },
+   "overlays": [
+    {
+     "kind": "counter",
+     "value": 5000000,
+     "prefix": "$",
+     "at": 69,
+     "count_s": 1.6,
+     "tag": "REPORTED",
+     "size": 170,
+     "sfx": "cash"
+    }
+   ]
+  },
+  {
+   "at": 72,
+   "bg": {
+    "vid": "assets/real/shayshay.mp4",
+    "start": 91
+   }
+  },
+  {
+   "at": 84,
+   "bg": {
+    "vid": "assets/real/enews_sue.mp4",
+    "start": 52.5,
+    "dark": 0.3
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2023",
+     "at": 85
+    },
+    {
+     "kind": "counter",
+     "value": 6000000,
+     "prefix": "$",
+     "at": 95,
+     "count_s": 1.6,
+     "tag": "ALLEGED",
+     "size": 170,
+     "sfx": "cash"
+    }
+   ]
+  },
+  {
+   "at": 99,
+   "bg": {
+    "vid": "assets/real/enews_sue.mp4",
+    "start": 0.5
+   }
+  },
+  {
+   "at": 110,
+   "bg": {
+    "vid": "assets/real/tvc_divorce4.mp4",
+    "start": 123.0
+   }
+  },
+  {
+   "at": 114,
+   "bg": {
+    "vid": "assets/real/lhhh_stranded.mp4",
+    "start": 37.5
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2014",
+     "at": 112
+    },
+    {
+     "kind": "lower",
+     "title": "LOVE & HIP HOP HOLLYWOOD",
+     "sub": "VH1",
+     "at": 114
+    }
+   ]
+  },
+  {
+   "at": 119,
+   "bg": {
+    "vid": "assets/real/lhhh_stranded.mp4",
+    "start": 21
+   },
+   "overlays": [
+    {
+     "kind": "lower",
+     "title": "PRINCESS LOVE",
+     "sub": "Met on the show",
+     "at": 121
+    }
+   ]
+  },
+  {
+   "at": 123,
+   "bg": {
+    "vid": "assets/real/tvc_divorce4.mp4",
+    "start": 113.6
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2016",
+     "at": 123
+    }
+   ]
+  },
+  {
+   "at": 128,
+   "bg": {
+    "vid": "assets/real/real_melody.mp4",
+    "start": 45
+   }
+  },
+  {
+   "at": 136,
+   "glitch": true,
+   "bg": {
+    "vid": "assets/real/tvc_divorce4.mp4",
+    "start": 86
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2020",
+     "at": 137
+    }
+   ]
+  },
+  {
+   "at": 143,
+   "bg": {
+    "vid": "assets/real/lhhh_stranded.mp4",
+    "start": 122.5
+   }
+  },
+  {
+   "at": 151,
+   "glitch": true,
+   "bg": {
+    "vid": "assets/real/tvc_divorce4.mp4",
+    "start": 31
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "FEB 2024",
+     "at": 151
+    }
+   ]
+  },
+  {
+   "at": 157,
+   "bg": {
+    "vid": "assets/real/ap_sue.mp4",
+    "start": 63
+   }
+  },
+  {
+   "at": 170,
+   "glitch": true,
+   "bg": {
+    "vid": "assets/broll/vhs.mp4",
+    "start": 4,
+    "reverse": true,
+    "dark": 0.45
+   },
+   "overlays": [
+    {
+     "kind": "stamp",
+     "text": "THE RAY J LIST",
+     "size": 150,
+     "pos": "center"
+    }
+   ]
+  }
+ ]
 }

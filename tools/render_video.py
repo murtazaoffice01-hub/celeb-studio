@@ -434,7 +434,8 @@ def render(slug: str, preview: bool = False) -> Path:
             if ov.get("shake") and 0 <= k < 9:
                 shake = [rnd.uniform(-1, 1) * 18 * (1 - k / 9), rnd.uniform(-1, 1) * 18 * (1 - k / 9)]
         if clip:
-            src = finish(clip.next(), {"dark": bg.get("dark", 0), "bw": bg.get("bw")})
+            src = finish(clip.next(), {"dark": bg.get("dark", 0), "bw": bg.get("bw"),
+                                       "blur": bg.get("blur")})
             frame = view(src, punch * (1 + 0.04 * prog), W / 2 + shake[0], H / 2 + shake[1])
         else:
             z0, z1 = bg.get("zoom", [1.0, 1.05])
