@@ -21,7 +21,9 @@ Also writes out/program_map.json: every item with its start/end in the final tra
 from __future__ import annotations
 
 import asyncio
+import hashlib
 import json
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -63,6 +65,8 @@ async def build(slug: str, prog_name: str = "program.json") -> None:
     out = proj / "out"
     out.mkdir(exist_ok=True)
     tmp = Path(tempfile.mkdtemp(prefix="prog_"))
+    cache = Path(tempfile.gettempdir()) / "celeb_voice_cache"   # narration reused when its text is unchanged (short path: Windows limit)
+    cache.mkdir(exist_ok=True)
     parts, words, pmap, t = [], [], [], 0.0
     gap_cache: dict[float, Path] = {}
 
@@ -77,7 +81,14 @@ async def build(slug: str, prog_name: str = "program.json") -> None:
     for n, it in enumerate(prog["items"]):
         piece = tmp / f"p{n:03d}.mp3"
         if "say" in it:
-            for attempt in range(6):
+            key = hashlib.sha1(f"{voice}|{rate}|{pitch}|{it['say']}".encode()).hexdigest()[:16]
+            cmp3, cjs = cache / f"{key}.mp3", cache / f"{key}.json"
+            if cmp3.exists() and cjs.exists():
+                shutil.copyfile(cmp3, piece)
+                ws = json.loads(cjs.read_text(encoding="utf-8"))
+            else:
+                ws = None
+            for attempt in range(0 if ws else 6):
                 try:
                     ws = await _speak_chunk(it["say"], voice, rate, pitch, piece)
                     if ws:
@@ -86,7 +97,11 @@ async def build(slug: str, prog_name: str = "program.json") -> None:
                     print(f"  item {n}: retry {attempt + 1} ({type(e).__name__})", flush=True)
                 await asyncio.sleep(5 * (attempt + 1))
             else:
-                raise SystemExit(f"voice failed for item {n}")
+                if not ws:
+                    raise SystemExit(f"voice failed for item {n}")
+            if not cjs.exists():
+                shutil.copyfile(piece, cmp3)
+                cjs.write_text(json.dumps(ws), encoding="utf-8")
             d = _duration(piece)
             for w in ws:
                 words.append({"w": w["w"], "start": round(t + w["start"], 3), "end": round(t + w["end"], 3)})

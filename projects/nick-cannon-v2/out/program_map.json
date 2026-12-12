@@ -1,0 +1,383 @@
+[
+ {
+  "i": 0,
+  "kind": "sb",
+  "who": "Nick Cannon",
+  "src": "../nick-cannon-list/assets/v2/WR-wo2hHMig.mp4",
+  "src_start": 16.56,
+  "start": 0.0,
+  "end": 3.442
+ },
+ {
+  "i": 1,
+  "kind": "say",
+  "start": 3.792,
+  "end": 8.592
+ },
+ {
+  "i": 2,
+  "kind": "say",
+  "start": 8.712,
+  "end": 15.264
+ },
+ {
+  "i": 3,
+  "kind": "say",
+  "start": 15.384,
+  "end": 18.768
+ },
+ {
+  "i": 4,
+  "kind": "sb",
+  "who": "Nick Cannon",
+  "src": "../nick-cannon-list/assets/v2/WR-wo2hHMig.mp4",
+  "src_start": 57.27,
+  "start": 19.238,
+  "end": 21.71
+ },
+ {
+  "i": 5,
+  "kind": "say",
+  "start": 22.06,
+  "end": 29.308
+ },
+ {
+  "i": 6,
+  "kind": "sb",
+  "who": "Nick Cannon",
+  "src": "../nick-cannon-list/assets/v2/WR-wo2hHMig.mp4",
+  "src_start": 82.46,
+  "start": 29.778,
+  "end": 34.43
+ },
+ {
+  "i": 7,
+  "kind": "say",
+  "start": 34.78,
+  "end": 38.02
+ },
+ {
+  "i": 8,
+  "kind": "say",
+  "start": 38.14,
+  "end": 59.308
+ },
+ {
+  "i": 9,
+  "kind": "sb",
+  "who": "Christina Milian",
+  "src": "../nick-cannon-list/assets/v2/KFbPnbA55M4.mp4",
+  "src_start": 65.25,
+  "start": 59.778,
+  "end": 71.3
+ },
+ {
+  "i": 10,
+  "kind": "say",
+  "start": 71.65,
+  "end": 75.13
+ },
+ {
+  "i": 11,
+  "kind": "sb",
+  "who": "Christina Milian",
+  "src": "../nick-cannon-list/assets/v2/KFbPnbA55M4.mp4",
+  "src_start": 85.35,
+  "start": 75.6,
+  "end": 85.872
+ },
+ {
+  "i": 12,
+  "kind": "say",
+  "start": 86.222,
+  "end": 89.942
+ },
+ {
+  "i": 13,
+  "kind": "sb",
+  "who": "Nick Cannon",
+  "src": "../nick-cannon-list/assets/v2/y9mDcpQWkkE.mp4",
+  "src_start": 56.4,
+  "start": 90.412,
+  "end": 95.784
+ },
+ {
+  "i": 14,
+  "kind": "sb",
+  "who": "Nick Cannon",
+  "src": "../nick-cannon-list/assets/v2/y9mDcpQWkkE.mp4",
+  "src_start": 85.05,
+  "start": 96.484,
+  "end": 98.956
+ },
+ {
+  "i": 15,
+  "kind": "say",
+  "start": 99.306,
+  "end": 108.45
+ },
+ {
+  "i": 16,
+  "kind": "say",
+  "start": 108.57,
+  "end": 134.874
+ },
+ {
+  "i": 17,
+  "kind": "say",
+  "start": 134.994,
+  "end": 176.634
+ },
+ {
+  "i": 18,
+  "kind": "say",
+  "start": 176.754,
+  "end": 216.282
+ },
+ {
+  "i": 19,
+  "kind": "say",
+  "start": 216.402,
+  "end": 219.33
+ },
+ {
+  "i": 20,
+  "kind": "sb",
+  "who": "Nick Cannon",
+  "src": "../nick-cannon-list/assets/v2/toGHTTAO6bg.mp4",
+  "src_start": 128.45,
+  "start": 219.8,
+  "end": 229.672
+ },
+ {
+  "i": 21,
+  "kind": "say",
+  "start": 230.022,
+  "end": 252.558
+ },
+ {
+  "i": 22,
+  "kind": "sb",
+  "who": "Nick Cannon",
+  "src": "../nick-cannon-list/assets/v2/zvlg3YXc460.mp4",
+  "src_start": 24.7,
+  "start": 253.028,
+  "end": 264.9
+ },
+ {
+  "i": 23,
+  "kind": "say",
+  "start": 265.25,
+  "end": 267.122
+ },
+ {
+  "i": 24,
+  "kind": "sb",
+  "who": "Nick Cannon",
+  "src": "../nick-cannon-list/assets/v2/zvlg3YXc460.mp4",
+  "src_start": 69.8,
+  "start": 267.592,
+  "end": 272.364
+ },
+ {
+  "i": 25,
+  "kind": "say",
+  "start": 272.714,
+  "end": 294.89
+ },
+ {
+  "i": 26,
+  "kind": "sb",
+  "who": "Nick Cannon",
+  "src": "../nick-cannon-list/assets/v2/QDqDcrEHD6U.mp4",
+  "src_start": 37.55,
+  "start": 295.36,
+  "end": 305.432
+ },
+ {
+  "i": 27,
+  "kind": "say",
+  "start": 305.782,
+  "end": 320.158
+ },
+ {
+  "i": 28,
+  "kind": "sb",
+  "who": "Nick Cannon",
+  "src": "../nick-cannon-list/assets/v2/UKJA2h13KVg.mp4",
+  "src_start": 7.4,
+  "start": 320.628,
+  "end": 333.451
+ },
+ {
+  "i": 29,
+  "kind": "say",
+  "start": 333.801,
+  "end": 347.049
+ },
+ {
+  "i": 30,
+  "kind": "say",
+  "start": 347.169,
+  "end": 358.089
+ },
+ {
+  "i": 31,
+  "kind": "sb",
+  "who": "Abby De La Rosa",
+  "src": "../nick-cannon-list/assets/v2/e6dFiG-icmo.mp4",
+  "src_start": 0.05,
+  "start": 358.559,
+  "end": 372.831
+ },
+ {
+  "i": 32,
+  "kind": "say",
+  "start": 373.181,
+  "end": 381.845
+ },
+ {
+  "i": 33,
+  "kind": "say",
+  "start": 381.965,
+  "end": 387.221
+ },
+ {
+  "i": 34,
+  "kind": "sb",
+  "who": "Nick Cannon",
+  "src": "../nick-cannon-list/assets/v2/e8cX9PRH9tw.mp4",
+  "src_start": 136.15,
+  "start": 387.691,
+  "end": 397.513
+ },
+ {
+  "i": 35,
+  "kind": "say",
+  "start": 397.863,
+  "end": 399.927
+ },
+ {
+  "i": 36,
+  "kind": "say",
+  "start": 400.047,
+  "end": 415.671
+ },
+ {
+  "i": 37,
+  "kind": "say",
+  "start": 415.791,
+  "end": 424.143
+ },
+ {
+  "i": 38,
+  "kind": "sb",
+  "who": "Nick Cannon",
+  "src": "../nick-cannon-list/assets/v2/99cWx70jAJc.mp4",
+  "src_start": 19.35,
+  "start": 424.613,
+  "end": 441.385
+ },
+ {
+  "i": 39,
+  "kind": "say",
+  "start": 441.735,
+  "end": 479.343
+ },
+ {
+  "i": 40,
+  "kind": "say",
+  "start": 479.463,
+  "end": 481.335
+ },
+ {
+  "i": 41,
+  "kind": "sb",
+  "who": "Nick Cannon",
+  "src": "../nick-cannon-list/assets/v2/toGHTTAO6bg.mp4",
+  "src_start": 15.45,
+  "start": 481.805,
+  "end": 489.127
+ },
+ {
+  "i": 42,
+  "kind": "say",
+  "start": 489.477,
+  "end": 491.349
+ },
+ {
+  "i": 43,
+  "kind": "sb",
+  "who": "Nick Cannon",
+  "src": "../nick-cannon-list/assets/v2/toGHTTAO6bg.mp4",
+  "src_start": 31.15,
+  "start": 491.819,
+  "end": 495.191
+ },
+ {
+  "i": 44,
+  "kind": "say",
+  "start": 495.541,
+  "end": 517.621
+ },
+ {
+  "i": 45,
+  "kind": "sb",
+  "who": "Nick Cannon",
+  "src": "../nick-cannon-list/assets/v2/QDqDcrEHD6U.mp4",
+  "src_start": 2.05,
+  "start": 518.091,
+  "end": 527.613
+ },
+ {
+  "i": 46,
+  "kind": "sb",
+  "who": "Nick Cannon",
+  "src": "../nick-cannon-list/assets/v2/QDqDcrEHD6U.mp4",
+  "src_start": 15.35,
+  "start": 528.313,
+  "end": 539.335
+ },
+ {
+  "i": 47,
+  "kind": "say",
+  "start": 539.685,
+  "end": 565.533
+ },
+ {
+  "i": 48,
+  "kind": "say",
+  "start": 565.653,
+  "end": 568.797
+ },
+ {
+  "i": 49,
+  "kind": "sb",
+  "who": "Bre Tiesi",
+  "src": "../nick-cannon-list/assets/v2/KNpczu1fJ68.mp4",
+  "src_start": 2.15,
+  "start": 569.267,
+  "end": 580.889
+ },
+ {
+  "i": 50,
+  "kind": "say",
+  "start": 581.239,
+  "end": 583.207
+ },
+ {
+  "i": 51,
+  "kind": "sb",
+  "who": "Bre Tiesi",
+  "src": "../nick-cannon-list/assets/v2/KNpczu1fJ68.mp4",
+  "src_start": 42.55,
+  "start": 583.677,
+  "end": 593.749
+ },
+ {
+  "i": 52,
+  "kind": "say",
+  "start": 594.099,
+  "end": 621.531
+ }
+]
