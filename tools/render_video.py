@@ -153,7 +153,7 @@ def build_canvas(bg: dict, proj: Path) -> Image.Image:
         if mode == "fit":
             return finish(fit_on_blur(im, CW, CH, 0.86, bg.get("side", "center")), bg)
         back = darken(cover(im, CW, CH, focus).filter(ImageFilter.GaussianBlur(40)), 0.5)
-        fh = min(round(CH * 0.78), round(im.height * 1.8))
+        fh = min(round(CH * 0.74), round(im.height * 1.8), round(CW * 0.66 * im.height / im.width))
         fg = ImageOps.expand(im.resize((round(im.width * fh / im.height), fh), Image.LANCZOS),
                              border=16, fill="white")
         sh = Image.new("RGBA", (fg.width + 80, fg.height + 80), (0, 0, 0, 0))
@@ -272,14 +272,14 @@ def lower_sprite(title, sub):
 
 
 def date_sprite(text):
-    f = font(BLACK, 38)
+    f = font(BLACK, 60)
     l, t, r, b = f.getbbox(text)
-    w, h = r - l + 52, b - t + 26
+    w, h = r - l + 70, b - t + 34
     img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     d.rectangle([0, 0, w, h], fill=(8, 8, 8, 200))
-    d.rectangle([0, 0, 7, h], fill=RED)
-    d.text((28 - l, 13 - t), text, font=f, fill=WHITE)
+    d.rectangle([0, 0, 10, h], fill=RED)
+    d.text((38 - l, 17 - t), text, font=f, fill=WHITE)
     return shadowed(img, off=3, blur=4, alpha=120)
 
 

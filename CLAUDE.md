@@ -52,6 +52,13 @@ Before any command below: `git pull` so you have the latest daily research.
 - **Voice:** AI33 Pro (ElevenLabs library voice), energetic and conversational — a storyteller
   talking to a friend, NOT a news reporter. ~160–170 wpm — not rushed (the creator said +25% sounded like reading a checklist). The free Edge voice sounds like
   "reporting"; use it only when there's no AI33 key, and say so.
+- **Photos = cards (the creator's favourite).** ~90% of photo shots use `"mode": "card"`: the
+  photo as a tilted white-border print on a blurred, darkened copy of itself; alternate `"rot"`
+  (-2.5, 2.0, -1.8 ...) and zoom in/out. Full-screen photos only 5–10% of photo shots (e.g. one
+  under a money counter). News clips that only show a still photo: cut the photo out as a still
+  (ffmpeg crop on the clip, logos excluded, scale to 1000 px tall) into `assets/cards/` and use it as
+  a card. Real moving footage (interviews, shows, music videos) stays full-frame.
+- **Year tag is big enough to read** (font 60, top-left); name lower-thirds stay small.
 - **Photos are never stretched or cropped into the face.** Default `"mode": "fit"`: the whole
   photo centred on a blurred copy of itself; small photos (< 800 px tall) automatically become a
   tilted print card. Zoom on photos is capped at 1.06. `"full"` (edge-to-edge) only for landscape
