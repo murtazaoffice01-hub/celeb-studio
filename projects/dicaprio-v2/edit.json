@@ -1,0 +1,3560 @@
+{
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "style": "hiphop",
+ "look": "natural",
+ "captions": {
+  "show": false
+ },
+ "transition": 0.35,
+ "cut_lead": 0.05,
+ "tail": 2.0,
+ "music": {
+  "file": "../nick-cannon-list/assets/audio/music_blacked.mp3",
+  "start": 0,
+  "volume": 0.09
+ },
+ "shots": [
+  {
+   "at": 0,
+   "bg": {
+    "img": "assets/cards/gis_2000.jpg",
+    "mode": "card",
+    "rot": -2.5,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 5,
+   "bg": {
+    "img": "assets/cards/bar.jpg",
+    "mode": "card",
+    "rot": 2.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 8,
+   "bg": {
+    "img": "assets/cards/blake_60m.jpg",
+    "mode": "card",
+    "rot": -1.8,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 11,
+   "bg": {
+    "img": "assets/cards/toni_port.jpg",
+    "mode": "card",
+    "rot": 2.4,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 14,
+   "bg": {
+    "img": "assets/cards/nina.jpg",
+    "mode": "card",
+    "rot": -2.2,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 17,
+   "bg": {
+    "img": "assets/cards/cam_lacma.jpg",
+    "mode": "card",
+    "rot": 1.6,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 20,
+   "bg": {
+    "vid": "assets/v2/2nrHaQdvE1w.mp4",
+    "start": 96.0,
+    "crop": [
+     0.16,
+     0.15,
+     0.86,
+     0.87
+    ],
+    "fit": true,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 26,
+   "bg": {
+    "vid": "assets/v2/tYOdfQJd_P4.mp4",
+    "start": 35.0,
+    "crop": [
+     0.12,
+     0.0,
+     1.0,
+     0.88
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 34,
+   "bg": {
+    "img": "assets/gfx/chart_open.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 44,
+   "bg": {
+    "vid": "assets/v2/Uz41CaFZciY.mp4",
+    "start": 30.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 51,
+   "bg": {
+    "img": "assets/gfx/chart_open.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 61,
+   "bg": {
+    "vid": "assets/v2/tYOdfQJd_P4.mp4",
+    "start": 421.0,
+    "crop": [
+     0.12,
+     0.0,
+     1.0,
+     0.88
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 76,
+   "bg": {
+    "img": "assets/gfx/title_rule.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 90,
+   "bg": {
+    "vid": "assets/v2/Uz41CaFZciY.mp4",
+    "start": 16.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 98,
+   "bg": {
+    "img": "assets/cards/nina_leo.jpg",
+    "mode": "card",
+    "rot": -2.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 109,
+   "bg": {
+    "vid": "assets/v2/tYOdfQJd_P4.mp4",
+    "start": 221.0,
+    "crop": [
+     0.12,
+     0.0,
+     1.0,
+     0.88
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "60 Minutes Australia \u00b7 2013"
+    },
+    {
+     "kind": "lower",
+     "title": "LEONARDO DICAPRIO",
+     "sub": "Actor \u00b7 born November 11, 1974",
+     "at": 109
+    }
+   ]
+  },
+  {
+   "at": 116,
+   "bg": {
+    "vid": "assets/v2/tYOdfQJd_P4.mp4",
+    "start": 37.6,
+    "crop": [
+     0.12,
+     0.0,
+     1.0,
+     0.88
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 123,
+   "bg": {
+    "img": "assets/gfx/score_gis.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 137,
+   "bg": {
+    "img": "assets/gfx/score_cam.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 147,
+   "bg": {
+    "vid": "assets/v2/Uz41CaFZciY.mp4",
+    "start": 54.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 160,
+   "bg": {
+    "img": "assets/cards/cam_leo_osc.jpg",
+    "mode": "card",
+    "rot": 2.2,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 179,
+   "bg": {
+    "vid": "assets/v2/9QjuhE2epio.mp4",
+    "start": 85.0,
+    "crop": [
+     0.1,
+     0.0,
+     0.9,
+     0.8
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 201,
+   "bg": {
+    "img": "assets/cards/vit_walk.jpg",
+    "mode": "card",
+    "rot": -1.6,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 207,
+   "bg": {
+    "img": "assets/gfx/title_main.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 220,
+   "bg": {
+    "img": "assets/cards/leo_22.jpg",
+    "mode": "card",
+    "rot": 2.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "1974"
+    }
+   ]
+  },
+  {
+   "at": 229,
+   "bg": {
+    "vid": "assets/v2/FTydN1FnkEg.mp4",
+    "start": 20.0,
+    "crop": [
+     0.14,
+     0.02,
+     0.86,
+     0.98
+    ],
+    "fit": true,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 249,
+   "bg": {
+    "vid": "assets/v2/7xnU4e0tkA0.mp4",
+    "start": 20.0,
+    "crop": [
+     0.12,
+     0.12,
+     0.86,
+     1.0
+    ],
+    "fit": true,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "1997"
+    }
+   ]
+  },
+  {
+   "at": 259,
+   "bg": {
+    "img": "assets/cards/leo_titanic.jpg",
+    "mode": "card",
+    "rot": -2.5,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 271,
+   "bg": {
+    "vid": "assets/v2/7xnU4e0tkA0.mp4",
+    "start": 45.0,
+    "crop": [
+     0.12,
+     0.12,
+     0.86,
+     1.0
+    ],
+    "fit": true,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 279,
+   "bg": {
+    "vid": "assets/v2/FTydN1FnkEg.mp4",
+    "start": 95.0,
+    "crop": [
+     0.14,
+     0.02,
+     0.86,
+     0.98
+    ],
+    "fit": true,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 298,
+   "bg": {
+    "vid": "assets/v2/_Oxp6absIhY.mp4",
+    "start": 40.25,
+    "crop": [
+     0.17,
+     0.03,
+     0.83,
+     0.78
+    ],
+    "fit": true,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "The Insider \u00b7 1998"
+    }
+   ]
+  },
+  {
+   "at": 324,
+   "bg": {
+    "vid": "assets/v2/_Oxp6absIhY.mp4",
+    "start": 64.0,
+    "crop": [
+     0.17,
+     0.03,
+     0.83,
+     0.78
+    ],
+    "fit": true,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 338,
+   "bg": {
+    "vid": "assets/v2/_Oxp6absIhY.mp4",
+    "start": 56.95,
+    "crop": [
+     0.17,
+     0.03,
+     0.83,
+     0.78
+    ],
+    "fit": true,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "The Insider \u00b7 1998"
+    }
+   ]
+  },
+  {
+   "at": 352,
+   "bg": {
+    "vid": "assets/v2/_Oxp6absIhY.mp4",
+    "start": 49.4,
+    "crop": [
+     0.17,
+     0.03,
+     0.83,
+     0.78
+    ],
+    "fit": true,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "The Insider \u00b7 1998"
+    }
+   ]
+  },
+  {
+   "at": 359,
+   "bg": {
+    "vid": "assets/v2/7xnU4e0tkA0.mp4",
+    "start": 90.0,
+    "crop": [
+     0.12,
+     0.12,
+     0.86,
+     1.0
+    ],
+    "fit": true,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 374,
+   "bg": {
+    "vid": "assets/v2/aEvHml1mJHw.mp4",
+    "start": 112.0,
+    "crop": [
+     0.13,
+     0.0,
+     0.8,
+     0.82
+    ],
+    "fit": true,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 386,
+   "bg": {
+    "vid": "assets/v2/aEvHml1mJHw.mp4",
+    "start": 2.0,
+    "crop": [
+     0.13,
+     0.0,
+     0.8,
+     0.82
+    ],
+    "fit": true,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 393,
+   "bg": {
+    "img": "assets/cards/leo_60m.jpg",
+    "mode": "card",
+    "rot": 2.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 411,
+   "bg": {
+    "vid": "assets/v2/tYOdfQJd_P4.mp4",
+    "start": 102.0,
+    "crop": [
+     0.12,
+     0.0,
+     1.0,
+     0.88
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 420,
+   "bg": {
+    "vid": "assets/v2/tYOdfQJd_P4.mp4",
+    "start": 17.65,
+    "crop": [
+     0.12,
+     0.0,
+     1.0,
+     0.88
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "60 Minutes Australia \u00b7 2013"
+    }
+   ]
+  },
+  {
+   "at": 444,
+   "bg": {
+    "img": "assets/cards/gis.jpg",
+    "mode": "card",
+    "rot": -1.8,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 455,
+   "bg": {
+    "img": "assets/cards/gis_2000.jpg",
+    "mode": "card",
+    "rot": 2.4,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "lower",
+     "title": "GISELE B\u00dcNDCHEN",
+     "sub": "Brazilian supermodel \u00b7 born July 1980",
+     "at": 455
+    }
+   ]
+  },
+  {
+   "at": 471,
+   "bg": {
+    "vid": "assets/v2/aEvHml1mJHw.mp4",
+    "start": 672.0,
+    "crop": [
+     0.13,
+     0.0,
+     0.8,
+     0.82
+    ],
+    "fit": true,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "1999"
+    }
+   ]
+  },
+  {
+   "at": 483,
+   "bg": {
+    "img": "assets/cards/gis_osc05.jpg",
+    "mode": "card",
+    "rot": -2.2,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 496,
+   "bg": {
+    "vid": "assets/v2/XU9omFwiLTw.mp4",
+    "start": -0.05,
+    "crop": [
+     0.2,
+     0.11,
+     1.0,
+     0.77
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "Entertainment Tonight archive \u00b7 2000"
+    }
+   ]
+  },
+  {
+   "at": 533,
+   "bg": {
+    "img": "assets/cards/gis2.jpg",
+    "mode": "card",
+    "rot": 1.6,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 550,
+   "bg": {
+    "vid": "assets/v2/COukwsUAIaA.mp4",
+    "start": 2.0,
+    "crop": [
+     0.13,
+     0.08,
+     0.87,
+     1.0
+    ],
+    "fit": true,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 561,
+   "bg": {
+    "img": "assets/cards/gis3.jpg",
+    "mode": "card",
+    "rot": -2.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2004"
+    }
+   ]
+  },
+  {
+   "at": 574,
+   "bg": {
+    "vid": "assets/v2/2nrHaQdvE1w.mp4",
+    "start": 93.0,
+    "crop": [
+     0.16,
+     0.15,
+     0.86,
+     0.87
+    ],
+    "fit": true,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2005"
+    }
+   ]
+  },
+  {
+   "at": 583,
+   "bg": {
+    "vid": "assets/v2/2nrHaQdvE1w.mp4",
+    "start": 102.0,
+    "crop": [
+     0.16,
+     0.15,
+     0.86,
+     0.87
+    ],
+    "fit": true,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 596,
+   "bg": {
+    "img": "assets/cards/gis_runway.jpg",
+    "mode": "card",
+    "rot": 2.2,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 612,
+   "bg": {
+    "img": "assets/cards/gis_vh1.jpg",
+    "mode": "card",
+    "rot": -1.6,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 623,
+   "bg": {
+    "img": "assets/cards/gis_int.jpg",
+    "mode": "card",
+    "rot": 2.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 640,
+   "bg": {
+    "img": "assets/gfx/quote_gisele.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 650,
+   "bg": {
+    "img": "assets/cards/gis_osc05b.jpg",
+    "mode": "card",
+    "rot": -2.5,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 668,
+   "bg": {
+    "vid": "assets/v2/2nrHaQdvE1w.mp4",
+    "start": 108.0,
+    "crop": [
+     0.16,
+     0.15,
+     0.86,
+     0.87
+    ],
+    "fit": true,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 671,
+   "bg": {
+    "img": "assets/cards/gis_osc_60m.jpg",
+    "mode": "card",
+    "rot": 2.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 680,
+   "bg": {
+    "img": "assets/gfx/score_gis.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 690,
+   "bg": {
+    "img": "assets/gfx/score_gis.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 706,
+   "bg": {
+    "img": "assets/cards/gis2.jpg",
+    "mode": "card",
+    "rot": -1.8,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 721,
+   "bg": {
+    "vid": "assets/v2/tYOdfQJd_P4.mp4",
+    "start": 391.5,
+    "crop": [
+     0.12,
+     0.0,
+     1.0,
+     0.88
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 734,
+   "bg": {
+    "img": "assets/cards/bar.jpg",
+    "mode": "card",
+    "rot": 2.4,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2005"
+    }
+   ]
+  },
+  {
+   "at": 744,
+   "bg": {
+    "vid": "assets/v2/fkTcfHb7pwk.mp4",
+    "start": 70.0,
+    "crop": [
+     0.13,
+     0.03,
+     0.87,
+     0.95
+    ],
+    "fit": true,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "lower",
+     "title": "BAR REFAELI",
+     "sub": "Israeli model \u00b7 born June 1985",
+     "at": 748
+    }
+   ]
+  },
+  {
+   "at": 758,
+   "bg": {
+    "img": "assets/cards/leo_portrait.jpg",
+    "mode": "card",
+    "rot": -2.2,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 763,
+   "bg": {
+    "img": "assets/cards/bar_leo.jpg",
+    "mode": "card",
+    "rot": 1.6,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2007"
+    }
+   ]
+  },
+  {
+   "at": 774,
+   "bg": {
+    "vid": "assets/v2/Xh4adRKtCUA.mp4",
+    "start": 64.0,
+    "crop": [
+     0.1,
+     0.0,
+     0.9,
+     0.8
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 784,
+   "bg": {
+    "vid": "assets/v2/Xh4adRKtCUA.mp4",
+    "start": 16.0,
+    "crop": [
+     0.1,
+     0.0,
+     0.9,
+     0.8
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 806,
+   "bg": {
+    "vid": "assets/v2/Xh4adRKtCUA.mp4",
+    "start": 29.8,
+    "crop": [
+     0.1,
+     0.0,
+     0.9,
+     0.8
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "Israeli TV interview \u00b7 2010"
+    }
+   ]
+  },
+  {
+   "at": 824,
+   "bg": {
+    "vid": "assets/v2/fkTcfHb7pwk.mp4",
+    "start": 100.0,
+    "crop": [
+     0.13,
+     0.03,
+     0.87,
+     0.95
+    ],
+    "fit": true,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2009"
+    }
+   ]
+  },
+  {
+   "at": 842,
+   "bg": {
+    "vid": "assets/v2/fkTcfHb7pwk.mp4",
+    "start": 140.0,
+    "crop": [
+     0.13,
+     0.03,
+     0.87,
+     0.95
+    ],
+    "fit": true,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 853,
+   "bg": {
+    "vid": "assets/v2/fkTcfHb7pwk.mp4",
+    "start": 239.75,
+    "crop": [
+     0.13,
+     0.03,
+     0.87,
+     0.95
+    ],
+    "fit": true,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "Late Show with David Letterman \u00b7 2009"
+    }
+   ]
+  },
+  {
+   "at": 858,
+   "bg": {
+    "vid": "assets/v2/fkTcfHb7pwk.mp4",
+    "start": 243.8,
+    "crop": [
+     0.13,
+     0.03,
+     0.87,
+     0.95
+    ],
+    "fit": true,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "Late Show with David Letterman \u00b7 2009"
+    }
+   ]
+  },
+  {
+   "at": 864,
+   "bg": {
+    "vid": "assets/v2/Xh4adRKtCUA.mp4",
+    "start": 96.0,
+    "crop": [
+     0.1,
+     0.0,
+     0.9,
+     0.8
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 881,
+   "bg": {
+    "vid": "assets/v2/Xh4adRKtCUA.mp4",
+    "start": 118.25,
+    "crop": [
+     0.1,
+     0.0,
+     0.9,
+     0.8
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "Israeli TV interview \u00b7 2010"
+    }
+   ]
+  },
+  {
+   "at": 892,
+   "bg": {
+    "vid": "assets/v2/Xh4adRKtCUA.mp4",
+    "start": 60.0,
+    "crop": [
+     0.1,
+     0.0,
+     0.9,
+     0.8
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 904,
+   "bg": {
+    "img": "assets/cards/bar_letterman.jpg",
+    "mode": "card",
+    "rot": -2.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 911,
+   "bg": {
+    "img": "assets/cards/bar_leo.jpg",
+    "mode": "card",
+    "rot": 2.2,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2010"
+    }
+   ]
+  },
+  {
+   "at": 916,
+   "bg": {
+    "img": "assets/cards/bar.jpg",
+    "mode": "card",
+    "rot": -1.6,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2011"
+    }
+   ]
+  },
+  {
+   "at": 932,
+   "bg": {
+    "img": "assets/cards/bar_letterman.jpg",
+    "mode": "card",
+    "rot": 2.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 936,
+   "bg": {
+    "img": "assets/gfx/score_bar.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 948,
+   "bg": {
+    "vid": "assets/v2/fkTcfHb7pwk.mp4",
+    "start": 192.0,
+    "crop": [
+     0.13,
+     0.03,
+     0.87,
+     0.95
+    ],
+    "fit": true,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 960,
+   "bg": {
+    "img": "assets/cards/gis.jpg",
+    "mode": "card",
+    "rot": -2.5,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 971,
+   "bg": {
+    "img": "assets/cards/bar_letterman.jpg",
+    "mode": "card",
+    "rot": 2.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 977,
+   "bg": {
+    "vid": "assets/v2/tYOdfQJd_P4.mp4",
+    "start": 210.0,
+    "crop": [
+     0.12,
+     0.0,
+     1.0,
+     0.88
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 982,
+   "bg": {
+    "img": "assets/cards/leo_portrait.jpg",
+    "mode": "card",
+    "rot": -1.8,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2011"
+    }
+   ]
+  },
+  {
+   "at": 991,
+   "bg": {
+    "img": "assets/cards/blake_60m.jpg",
+    "mode": "card",
+    "rot": 2.4,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "lower",
+     "title": "BLAKE LIVELY",
+     "sub": "Actress, Gossip Girl \u00b7 born August 1987",
+     "at": 991
+    }
+   ]
+  },
+  {
+   "at": 1001,
+   "bg": {
+    "img": "assets/cards/blake_photo.jpg",
+    "mode": "card",
+    "rot": -2.2,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1015,
+   "bg": {
+    "vid": "assets/v2/tYOdfQJd_P4.mp4",
+    "start": 455.9,
+    "crop": [
+     0.12,
+     0.0,
+     1.0,
+     0.88
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1028,
+   "bg": {
+    "img": "assets/cards/blake.jpg",
+    "mode": "card",
+    "rot": 1.6,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1040,
+   "bg": {
+    "img": "assets/cards/blake_night.jpg",
+    "mode": "card",
+    "rot": -2.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1053,
+   "bg": {
+    "img": "assets/gfx/score_blake.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 1066,
+   "bg": {
+    "img": "assets/cards/erin.jpg",
+    "mode": "card",
+    "rot": 2.2,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2011"
+    },
+    {
+     "kind": "lower",
+     "title": "ERIN HEATHERTON",
+     "sub": "Victoria's Secret Angel \u00b7 born March 1989",
+     "at": 1069
+    }
+   ]
+  },
+  {
+   "at": 1077,
+   "bg": {
+    "img": "assets/cards/leo_cannes.jpg",
+    "mode": "card",
+    "rot": -1.6,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1080,
+   "bg": {
+    "vid": "assets/v2/DwUAE4Pml4w.mp4",
+    "start": 30.0,
+    "crop": [
+     0.25,
+     0.0,
+     0.85,
+     0.9
+    ],
+    "fit": true,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1088,
+   "bg": {
+    "img": "assets/cards/erin_leo.jpg",
+    "mode": "card",
+    "rot": 2.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1099,
+   "bg": {
+    "vid": "assets/v2/DwUAE4Pml4w.mp4",
+    "start": 33.0,
+    "crop": [
+     0.25,
+     0.0,
+     0.85,
+     0.9
+    ],
+    "fit": true,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1106,
+   "bg": {
+    "img": "assets/gfx/score_erin.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 1115,
+   "bg": {
+    "img": "assets/cards/leo_event.jpg",
+    "mode": "card",
+    "rot": -2.5,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2012"
+    }
+   ]
+  },
+  {
+   "at": 1122,
+   "bg": {
+    "img": "assets/cards/erin.jpg",
+    "mode": "card",
+    "rot": 2.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1145,
+   "bg": {
+    "vid": "assets/v2/tYOdfQJd_P4.mp4",
+    "start": 521.0,
+    "crop": [
+     0.12,
+     0.0,
+     1.0,
+     0.88
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1157,
+   "bg": {
+    "img": "assets/cards/toni_port.jpg",
+    "mode": "card",
+    "rot": -1.8,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2013"
+    },
+    {
+     "kind": "lower",
+     "title": "TONI GARRN",
+     "sub": "German model \u00b7 born July 1992",
+     "at": 1168
+    }
+   ]
+  },
+  {
+   "at": 1170,
+   "bg": {
+    "img": "assets/cards/toni_runway.jpg",
+    "mode": "card",
+    "rot": 2.4,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1177,
+   "bg": {
+    "img": "assets/cards/toni_cannes.jpg",
+    "mode": "card",
+    "rot": -2.2,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1190,
+   "bg": {
+    "img": "assets/cards/toni_leo.jpg",
+    "mode": "card",
+    "rot": 1.6,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1196,
+   "bg": {
+    "img": "assets/cards/leo_cannes.jpg",
+    "mode": "card",
+    "rot": -2.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1205,
+   "bg": {
+    "vid": "assets/v2/tYOdfQJd_P4.mp4",
+    "start": 437.5,
+    "crop": [
+     0.12,
+     0.0,
+     1.0,
+     0.88
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2014"
+    }
+   ]
+  },
+  {
+   "at": 1223,
+   "bg": {
+    "img": "assets/gfx/score_toni.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 1233,
+   "bg": {
+    "img": "assets/cards/toni_port.jpg",
+    "mode": "card",
+    "rot": 2.2,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1241,
+   "bg": {
+    "img": "assets/cards/toni_runway.jpg",
+    "mode": "card",
+    "rot": -1.6,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1252,
+   "bg": {
+    "img": "assets/gfx/chart_open.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 1262,
+   "bg": {
+    "vid": "assets/v2/tYOdfQJd_P4.mp4",
+    "start": 430.0,
+    "crop": [
+     0.12,
+     0.0,
+     1.0,
+     0.88
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1273,
+   "bg": {
+    "img": "assets/cards/kelly.jpg",
+    "mode": "card",
+    "rot": 2.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2015"
+    },
+    {
+     "kind": "lower",
+     "title": "KELLY ROHRBACH",
+     "sub": "Model & actress \u00b7 born January 1990",
+     "at": 1279
+    }
+   ]
+  },
+  {
+   "at": 1284,
+   "bg": {
+    "img": "assets/cards/kelly_leo.jpg",
+    "mode": "card",
+    "rot": -2.5,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1300,
+   "bg": {
+    "vid": "assets/v2/LH6EqVFr9aY.mp4",
+    "start": 2.0,
+    "crop": [
+     0.15,
+     0.05,
+     0.85,
+     0.95
+    ],
+    "fit": true,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1311,
+   "bg": {
+    "img": "assets/cards/kelly.jpg",
+    "mode": "card",
+    "rot": 2.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1329,
+   "bg": {
+    "img": "assets/cards/kelly_leo.jpg",
+    "mode": "card",
+    "rot": -1.8,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1333,
+   "bg": {
+    "img": "assets/gfx/score_kelly.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 1342,
+   "bg": {
+    "vid": "assets/v2/tYOdfQJd_P4.mp4",
+    "start": 540.0,
+    "crop": [
+     0.12,
+     0.0,
+     1.0,
+     0.88
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2016"
+    }
+   ]
+  },
+  {
+   "at": 1354,
+   "bg": {
+    "img": "assets/gfx/quote_marriage.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 1372,
+   "bg": {
+    "img": "assets/cards/leo_gg.jpg",
+    "mode": "card",
+    "rot": 2.4,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1384,
+   "bg": {
+    "vid": "assets/v2/rgFiXNgpGbg.mp4",
+    "start": 20.0,
+    "crop": [
+     0.12,
+     0.0,
+     1.0,
+     0.86
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2016"
+    }
+   ]
+  },
+  {
+   "at": 1394,
+   "bg": {
+    "vid": "assets/v2/0KJ9AYDQVAQ.mp4",
+    "start": 15.55,
+    "crop": [
+     0.3,
+     0.0,
+     1.0,
+     0.8
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "Live with Kelly and Michael \u00b7 February 2016"
+    }
+   ]
+  },
+  {
+   "at": 1408,
+   "bg": {
+    "img": "assets/cards/nina_leo2.jpg",
+    "mode": "card",
+    "rot": -2.2,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1417,
+   "bg": {
+    "img": "assets/cards/nina_carpet.jpg",
+    "mode": "card",
+    "rot": 1.6,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "lower",
+     "title": "NINA AGDAL",
+     "sub": "Danish model \u00b7 born March 1992",
+     "at": 1421
+    }
+   ]
+  },
+  {
+   "at": 1428,
+   "bg": {
+    "img": "assets/cards/nina_walk.jpg",
+    "mode": "card",
+    "rot": -2.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1440,
+   "bg": {
+    "img": "assets/cards/nina_leo.jpg",
+    "mode": "card",
+    "rot": 2.2,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1461,
+   "bg": {
+    "img": "assets/cards/nina_si.jpg",
+    "mode": "card",
+    "rot": -1.6,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2017"
+    }
+   ]
+  },
+  {
+   "at": 1472,
+   "bg": {
+    "vid": "assets/v2/rgFiXNgpGbg.mp4",
+    "start": 36.0,
+    "crop": [
+     0.12,
+     0.0,
+     1.0,
+     0.86
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1483,
+   "bg": {
+    "img": "assets/cards/nina.jpg",
+    "mode": "card",
+    "rot": 2.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1491,
+   "bg": {
+    "img": "assets/gfx/score_nina.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 1500,
+   "bg": {
+    "img": "assets/cards/nina_carpet.jpg",
+    "mode": "card",
+    "rot": -2.5,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1512,
+   "bg": {
+    "vid": "assets/v2/rgFiXNgpGbg.mp4",
+    "start": 24.0,
+    "crop": [
+     0.12,
+     0.0,
+     1.0,
+     0.86
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1529,
+   "bg": {
+    "img": "assets/cards/cam_carpet.jpg",
+    "mode": "card",
+    "rot": 2.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2017"
+    },
+    {
+     "kind": "lower",
+     "title": "CAMILA MORRONE",
+     "sub": "Model & actress \u00b7 born June 1997",
+     "at": 1537
+    }
+   ]
+  },
+  {
+   "at": 1539,
+   "bg": {
+    "img": "assets/cards/cam_cannes.jpg",
+    "mode": "card",
+    "rot": -1.8,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1548,
+   "bg": {
+    "img": "assets/cards/cam_leo_event.jpg",
+    "mode": "card",
+    "rot": 2.4,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1553,
+   "bg": {
+    "vid": "assets/v2/QUoJKV3HbUg.mp4",
+    "start": 13.0,
+    "crop": [
+     0.14,
+     0.0,
+     1.0,
+     0.72
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1564,
+   "bg": {
+    "img": "assets/cards/cam_leo_psg.jpg",
+    "mode": "card",
+    "rot": -2.2,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2019"
+    }
+   ]
+  },
+  {
+   "at": 1583,
+   "bg": {
+    "img": "assets/cards/cam_ig.jpg",
+    "mode": "card",
+    "rot": 1.6,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1601,
+   "bg": {
+    "vid": "assets/v2/khALLbGjOT0.mp4",
+    "start": 4.25,
+    "crop": [
+     0.27,
+     0.0,
+     0.73,
+     0.88
+    ],
+    "fit": true,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "Camila Morrone \u00b7 Instagram \u00b7 July 2019"
+    }
+   ]
+  },
+  {
+   "at": 1630,
+   "bg": {
+    "vid": "assets/v2/khALLbGjOT0.mp4",
+    "start": 24.0,
+    "crop": [
+     0.27,
+     0.0,
+     0.73,
+     0.88
+    ],
+    "fit": true,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "Camila Morrone \u00b7 Instagram \u00b7 July 2019"
+    }
+   ]
+  },
+  {
+   "at": 1646,
+   "bg": {
+    "img": "assets/cards/cam_lacma.jpg",
+    "mode": "card",
+    "rot": -2.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1670,
+   "bg": {
+    "img": "assets/gfx/quote_camila.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 1681,
+   "bg": {
+    "vid": "assets/v2/jqLh6u2WJX0.mp4",
+    "start": 12.0,
+    "crop": [
+     0.05,
+     0.0,
+     0.93,
+     0.88
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2020"
+    }
+   ]
+  },
+  {
+   "at": 1691,
+   "bg": {
+    "img": "assets/cards/cam_leo_osc.jpg",
+    "mode": "card",
+    "rot": 2.2,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1702,
+   "bg": {
+    "vid": "assets/v2/jqLh6u2WJX0.mp4",
+    "start": 64.0,
+    "crop": [
+     0.05,
+     0.0,
+     0.93,
+     0.88
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1717,
+   "bg": {
+    "img": "assets/cards/cam_leo_event.jpg",
+    "mode": "card",
+    "rot": -1.6,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1725,
+   "bg": {
+    "img": "assets/cards/cam_leo_walk.jpg",
+    "mode": "card",
+    "rot": 2.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1732,
+   "bg": {
+    "img": "assets/cards/cam_cannes.jpg",
+    "mode": "card",
+    "rot": -2.5,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1741,
+   "bg": {
+    "img": "assets/cards/cam_carpet.jpg",
+    "mode": "card",
+    "rot": 2.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2022"
+    }
+   ]
+  },
+  {
+   "at": 1747,
+   "bg": {
+    "img": "assets/gfx/title_split.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 1756,
+   "bg": {
+    "img": "assets/gfx/score_cam.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 1769,
+   "bg": {
+    "img": "assets/gfx/chart_all.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 1791,
+   "bg": {
+    "vid": "assets/v2/QUoJKV3HbUg.mp4",
+    "start": 72.0,
+    "crop": [
+     0.14,
+     0.0,
+     1.0,
+     0.72
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1795,
+   "bg": {
+    "img": "assets/cards/cam_leo_shop.jpg",
+    "mode": "card",
+    "rot": -1.8,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1810,
+   "bg": {
+    "img": "assets/cards/cam_osc.jpg",
+    "mode": "card",
+    "rot": 2.4,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1817,
+   "bg": {
+    "img": "assets/cards/cam_lacma.jpg",
+    "mode": "card",
+    "rot": -2.2,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1831,
+   "bg": {
+    "img": "assets/cards/cam_carpet.jpg",
+    "mode": "card",
+    "rot": 1.6,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1838,
+   "bg": {
+    "vid": "assets/v2/Ge9vtci04aI.mp4",
+    "start": 20.0,
+    "crop": [
+     0.0,
+     0.0,
+     0.84,
+     0.84
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1847,
+   "bg": {
+    "img": "assets/cards/gigi.jpg",
+    "mode": "card",
+    "rot": -2.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2022"
+    },
+    {
+     "kind": "lower",
+     "title": "GIGI HADID",
+     "sub": "Model \u00b7 born April 1995",
+     "at": 1852
+    }
+   ]
+  },
+  {
+   "at": 1861,
+   "bg": {
+    "img": "assets/cards/gigi2.jpg",
+    "mode": "card",
+    "rot": 2.2,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1874,
+   "bg": {
+    "img": "assets/cards/gigi_met.jpg",
+    "mode": "card",
+    "rot": -1.6,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1881,
+   "bg": {
+    "img": "assets/cards/leo_2022.jpg",
+    "mode": "card",
+    "rot": 2.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 1901,
+   "bg": {
+    "img": "assets/cards/gigi_vma.jpg",
+    "mode": "card",
+    "rot": -2.5,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1906,
+   "bg": {
+    "vid": "assets/v2/Ge9vtci04aI.mp4",
+    "start": 29.5,
+    "crop": [
+     0.0,
+     0.0,
+     0.84,
+     0.84
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2023"
+    }
+   ]
+  },
+  {
+   "at": 1920,
+   "bg": {
+    "vid": "assets/v2/Ge9vtci04aI.mp4",
+    "start": 50.5,
+    "crop": [
+     0.0,
+     0.0,
+     0.84,
+     0.84
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1926,
+   "bg": {
+    "img": "assets/gfx/chart_all.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 1943,
+   "bg": {
+    "img": "assets/cards/vit_cafe.jpg",
+    "mode": "card",
+    "rot": 2.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1958,
+   "bg": {
+    "vid": "assets/v2/9QjuhE2epio.mp4",
+    "start": 140.0,
+    "crop": [
+     0.1,
+     0.0,
+     0.9,
+     0.8
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "lower",
+     "title": "VITTORIA CERETTI",
+     "sub": "Italian model \u00b7 born June 1998",
+     "at": 1958
+    }
+   ]
+  },
+  {
+   "at": 1970,
+   "bg": {
+    "vid": "assets/v2/9QjuhE2epio.mp4",
+    "start": 560.0,
+    "crop": [
+     0.1,
+     0.0,
+     0.9,
+     0.8
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 1982,
+   "bg": {
+    "vid": "assets/v2/9QjuhE2epio.mp4",
+    "start": 0.05,
+    "crop": [
+     0.1,
+     0.0,
+     0.9,
+     0.8
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "Vogue France \u00b7 2025"
+    }
+   ]
+  },
+  {
+   "at": 1988,
+   "bg": {
+    "img": "assets/cards/vit_walk.jpg",
+    "mode": "card",
+    "rot": -1.8,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2023"
+    }
+   ]
+  },
+  {
+   "at": 2007,
+   "bg": {
+    "vid": "assets/v2/9QjuhE2epio.mp4",
+    "start": 300.0,
+    "crop": [
+     0.1,
+     0.0,
+     0.9,
+     0.8
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 2025,
+   "bg": {
+    "img": "assets/gfx/score_vit.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 2044,
+   "bg": {
+    "img": "assets/gfx/chart_all.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 2060,
+   "bg": {
+    "vid": "assets/v2/sTbLJUdjwe0.mp4",
+    "start": 1.0,
+    "crop": [
+     0.12,
+     0.12,
+     0.74,
+     1.0
+    ],
+    "fit": true,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2024"
+    }
+   ]
+  },
+  {
+   "at": 2076,
+   "bg": {
+    "vid": "assets/v2/-Eyg8rBlktM.mp4",
+    "start": 0.5,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 2091,
+   "bg": {
+    "vid": "assets/v2/-Eyg8rBlktM.mp4",
+    "start": 3.3,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "ABC \u00b7 2023"
+    }
+   ]
+  },
+  {
+   "at": 2095,
+   "bg": {
+    "vid": "assets/v2/9QjuhE2epio.mp4",
+    "start": 56.0,
+    "crop": [
+     0.1,
+     0.0,
+     0.9,
+     0.8
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2025"
+    }
+   ]
+  },
+  {
+   "at": 2105,
+   "bg": {
+    "vid": "assets/v2/9QjuhE2epio.mp4",
+    "start": 336.0,
+    "crop": [
+     0.1,
+     0.0,
+     0.9,
+     0.8
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 2114,
+   "bg": {
+    "vid": "assets/v2/9QjuhE2epio.mp4",
+    "start": 280.0,
+    "crop": [
+     0.1,
+     0.0,
+     0.9,
+     0.8
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 2137,
+   "bg": {
+    "img": "assets/cards/leo_titanic.jpg",
+    "mode": "card",
+    "rot": 2.4,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 2145,
+   "bg": {
+    "vid": "assets/v2/em-GZFZhI04.mp4",
+    "start": 24.0,
+    "crop": [
+     0.0,
+     0.09,
+     0.86,
+     1.0
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 2161,
+   "bg": {
+    "vid": "assets/v2/em-GZFZhI04.mp4",
+    "start": 42.0,
+    "crop": [
+     0.0,
+     0.09,
+     0.86,
+     1.0
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 2166,
+   "bg": {
+    "img": "assets/cards/leo_obaa.jpg",
+    "mode": "card",
+    "rot": -2.2,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 2176,
+   "bg": {
+    "vid": "assets/v2/Uz41CaFZciY.mp4",
+    "start": 80.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 2184,
+   "bg": {
+    "vid": "assets/v2/9QjuhE2epio.mp4",
+    "start": 420.0,
+    "crop": [
+     0.1,
+     0.0,
+     0.9,
+     0.8
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 2204,
+   "bg": {
+    "vid": "assets/v2/9QjuhE2epio.mp4",
+    "start": 224.9,
+    "crop": [
+     0.1,
+     0.0,
+     0.9,
+     0.8
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "Vogue France \u00b7 2025"
+    }
+   ]
+  },
+  {
+   "at": 2236,
+   "bg": {
+    "img": "assets/cards/vit.jpg",
+    "mode": "card",
+    "rot": 1.6,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 2242,
+   "bg": {
+    "vid": "assets/v2/9QjuhE2epio.mp4",
+    "start": 56.0,
+    "crop": [
+     0.1,
+     0.0,
+     0.9,
+     0.8
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 2258,
+   "bg": {
+    "vid": "assets/v2/9pjGGHhVq3Q.mp4",
+    "start": 0.5,
+    "crop": [
+     0.0,
+     0.15,
+     0.82,
+     0.68
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "date",
+     "text": "2026"
+    }
+   ]
+  },
+  {
+   "at": 2268,
+   "bg": {
+    "vid": "assets/v2/9pjGGHhVq3Q.mp4",
+    "start": 36.0,
+    "crop": [
+     0.0,
+     0.15,
+     0.82,
+     0.68
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 2288,
+   "bg": {
+    "vid": "assets/v2/9pjGGHhVq3Q.mp4",
+    "start": 32.0,
+    "crop": [
+     0.0,
+     0.15,
+     0.82,
+     0.68
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 2293,
+   "bg": {
+    "vid": "assets/v2/Uz41CaFZciY.mp4",
+    "start": 22.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 2302,
+   "bg": {
+    "img": "assets/cards/leo_gg.jpg",
+    "mode": "card",
+    "rot": -2.0,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 2312,
+   "bg": {
+    "vid": "assets/v2/Uz41CaFZciY.mp4",
+    "start": 72.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 2326,
+   "bg": {
+    "img": "assets/cards/osc26_leo.jpg",
+    "mode": "card",
+    "rot": 2.2,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 2341,
+   "bg": {
+    "vid": "assets/v2/Uz41CaFZciY.mp4",
+    "start": 100.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 2348,
+   "bg": {
+    "img": "assets/cards/vit2.jpg",
+    "mode": "card",
+    "rot": -1.6,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 2353,
+   "bg": {
+    "img": "assets/gfx/score_vit2.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 2363,
+   "bg": {
+    "img": "assets/gfx/chart_all.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 2375,
+   "bg": {
+    "img": "assets/gfx/title_pressure.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 2395,
+   "bg": {
+    "vid": "assets/v2/9QjuhE2epio.mp4",
+    "start": 644.0,
+    "crop": [
+     0.1,
+     0.0,
+     0.9,
+     0.8
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 2414,
+   "bg": {
+    "img": "assets/cards/vit_walk.jpg",
+    "mode": "card",
+    "rot": 2.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 2434,
+   "bg": {
+    "vid": "assets/v2/tYOdfQJd_P4.mp4",
+    "start": 382.5,
+    "crop": [
+     0.12,
+     0.0,
+     1.0,
+     0.88
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 2445,
+   "bg": {
+    "img": "assets/gfx/chart_all.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 2452,
+   "bg": {
+    "img": "assets/gfx/score_gis.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 2457,
+   "bg": {
+    "img": "assets/gfx/score_bar.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 2461,
+   "bg": {
+    "img": "assets/gfx/score_toni.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 2465,
+   "bg": {
+    "img": "assets/gfx/score_nina.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 2469,
+   "bg": {
+    "img": "assets/gfx/score_cam.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 2473,
+   "bg": {
+    "img": "assets/gfx/chart_all.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 2483,
+   "bg": {
+    "img": "assets/cards/leo_22.jpg",
+    "mode": "card",
+    "rot": -2.5,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 2492,
+   "bg": {
+    "img": "assets/gfx/chart_all.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  },
+  {
+   "at": 2500,
+   "bg": {
+    "vid": "assets/v2/tYOdfQJd_P4.mp4",
+    "start": 532.0,
+    "crop": [
+     0.12,
+     0.0,
+     1.0,
+     0.88
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 2518,
+   "bg": {
+    "img": "assets/cards/gis.jpg",
+    "mode": "card",
+    "rot": 2.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 2530,
+   "bg": {
+    "img": "assets/cards/kelly_leo.jpg",
+    "mode": "card",
+    "rot": -1.8,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 2542,
+   "bg": {
+    "vid": "assets/v2/tYOdfQJd_P4.mp4",
+    "start": 342.0,
+    "crop": [
+     0.12,
+     0.0,
+     1.0,
+     0.88
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 2558,
+   "bg": {
+    "vid": "assets/v2/tYOdfQJd_P4.mp4",
+    "start": 198.3,
+    "crop": [
+     0.12,
+     0.0,
+     1.0,
+     0.88
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "60 Minutes Australia \u00b7 2013"
+    }
+   ]
+  },
+  {
+   "at": 2573,
+   "bg": {
+    "vid": "assets/v2/tYOdfQJd_P4.mp4",
+    "start": 538.0,
+    "crop": [
+     0.12,
+     0.0,
+     1.0,
+     0.88
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 2582,
+   "bg": {
+    "vid": "assets/v2/tYOdfQJd_P4.mp4",
+    "start": 461.85,
+    "crop": [
+     0.12,
+     0.0,
+     1.0,
+     0.88
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "60 Minutes Australia \u00b7 2013"
+    }
+   ]
+  },
+  {
+   "at": 2588,
+   "bg": {
+    "vid": "assets/v2/tYOdfQJd_P4.mp4",
+    "start": 334.0,
+    "crop": [
+     0.12,
+     0.0,
+     1.0,
+     0.88
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 2595,
+   "bg": {
+    "vid": "assets/v2/tYOdfQJd_P4.mp4",
+    "start": 464.9,
+    "crop": [
+     0.12,
+     0.0,
+     1.0,
+     0.88
+    ],
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "overlays": [
+    {
+     "kind": "src",
+     "text": "60 Minutes Australia \u00b7 2013"
+    }
+   ]
+  },
+  {
+   "at": 2600,
+   "bg": {
+    "vid": "assets/v2/Uz41CaFZciY.mp4",
+    "start": 60.0,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 2610,
+   "bg": {
+    "img": "assets/cards/vit2.jpg",
+    "mode": "card",
+    "rot": 2.4,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 2625,
+   "bg": {
+    "vid": "assets/v2/sTbLJUdjwe0.mp4",
+    "start": 2.0,
+    "crop": [
+     0.12,
+     0.12,
+     0.74,
+     1.0
+    ],
+    "fit": true,
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "at": 2639,
+   "bg": {
+    "img": "assets/cards/cam_leo_osc.jpg",
+    "mode": "card",
+    "rot": -2.2,
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "at": 2650,
+   "bg": {
+    "img": "assets/gfx/title_main.png",
+    "mode": "full",
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pop": false
+   }
+  }
+ ]
+}

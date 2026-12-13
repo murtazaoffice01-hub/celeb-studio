@@ -1,0 +1,13 @@
+{"out": "assets/gfx",
+ "quotes": [
+   {"id": "gisele", "text": "Was I alone in wanting to do some serious soul-searching while he stayed the same? In the end, unfortunately, the answer was yes.", "by": "Gisele Bündchen · Lessons (memoir, 2018) · via Porter", "bg": "assets/cards/gis3.jpg", "size": 62},
+   {"id": "camila", "text": "Anyone should be able to date who they want to date.", "by": "Camila Morrone · Los Angeles Times · December 2019", "bg": "assets/cards/cam_osc.jpg", "size": 80, "rot": 1.2},
+   {"id": "marriage", "text": "You can't predict marriage. You can't plan it. It's going to happen when it happens.", "by": "Leonardo DiCaprio · Parade · January 2016", "bg": "assets/cards/leo_60m.jpg", "size": 70}
+ ],
+ "titles": [
+   {"id": "main", "text": "LEONARDO DICAPRIO", "sub": "THE AGE GAP LIST · EVERY GIRLFRIEND · IN ORDER", "bg": "assets/cards/gis.jpg", "size": 118},
+   {"id": "rule", "text": "THE \"25 RULE\"", "sub": "R/DATAISBEAUTIFUL · 2019 · 22,000+ UPVOTES · AVERAGE AGE 22.9", "bg": "assets/cards/leo_60m.jpg", "size": 120},
+   {"id": "split", "text": "AUGUST 31, 2022", "sub": "SPLIT REPORTED · CAMILA TURNED 25 THAT JUNE", "bg": "assets/cards/cam_osc.jpg", "size": 110},
+   {"id": "pressure", "text": "\"PRESSURE TO COMMIT\"", "sub": "TABLOID REPORTS · DECEMBER 2026 · ENGAGEMENT CLAIMS DENIED BY HIS SIDE", "bg": "assets/cards/vit_shop2.jpg", "size": 104}
+ ]
+}
