@@ -26,6 +26,7 @@ ITEMS = [
     # ---------------- cold open
     say("Gisele, nineteen when they met. Bar Refaeli, twenty. Blake Lively, twenty-three. Toni Garrn, twenty. Nina Agdal, twenty-four. Camila Morrone, twenty. "
         "Different women. Different countries. Different decades. And one man who just keeps getting older."),
+    sb("tYOdfQJd_P4", 471.45, 472.55, L, "That's true."),   # 60 Minutes 2013, told "you're not getting any younger"
     say("In 2019, somebody on Reddit put it all on one chart. His age going up, year after year. Hers, stuck at a ceiling. And the ceiling was twenty-five."),
     say("It was posted on the dataisbeautiful forum, and it got more than twenty thousand upvotes. According to that chart, the average age of his girlfriends was just under twenty-three."),
     say("It went viral. Then it went viral again. Because every few years, Leonardo DiCaprio seemed to prove it right."),
@@ -107,7 +108,7 @@ ITEMS = [
     say("Ended at twenty-five. Again. Scoreboard. Leo, forty-one. Kelly, twenty-five. The gap, fifteen years."),
     say("Around that time, a magazine asked him about marriage. He was forty-one. And he said you can't predict marriage, you can't plan it. It's going to happen when it happens."),
     say("And while all this was happening, Leo's career was hitting its peak. In February 2016, he finally won his Oscar, for The Revenant."),
-    sb("0KJ9AYDQVAQ", 15.6, 19.45, L, "This film, it was such a big part of my life. It really was."),
+    sb("xZT0m8k9_3g", 15.66, 19.51, L, "This film, it was such a big part of my life. It really was."),
 
     # ---------------- Nina
     say("May 2016. Three months after the Oscar. Leo is forty-one. And he's seen with Danish model Nina Agdal. She was twenty-four."),

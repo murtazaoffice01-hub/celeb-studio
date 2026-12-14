@@ -7,677 +7,686 @@
  },
  {
   "i": 1,
-  "kind": "say",
-  "start": 16.512,
-  "end": 25.728
+  "kind": "sb",
+  "who": "Leonardo DiCaprio",
+  "src": "assets/v2/tYOdfQJd_P4.mp4",
+  "src_start": 471.45,
+  "start": 16.862,
+  "end": 17.984
  },
  {
   "i": 2,
   "kind": "say",
-  "start": 25.848,
-  "end": 34.848
+  "start": 18.334,
+  "end": 27.55
  },
  {
   "i": 3,
   "kind": "say",
-  "start": 34.968,
-  "end": 41.928
+  "start": 27.67,
+  "end": 36.67
  },
  {
   "i": 4,
+  "kind": "say",
+  "start": 36.79,
+  "end": 43.75
+ },
+ {
+  "i": 5,
   "kind": "sb",
   "who": "Leonardo DiCaprio",
   "src": "assets/v2/tYOdfQJd_P4.mp4",
   "src_start": 221.05,
-  "start": 42.398,
-  "end": 44.32
- },
- {
-  "i": 5,
-  "kind": "say",
-  "start": 44.67,
-  "end": 54.966
+  "start": 44.22,
+  "end": 46.142
  },
  {
   "i": 6,
   "kind": "say",
-  "start": 55.086,
-  "end": 64.326
+  "start": 46.492,
+  "end": 56.788
  },
  {
   "i": 7,
   "kind": "say",
-  "start": 64.446,
-  "end": 73.398
+  "start": 56.908,
+  "end": 66.148
  },
  {
   "i": 8,
   "kind": "say",
-  "start": 73.518,
-  "end": 78.87
+  "start": 66.268,
+  "end": 75.22
  },
  {
   "i": 9,
   "kind": "say",
-  "start": 78.99,
-  "end": 97.998
+  "start": 75.34,
+  "end": 80.692
  },
  {
   "i": 10,
   "kind": "say",
-  "start": 98.118,
-  "end": 107.646
+  "start": 80.812,
+  "end": 99.82
  },
  {
   "i": 11,
+  "kind": "say",
+  "start": 99.94,
+  "end": 109.468
+ },
+ {
+  "i": 12,
   "kind": "sb",
   "who": "Leonardo DiCaprio",
   "src": "assets/v2/_Oxp6absIhY.mp4",
   "src_start": 40.3,
-  "start": 108.116,
-  "end": 114.238
- },
- {
-  "i": 12,
-  "kind": "say",
-  "start": 114.588,
-  "end": 118.116
+  "start": 109.938,
+  "end": 116.06
  },
  {
   "i": 13,
-  "kind": "sb",
-  "who": "Leonardo DiCaprio",
-  "src": "assets/v2/_Oxp6absIhY.mp4",
-  "src_start": 57.0,
-  "start": 118.586,
-  "end": 122.608
+  "kind": "say",
+  "start": 116.41,
+  "end": 119.938
  },
  {
   "i": 14,
   "kind": "sb",
   "who": "Leonardo DiCaprio",
   "src": "assets/v2/_Oxp6absIhY.mp4",
-  "src_start": 49.45,
-  "start": 123.308,
-  "end": 125.08
+  "src_start": 57.0,
+  "start": 120.408,
+  "end": 124.43
  },
  {
   "i": 15,
-  "kind": "say",
-  "start": 125.43,
-  "end": 135.006
+  "kind": "sb",
+  "who": "Leonardo DiCaprio",
+  "src": "assets/v2/_Oxp6absIhY.mp4",
+  "src_start": 49.45,
+  "start": 125.13,
+  "end": 126.902
  },
  {
   "i": 16,
   "kind": "say",
-  "start": 135.126,
-  "end": 143.694
+  "start": 127.252,
+  "end": 136.828
  },
  {
   "i": 17,
+  "kind": "say",
+  "start": 136.948,
+  "end": 145.516
+ },
+ {
+  "i": 18,
   "kind": "sb",
   "who": "Leonardo DiCaprio",
   "src": "assets/v2/tYOdfQJd_P4.mp4",
   "src_start": 17.7,
-  "start": 144.164,
-  "end": 152.286
- },
- {
-  "i": 18,
-  "kind": "say",
-  "start": 152.636,
-  "end": 156.884
+  "start": 145.986,
+  "end": 154.108
  },
  {
   "i": 19,
   "kind": "say",
-  "start": 157.004,
-  "end": 171.548
+  "start": 154.458,
+  "end": 158.706
  },
  {
   "i": 20,
+  "kind": "say",
+  "start": 158.826,
+  "end": 173.37
+ },
+ {
+  "i": 21,
   "kind": "sb",
   "who": "Gisele Bundchen",
   "src": "assets/v2/XU9omFwiLTw.mp4",
   "src_start": 0.0,
-  "start": 172.018,
-  "end": 180.64
- },
- {
-  "i": 21,
-  "kind": "say",
-  "start": 180.99,
-  "end": 185.502
+  "start": 173.84,
+  "end": 182.461
  },
  {
   "i": 22,
   "kind": "say",
-  "start": 185.622,
-  "end": 202.542
+  "start": 182.811,
+  "end": 187.323
  },
  {
   "i": 23,
   "kind": "say",
-  "start": 202.662,
-  "end": 219.798
+  "start": 187.443,
+  "end": 204.363
  },
  {
   "i": 24,
   "kind": "say",
-  "start": 219.918,
-  "end": 227.382
+  "start": 204.483,
+  "end": 221.619
  },
  {
   "i": 25,
   "kind": "say",
-  "start": 227.502,
-  "end": 234.27
+  "start": 221.739,
+  "end": 229.203
  },
  {
   "i": 26,
   "kind": "say",
-  "start": 234.39,
-  "end": 244.158
+  "start": 229.323,
+  "end": 236.091
  },
  {
   "i": 27,
   "kind": "say",
-  "start": 244.278,
-  "end": 255.246
+  "start": 236.211,
+  "end": 245.979
  },
  {
   "i": 28,
   "kind": "say",
-  "start": 255.366,
-  "end": 266.55
+  "start": 246.099,
+  "end": 257.067
  },
  {
   "i": 29,
   "kind": "say",
-  "start": 266.67,
-  "end": 280.446
+  "start": 257.187,
+  "end": 268.371
  },
  {
   "i": 30,
+  "kind": "say",
+  "start": 268.491,
+  "end": 282.267
+ },
+ {
+  "i": 31,
   "kind": "sb",
   "who": "Leonardo DiCaprio",
   "src": "assets/v2/Xh4adRKtCUA.mp4",
   "src_start": 29.85,
-  "start": 280.916,
-  "end": 286.038
- },
- {
-  "i": 31,
-  "kind": "say",
-  "start": 286.388,
-  "end": 296.324
+  "start": 282.737,
+  "end": 287.859
  },
  {
   "i": 32,
+  "kind": "say",
+  "start": 288.209,
+  "end": 298.145
+ },
+ {
+  "i": 33,
   "kind": "sb",
   "who": "Bar Refaeli",
   "src": "assets/v2/fkTcfHb7pwk.mp4",
   "src_start": 239.8,
-  "start": 296.794,
-  "end": 297.566
- },
- {
-  "i": 33,
-  "kind": "say",
-  "start": 297.916,
-  "end": 299.788
+  "start": 298.615,
+  "end": 299.387
  },
  {
   "i": 34,
+  "kind": "say",
+  "start": 299.737,
+  "end": 301.609
+ },
+ {
+  "i": 35,
   "kind": "sb",
   "who": "Bar Refaeli",
   "src": "assets/v2/fkTcfHb7pwk.mp4",
   "src_start": 243.85,
-  "start": 300.258,
-  "end": 302.53
- },
- {
-  "i": 35,
-  "kind": "say",
-  "start": 302.88,
-  "end": 308.472
+  "start": 302.079,
+  "end": 304.351
  },
  {
   "i": 36,
+  "kind": "say",
+  "start": 304.701,
+  "end": 310.293
+ },
+ {
+  "i": 37,
   "kind": "sb",
   "who": "Leonardo DiCaprio",
   "src": "assets/v2/Xh4adRKtCUA.mp4",
   "src_start": 118.3,
-  "start": 308.942,
-  "end": 313.664
- },
- {
-  "i": 37,
-  "kind": "say",
-  "start": 314.014,
-  "end": 330.934
+  "start": 310.763,
+  "end": 315.485
  },
  {
   "i": 38,
   "kind": "say",
-  "start": 331.054,
-  "end": 337.318
+  "start": 315.835,
+  "end": 332.755
  },
  {
   "i": 39,
   "kind": "say",
-  "start": 337.438,
-  "end": 344.134
+  "start": 332.875,
+  "end": 339.139
  },
  {
   "i": 40,
   "kind": "say",
-  "start": 344.254,
-  "end": 351.694
+  "start": 339.259,
+  "end": 345.955
  },
  {
   "i": 41,
   "kind": "say",
-  "start": 351.814,
-  "end": 377.062
+  "start": 346.075,
+  "end": 353.515
  },
  {
   "i": 42,
   "kind": "say",
-  "start": 377.182,
-  "end": 383.398
+  "start": 353.635,
+  "end": 378.883
  },
  {
   "i": 43,
   "kind": "say",
-  "start": 383.518,
-  "end": 401.062
+  "start": 379.003,
+  "end": 385.219
  },
  {
   "i": 44,
   "kind": "say",
-  "start": 401.182,
-  "end": 406.798
+  "start": 385.339,
+  "end": 402.883
  },
  {
   "i": 45,
   "kind": "say",
-  "start": 406.918,
-  "end": 422.614
+  "start": 403.003,
+  "end": 408.619
  },
  {
   "i": 46,
   "kind": "say",
-  "start": 422.734,
-  "end": 431.734
+  "start": 408.739,
+  "end": 424.435
  },
  {
   "i": 47,
   "kind": "say",
-  "start": 431.854,
-  "end": 446.71
+  "start": 424.555,
+  "end": 433.555
  },
  {
   "i": 48,
   "kind": "say",
-  "start": 446.83,
-  "end": 451.966
+  "start": 433.675,
+  "end": 448.531
  },
  {
   "i": 49,
   "kind": "say",
-  "start": 452.086,
-  "end": 459.766
+  "start": 448.651,
+  "end": 453.787
  },
  {
   "i": 50,
   "kind": "say",
-  "start": 459.886,
-  "end": 466.678
+  "start": 453.907,
+  "end": 461.587
  },
  {
   "i": 51,
   "kind": "say",
-  "start": 466.798,
-  "end": 486.214
+  "start": 461.707,
+  "end": 468.499
  },
  {
   "i": 52,
   "kind": "say",
-  "start": 486.334,
-  "end": 493.558
+  "start": 468.619,
+  "end": 488.035
  },
  {
   "i": 53,
   "kind": "say",
-  "start": 493.678,
-  "end": 502.654
+  "start": 488.155,
+  "end": 495.379
  },
  {
   "i": 54,
   "kind": "say",
-  "start": 502.774,
-  "end": 511.03
+  "start": 495.499,
+  "end": 504.475
  },
  {
   "i": 55,
-  "kind": "sb",
-  "who": "Leonardo DiCaprio",
-  "src": "assets/v2/0KJ9AYDQVAQ.mp4",
-  "src_start": 15.6,
-  "start": 511.5,
-  "end": 515.372
+  "kind": "say",
+  "start": 504.595,
+  "end": 512.851
  },
  {
   "i": 56,
-  "kind": "say",
-  "start": 515.722,
-  "end": 524.314
+  "kind": "sb",
+  "who": "Leonardo DiCaprio",
+  "src": "assets/v2/xZT0m8k9_3g.mp4",
+  "src_start": 15.66,
+  "start": 513.321,
+  "end": 517.194
  },
  {
   "i": 57,
   "kind": "say",
-  "start": 524.434,
-  "end": 534.826
+  "start": 517.544,
+  "end": 526.136
  },
  {
   "i": 58,
   "kind": "say",
-  "start": 534.946,
-  "end": 546.346
+  "start": 526.256,
+  "end": 536.648
  },
  {
   "i": 59,
   "kind": "say",
-  "start": 546.466,
-  "end": 552.082
+  "start": 536.768,
+  "end": 548.168
  },
  {
   "i": 60,
   "kind": "say",
-  "start": 552.202,
-  "end": 560.818
+  "start": 548.288,
+  "end": 553.904
  },
  {
   "i": 61,
   "kind": "say",
-  "start": 560.938,
-  "end": 572.77
+  "start": 554.024,
+  "end": 562.64
  },
  {
   "i": 62,
   "kind": "say",
-  "start": 572.89,
-  "end": 589.762
+  "start": 562.76,
+  "end": 574.592
  },
  {
   "i": 63,
-  "kind": "sb",
-  "who": "Camila Morrone",
-  "src": "assets/v2/khALLbGjOT0.mp4",
-  "src_start": 4.3,
-  "start": 590.232,
-  "end": 605.455
+  "kind": "say",
+  "start": 574.712,
+  "end": 591.584
  },
  {
   "i": 64,
   "kind": "sb",
   "who": "Camila Morrone",
   "src": "assets/v2/khALLbGjOT0.mp4",
-  "src_start": 24.05,
-  "start": 606.155,
-  "end": 611.877
+  "src_start": 4.3,
+  "start": 592.054,
+  "end": 607.276
  },
  {
   "i": 65,
-  "kind": "say",
-  "start": 612.227,
-  "end": 620.819
+  "kind": "sb",
+  "who": "Camila Morrone",
+  "src": "assets/v2/khALLbGjOT0.mp4",
+  "src_start": 24.05,
+  "start": 607.976,
+  "end": 613.698
  },
  {
   "i": 66,
   "kind": "say",
-  "start": 620.939,
-  "end": 629.243
+  "start": 614.048,
+  "end": 622.64
  },
  {
   "i": 67,
   "kind": "say",
-  "start": 629.363,
-  "end": 644.003
+  "start": 622.76,
+  "end": 631.064
  },
  {
   "i": 68,
   "kind": "say",
-  "start": 644.123,
-  "end": 647.507
+  "start": 631.184,
+  "end": 645.824
  },
  {
   "i": 69,
   "kind": "say",
-  "start": 647.627,
-  "end": 651.827
+  "start": 645.944,
+  "end": 649.328
  },
  {
   "i": 70,
   "kind": "say",
-  "start": 651.947,
-  "end": 659.051
+  "start": 649.448,
+  "end": 653.648
  },
  {
   "i": 71,
   "kind": "say",
-  "start": 659.171,
-  "end": 674.579
+  "start": 653.768,
+  "end": 660.872
  },
  {
   "i": 72,
   "kind": "say",
-  "start": 674.699,
-  "end": 684.467
+  "start": 660.992,
+  "end": 676.4
  },
  {
   "i": 73,
   "kind": "say",
-  "start": 684.587,
-  "end": 702.587
+  "start": 676.52,
+  "end": 686.288
  },
  {
   "i": 74,
   "kind": "say",
-  "start": 702.707,
-  "end": 716.531
+  "start": 686.408,
+  "end": 704.408
  },
  {
   "i": 75,
   "kind": "say",
-  "start": 716.651,
-  "end": 721.883
+  "start": 704.528,
+  "end": 718.352
  },
  {
   "i": 76,
   "kind": "say",
-  "start": 722.003,
-  "end": 730.571
+  "start": 718.472,
+  "end": 723.704
  },
  {
   "i": 77,
+  "kind": "say",
+  "start": 723.824,
+  "end": 732.392
+ },
+ {
+  "i": 78,
   "kind": "sb",
   "who": "Vittoria Ceretti",
   "src": "assets/v2/9QjuhE2epio.mp4",
   "src_start": 0.1,
-  "start": 731.041,
-  "end": 733.463
- },
- {
-  "i": 78,
-  "kind": "say",
-  "start": 733.813,
-  "end": 745.741
+  "start": 732.862,
+  "end": 735.284
  },
  {
   "i": 79,
   "kind": "say",
-  "start": 745.861,
-  "end": 754.741
+  "start": 735.634,
+  "end": 747.562
  },
  {
   "i": 80,
   "kind": "say",
-  "start": 754.861,
-  "end": 760.813
+  "start": 747.682,
+  "end": 756.562
  },
  {
   "i": 81,
   "kind": "say",
-  "start": 760.933,
-  "end": 770.365
+  "start": 756.682,
+  "end": 762.634
  },
  {
   "i": 82,
+  "kind": "say",
+  "start": 762.754,
+  "end": 772.186
+ },
+ {
+  "i": 83,
   "kind": "sb",
   "who": "Leonardo DiCaprio",
   "src": "assets/v2/-Eyg8rBlktM.mp4",
   "src_start": 3.35,
-  "start": 770.835,
-  "end": 771.957
- },
- {
-  "i": 83,
-  "kind": "say",
-  "start": 772.307,
-  "end": 788.915
+  "start": 772.656,
+  "end": 773.778
  },
  {
   "i": 84,
   "kind": "say",
-  "start": 789.035,
-  "end": 804.011
+  "start": 774.128,
+  "end": 790.736
  },
  {
   "i": 85,
   "kind": "say",
-  "start": 804.131,
-  "end": 810.083
+  "start": 790.856,
+  "end": 805.832
  },
  {
   "i": 86,
+  "kind": "say",
+  "start": 805.952,
+  "end": 811.904
+ },
+ {
+  "i": 87,
   "kind": "sb",
   "who": "Vittoria Ceretti",
   "src": "assets/v2/9QjuhE2epio.mp4",
   "src_start": 224.95,
-  "start": 810.553,
-  "end": 820.075
- },
- {
-  "i": 87,
-  "kind": "say",
-  "start": 820.425,
-  "end": 830.745
+  "start": 812.374,
+  "end": 821.896
  },
  {
   "i": 88,
   "kind": "say",
-  "start": 830.865,
-  "end": 842.745
+  "start": 822.246,
+  "end": 832.566
  },
  {
   "i": 89,
   "kind": "say",
-  "start": 842.865,
-  "end": 862.497
+  "start": 832.686,
+  "end": 844.566
  },
  {
   "i": 90,
   "kind": "say",
-  "start": 862.617,
-  "end": 876.609
+  "start": 844.686,
+  "end": 864.318
  },
  {
   "i": 91,
   "kind": "say",
-  "start": 876.729,
-  "end": 895.065
+  "start": 864.438,
+  "end": 878.43
  },
  {
   "i": 92,
   "kind": "say",
-  "start": 895.185,
-  "end": 898.593
+  "start": 878.55,
+  "end": 896.886
  },
  {
   "i": 93,
   "kind": "say",
-  "start": 898.713,
-  "end": 912.585
+  "start": 897.006,
+  "end": 900.414
  },
  {
   "i": 94,
   "kind": "say",
-  "start": 912.705,
-  "end": 921.441
+  "start": 900.534,
+  "end": 914.406
  },
  {
   "i": 95,
   "kind": "say",
-  "start": 921.561,
-  "end": 933.249
+  "start": 914.526,
+  "end": 923.262
  },
  {
   "i": 96,
   "kind": "say",
-  "start": 933.369,
-  "end": 938.625
+  "start": 923.382,
+  "end": 935.07
  },
  {
   "i": 97,
+  "kind": "say",
+  "start": 935.19,
+  "end": 940.446
+ },
+ {
+  "i": 98,
   "kind": "sb",
   "who": "Leonardo DiCaprio",
   "src": "assets/v2/tYOdfQJd_P4.mp4",
   "src_start": 198.35,
-  "start": 939.095,
-  "end": 944.067
- },
- {
-  "i": 98,
-  "kind": "say",
-  "start": 944.417,
-  "end": 946.961
+  "start": 940.916,
+  "end": 945.888
  },
  {
   "i": 99,
+  "kind": "say",
+  "start": 946.238,
+  "end": 948.782
+ },
+ {
+  "i": 100,
   "kind": "sb",
   "who": "Leonardo DiCaprio",
   "src": "assets/v2/tYOdfQJd_P4.mp4",
   "src_start": 461.9,
-  "start": 947.431,
-  "end": 949.203
- },
- {
-  "i": 100,
-  "kind": "say",
-  "start": 949.553,
-  "end": 951.521
+  "start": 949.252,
+  "end": 951.024
  },
  {
   "i": 101,
+  "kind": "say",
+  "start": 951.374,
+  "end": 953.342
+ },
+ {
+  "i": 102,
   "kind": "sb",
   "who": "Leonardo DiCaprio",
   "src": "assets/v2/tYOdfQJd_P4.mp4",
   "src_start": 464.95,
-  "start": 951.991,
-  "end": 953.713
- },
- {
-  "i": 102,
-  "kind": "say",
-  "start": 954.063,
-  "end": 962.223
+  "start": 953.812,
+  "end": 955.534
  },
  {
   "i": 103,
   "kind": "say",
-  "start": 962.343,
-  "end": 970.983
+  "start": 955.884,
+  "end": 964.044
+ },
+ {
+  "i": 104,
+  "kind": "say",
+  "start": 964.164,
+  "end": 972.804
  }
 ]

@@ -17,11 +17,11 @@ W, H = 1280, 720
 RED, YEL, GOLD = (228, 22, 30), (255, 214, 0), (255, 190, 0)
 
 # (card, centre x, centre y, square side) as fractions of the card's height
-FACES = [("GISELE", "25", "gis_int.jpg", 0.42, 0.45, 0.7),
+FACES = [("GISELE", "25", "gis.jpg", 0.665, 0.5, 0.5),
          ("BAR", "25", "bar.jpg", 0.5, 0.32, 0.62),
          ("BLAKE", "24", "blake_60m.jpg", 0.24, 0.6, 0.55),
          ("ERIN", "23", "erin.jpg", 0.4, 0.62, 0.72),
-         ("TONI", "22", "toni_cannes.jpg", 0.5, 0.25, 0.42),
+         ("TONI", "22", "toni_face.jpg", 0.53, 0.4, 0.6),
          ("KELLY", "25", "kelly.jpg", 0.5, 0.45, 0.85),
          ("NINA", "25", "nina.jpg", 0.5, 0.4, 0.8),
          ("CAMILA", "25", "cam_lacma.jpg", 0.42, 0.38, 0.72)]

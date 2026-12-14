@@ -18,7 +18,14 @@ ROOT = HERE.parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 from render_video import BLACK, BOLD, RED, cover, darken, font, shadowed  # noqa: E402
 
-W, H = 1920, 1080
+W, H = 2560, 1440        # drawn natively at 1440p (the edit renders at 2560x1440)
+K = H / 1080
+
+
+def S(v):
+    return round(v * K)
+
+
 OUT = HERE / "assets" / "gfx"
 OUT.mkdir(parents=True, exist_ok=True)
 LEO_BORN = 1974.86
@@ -38,7 +45,7 @@ GF = [
 GIGI = ("GIGI (REPORTED)", 1995.31, 2022.7, 2023.3)
 VIT = ("VITTORIA", 1998.43, 2023.6, 2026.95)
 
-X0, X1, Y0, Y1 = 190, 1780, 860, 200          # plot box (y grows down)
+X0, X1, Y0, Y1 = S(190), S(1780), S(860), S(200)          # plot box (y grows down)
 T0, T1, A0, A1 = 1999.0, 2027.5, 17, 55
 
 
@@ -54,6 +61,7 @@ def background():
 
 
 def dashed(d, p0, p1, fill, width, dash=18, gap=12):
+    width, dash, gap = S(width), S(dash), S(gap)
     (x0, y0), (x1, y1) = p0, p1
     L = ((x1 - x0) ** 2 + (y1 - y0) ** 2) ** 0.5
     n, s = 0.0, True
@@ -68,26 +76,26 @@ def dashed(d, p0, p1, fill, width, dash=18, gap=12):
 def chart(name, people, extra=()):
     img = background()
     d = ImageDraw.Draw(img)
-    fl, fb, ft = font(BOLD, 30), font(BLACK, 38), font(BLACK, 70)
-    d.text((X0, 60), "THE AGE GAP LIST", font=ft, fill="white")
-    d.text((X0 + 4, 140), "LEO'S AGE  vs  HER AGE  ·  START TO SPLIT", font=fl, fill=(200, 200, 205))
+    fl, fb, ft = font(BOLD, S(30)), font(BLACK, S(38)), font(BLACK, S(70))
+    d.text((X0, S(60)), "THE AGE GAP LIST", font=ft, fill="white")
+    d.text((X0 + S(4), S(140)), "LEO'S AGE  vs  HER AGE  ·  START TO SPLIT", font=fl, fill=(200, 200, 205))
     for a in range(20, 56, 5):
         x, y = px(T0, a)
-        d.line([(X0, y), (X1, y)], fill=(48, 48, 54), width=1)
-        d.text((X0 - 70, y - 18), str(a), font=fl, fill=(150, 150, 156))
+        d.line([(X0, y), (X1, y)], fill=(48, 48, 54), width=S(1))
+        d.text((X0 - S(70), y - S(18)), str(a), font=fl, fill=(150, 150, 156))
     for yr in range(2000, 2027, 5):
         x, _ = px(yr, A0)
-        d.text((x - 36, Y0 - 44), str(yr), font=fl, fill=(150, 150, 156))
+        d.text((x - S(36), Y0 - S(44)), str(yr), font=fl, fill=(150, 150, 156))
     # the 25 line
     a0, a1 = px(T0, 25), px(T1, 25)
     dashed(d, a0, a1, RED, 5)
-    d.rectangle([X1 - 4, a0[1] - 26, X1 + 96, a0[1] + 26], fill=RED)
-    d.text((X1 + 10, a0[1] - 21), "25", font=fb, fill="white")
+    d.rectangle([X1 - S(4), a0[1] - S(26), X1 + S(96), a0[1] + S(26)], fill=RED)
+    d.text((X1 + S(10), a0[1] - S(21)), "25", font=fb, fill="white")
     # Leo's age
     pts = [px(t, t - LEO_BORN) for t in (1999.9, 2026.95)]
-    d.line(pts, fill="white", width=8)
-    d.text((pts[1][0] - 150, pts[1][1] - 62), "LEO 52", font=fb, fill="white")
-    d.text((pts[0][0] - 10, pts[0][1] - 96), "LEO 25", font=fl, fill="white")
+    d.line(pts, fill="white", width=S(8))
+    d.text((pts[1][0] - S(150), pts[1][1] - S(62)), "LEO 52", font=fb, fill="white")
+    d.text((pts[0][0] - S(10), pts[0][1] - S(96)), "LEO 25", font=fl, fill="white")
     # the women: labels in rows under the plot band, never overlapping
     rows = []
     for nm, born, s, e in list(people) + list(extra):
@@ -96,25 +104,25 @@ def chart(name, people, extra=()):
         if "GIGI" in nm:
             dashed(d, p0, p1, col, 12, 10, 8)
         else:
-            d.line([p0, p1], fill=col, width=16)
+            d.line([p0, p1], fill=col, width=S(16))
         a_s, a_e = int(s - born), int(e - born)
         lab = f"{nm} {a_s}" if a_s == a_e else f"{nm} {a_s}-{a_e}"
-        f = font(BOLD, 26)
+        f = font(BOLD, S(26))
         l, t, r, b = f.getbbox(lab)
         w = r - l
         cx = (p0[0] + p1[0]) / 2
         if nm in ("VITTORIA",) or "GIGI" in nm:
-            y = min(p0[1], p1[1]) - 48 - (62 if "GIGI" in nm else 0)
+            y = min(p0[1], p1[1]) - S(48) - (S(62) if "GIGI" in nm else 0)
             x = min(X1 - w, cx - w / 2)
             d.text((x, y), lab, font=f, fill=col)
             continue
         x = max(X0, cx - w / 2)
         row = 0
-        while any(rr == row and not (x > xx1 + 14 or x + w < xx0 - 14) for rr, xx0, xx1 in rows):
+        while any(rr == row and not (x > xx1 + S(14) or x + w < xx0 - S(14)) for rr, xx0, xx1 in rows):
             row += 1
         rows.append((row, x, x + w))
-        y = 885 + row * 34
-        d.line([(cx, max(p0[1], p1[1]) + 10), (cx, y - 4)], fill=(90, 60, 70), width=2)
+        y = S(885) + row * S(34)
+        d.line([(cx, max(p0[1], p1[1]) + S(10)), (cx, y - S(4))], fill=(90, 60, 70), width=S(2))
         d.text((x, y), lab, font=f, fill=col)
     img.save(OUT / name)
     print(name)
@@ -122,23 +130,23 @@ def chart(name, people, extra=()):
 
 def score(sid, her, leo_age, her_age, gap, bg, note=""):
     im = Image.open(HERE / bg).convert("RGB")
-    img = darken(cover(im, W, H).filter(ImageFilter.GaussianBlur(26)), 0.38).convert("RGBA")
+    img = darken(cover(im, W, H).filter(ImageFilter.GaussianBlur(26 * K)), 0.38).convert("RGBA")
     d = ImageDraw.Draw(img)
-    fn, fl, fg = font(BLACK, 230), font(BOLD, 46), font(BLACK, 64)
+    fn, fl, fg = font(BLACK, S(230)), font(BOLD, S(46)), font(BLACK, S(64))
     for cx, label, val, col in ((W * 0.3, "LEO", leo_age, (255, 255, 255)), (W * 0.7, her, her_age, GOLD if sid == "vit" else (255, 255, 255))):
         l, t, r, b = fn.getbbox(str(val))
-        d.text((cx - (r - l) / 2 - l, 300 - t), str(val), font=fn, fill=col)
+        d.text((cx - (r - l) / 2 - l, S(300) - t), str(val), font=fn, fill=col)
         l, t, r, b = fl.getbbox(label)
-        d.text((cx - (r - l) / 2 - l, 250 - t - 40), label, font=fl, fill=(220, 220, 225))
+        d.text((cx - (r - l) / 2 - l, S(210) - t), label, font=fl, fill=(220, 220, 225))
     txt = f"GAP: {gap}"
     l, t, r, b = fg.getbbox(txt)
-    bw, bh = r - l + 70, b - t + 36
-    x0, y0 = W / 2 - bw / 2, 640
+    bw, bh = r - l + S(70), b - t + S(36)
+    x0, y0 = W / 2 - bw / 2, S(640)
     d.rectangle([x0, y0, x0 + bw, y0 + bh], fill=RED)
-    d.text((x0 + 35 - l, y0 + 18 - t), txt, font=fg, fill="white")
+    d.text((x0 + S(35) - l, y0 + S(18) - t), txt, font=fg, fill="white")
     if note:
         l, t, r, b = fl.getbbox(note)
-        d.text((W / 2 - (r - l) / 2 - l, 800 - t), note, font=fl, fill=(230, 230, 235))
+        d.text((W / 2 - (r - l) / 2 - l, S(800) - t), note, font=fl, fill=(230, 230, 235))
     img.convert("RGB").save(OUT / f"score_{sid}.png")
     print(f"score_{sid}.png")
 
@@ -147,7 +155,7 @@ if __name__ == "__main__":
     chart("chart_open.png", GF)
     chart("chart_all.png", GF, [GIGI, VIT])
     C = "assets/cards/"
-    S = [("gis", "GISELE", 30, 25, "ALMOST 6 YEARS", "gis.jpg", "AT THE SPLIT · 2005"),
+    SCORES = [("gis", "GISELE", 30, 25, "ALMOST 6 YEARS", "gis.jpg", "AT THE SPLIT · 2005"),
          ("bar", "BAR", 36, 25, "ALMOST 11 YEARS", "bar.jpg", "AT THE SPLIT · 2011"),
          ("blake", "BLAKE", 36, 24, "ALMOST 13 YEARS", "blake_60m.jpg", "AT THE SPLIT · 2011"),
          ("erin", "ERIN", 37, 23, "14 YEARS", "erin.jpg", "AT THE SPLIT · 2012"),
@@ -157,7 +165,7 @@ if __name__ == "__main__":
          ("cam", "CAMILA", 47, 25, "23 YEARS", "cam.jpg", "AT THE SPLIT · 2022"),
          ("vit", "VITTORIA", 48, 25, "ALMOST 24 YEARS", "vit.jpg", "DAY ONE · 2023"),
          ("vit2", "VITTORIA", 51, 28, "STILL TOGETHER", "vit2.jpg", "JUNE 2026")]
-    for sid, her, la, ha, gap, bg, note in S:
+    for sid, her, la, ha, gap, bg, note in SCORES:
         if (HERE / C / bg).exists():
             score(sid, her, la, ha, gap, C + bg, note)
         else:

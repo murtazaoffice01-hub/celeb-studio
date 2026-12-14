@@ -12,7 +12,7 @@ graphics.json:
      "titles": [{"id": "list", "text": "THE NICK CANNON LIST", "sub": "IN ORDER. WITH RECEIPTS.", "bg": "...jpg"}]}
 
 Paths are relative to the project folder. crop = fractions of the source image.
-Writes 1920x1080 PNGs: tree_0.png (only the centre) ... tree_N.png (N people revealed),
+Writes 1920x1080 PNGs (or graphics.json "size", e.g. [2560, 1440]; everything scales): tree_0.png (only the centre) ... tree_N.png (N people revealed),
 quote_<id>.png, title_<id>.png. Use them in edit.json as {"img": ..., "mode": "full"}.
 """
 from __future__ import annotations
@@ -28,6 +28,11 @@ sys.path.insert(0, str(ROOT / "tools"))
 from render_video import BLACK, BOLD, RED, cover, darken, font, shadowed  # noqa: E402
 
 W, H = 1920, 1080
+K = 1.0  # scale vs 1080p
+
+
+def S(v: float) -> int:
+    return round(v * K)
 
 
 def P(proj, rel) -> Path:
@@ -48,29 +53,31 @@ def _face(proj: Path, p: dict, d: int) -> Image.Image:
     im = ImageOps.fit(im, (d, d), Image.LANCZOS, centering=(0.5, 0.35))
     mask = Image.new("L", (d, d), 0)
     ImageDraw.Draw(mask).ellipse([0, 0, d - 1, d - 1], fill=255)
-    out = Image.new("RGBA", (d + 16, d + 16), (0, 0, 0, 0))
-    ring = Image.new("L", (d + 16, d + 16), 0)
-    ImageDraw.Draw(ring).ellipse([0, 0, d + 15, d + 15], fill=255)
+    b = S(8)
+    out = Image.new("RGBA", (d + 2 * b, d + 2 * b), (0, 0, 0, 0))
+    ring = Image.new("L", (d + 2 * b, d + 2 * b), 0)
+    ImageDraw.Draw(ring).ellipse([0, 0, d + 2 * b - 1, d + 2 * b - 1], fill=255)
     out.paste((255, 255, 255, 255), (0, 0), ring)
-    out.paste(im, (8, 8), mask)
+    out.paste(im, (b, b), mask)
     return out
 
 
 def _slot(d: int) -> Image.Image:
-    out = Image.new("RGBA", (d + 16, d + 16), (0, 0, 0, 0))
+    e = S(8)
+    out = Image.new("RGBA", (d + 2 * e, d + 2 * e), (0, 0, 0, 0))
     dr = ImageDraw.Draw(out)
-    dr.ellipse([0, 0, d + 15, d + 15], fill=(255, 255, 255, 60))
-    dr.ellipse([8, 8, d + 7, d + 7], fill=(28, 28, 32, 255))
+    dr.ellipse([0, 0, d + 2 * e - 1, d + 2 * e - 1], fill=(255, 255, 255, 60))
+    dr.ellipse([e, e, d + e - 1, d + e - 1], fill=(28, 28, 32, 255))
     f = font(BLACK, int(d * 0.5))
     l, t, r, b = f.getbbox("?")
-    dr.text(((d + 16 - (r - l)) / 2 - l, (d + 16 - (b - t)) / 2 - t), "?", font=f, fill=(120, 120, 128))
+    dr.text(((d + 2 * e - (r - l)) / 2 - l, (d + 2 * e - (b - t)) / 2 - t), "?", font=f, fill=(120, 120, 128))
     return out
 
 
 def _backdrop(proj: Path, bg: str | None) -> Image.Image:
     if bg:
         im = Image.open(P(proj, bg)).convert("RGB")
-        return darken(cover(im, W, H).filter(ImageFilter.GaussianBlur(28)), 0.32)
+        return darken(cover(im, W, H).filter(ImageFilter.GaussianBlur(28 * K)), 0.32)
     top = Image.new("RGB", (1, 2))
     top.putpixel((0, 0), (34, 8, 14))
     top.putpixel((0, 1), (6, 6, 8))
@@ -88,45 +95,46 @@ def tree(proj: Path, spec: dict, outdir: Path) -> None:
     back = _backdrop(proj, spec.get("bg"))
     d0 = ImageDraw.Draw(back)
     if spec.get("title"):
-        _center_text(d0, W / 2, 46, spec["title"], font(BLACK, 54))
-        d0.rectangle([W / 2 - 60, 118, W / 2 + 60, 124], fill=RED)
-    cdia, pdia = 240, 224
-    cx, cy = W / 2, 170 + cdia / 2 + 8
+        _center_text(d0, W / 2, S(46), spec["title"], font(BLACK, S(54)))
+        d0.rectangle([W / 2 - S(60), S(118), W / 2 + S(60), S(124)], fill=RED)
+    cdia, pdia = S(240), S(224)
+    cx, cy = W / 2, S(170) + cdia / 2 + S(8)
     xs = [W * (i + 0.5) / n for i in range(n)]
-    py = 690
-    top = cy + cdia / 2 + 66          # the line starts under the centre name
-    bus = top + 40
+    py = S(690)
+    top = cy + cdia / 2 + S(66)          # the line starts under the centre name
+    bus = top + S(40)
+    lw, e = S(5), S(8)
     for k in range(n + 1):
         img = back.copy().convert("RGBA")
         d = ImageDraw.Draw(img)
         line = (255, 255, 255, 200)
-        d.line([(cx, top), (cx, bus)], fill=line, width=5)
-        d.line([(xs[0], bus), (xs[-1], bus)], fill=(255, 255, 255, 90), width=5)
+        d.line([(cx, top), (cx, bus)], fill=line, width=lw)
+        d.line([(xs[0], bus), (xs[-1], bus)], fill=(255, 255, 255, 90), width=lw)
         for i in range(n):
             col = line if i < k else (255, 255, 255, 70)
             if i < k:
-                d.line([(cx, bus), (xs[i], bus)], fill=line, width=5)
-            d.line([(xs[i], bus), (xs[i], py - pdia / 2 - 8)], fill=col, width=5)
+                d.line([(cx, bus), (xs[i], bus)], fill=line, width=lw)
+            d.line([(xs[i], bus), (xs[i], py - pdia / 2 - e)], fill=col, width=lw)
         c = _face(proj, spec["center"], cdia)
-        img.alpha_composite(shadowed(c), (round(cx - c.width / 2) - 8, round(cy - c.height / 2) - 8))
-        _center_text(d, cx, cy + cdia / 2 + 22, spec["center"]["name"], font(BLACK, 30))
+        img.alpha_composite(shadowed(c), (round(cx - c.width / 2) - e, round(cy - c.height / 2) - e))
+        _center_text(d, cx, cy + cdia / 2 + S(22), spec["center"]["name"], font(BLACK, S(30)))
         for i, p in enumerate(people):
             face = _face(proj, p, pdia) if i < k else _slot(pdia)
             if i == k - 1:   # the newest one gets a red ring
-                ring = Image.new("RGBA", (face.width + 16, face.height + 16), (0, 0, 0, 0))
-                ImageDraw.Draw(ring).ellipse([0, 0, face.width + 15, face.height + 15], fill=RED)
-                ring.alpha_composite(face, (8, 8))
+                ring = Image.new("RGBA", (face.width + 2 * e, face.height + 2 * e), (0, 0, 0, 0))
+                ImageDraw.Draw(ring).ellipse([0, 0, face.width + 2 * e - 1, face.height + 2 * e - 1], fill=RED)
+                ring.alpha_composite(face, (e, e))
                 face = ring
-            img.alpha_composite(shadowed(face), (round(xs[i] - face.width / 2) - 8, round(py - face.height / 2) - 8))
+            img.alpha_composite(shadowed(face), (round(xs[i] - face.width / 2) - e, round(py - face.height / 2) - e))
             if i < k:
-                _center_text(d, xs[i], py + pdia / 2 + 30, p["name"], font(BLACK, 30))
+                _center_text(d, xs[i], py + pdia / 2 + S(30), p["name"], font(BLACK, S(30)))
                 if p.get("sub"):
-                    f = font(BOLD, 26)
+                    f = font(BOLD, S(26))
                     l, t, r, b = f.getbbox(p["sub"])
-                    bw, bh = r - l + 28, b - t + 16
-                    x0, y0 = xs[i] - bw / 2, py + pdia / 2 + 78
+                    bw, bh = r - l + S(28), b - t + S(16)
+                    x0, y0 = xs[i] - bw / 2, py + pdia / 2 + S(78)
                     d.rectangle([x0, y0, x0 + bw, y0 + bh], fill=RED)
-                    d.text((x0 + 14 - l, y0 + 8 - t), p["sub"], font=f, fill="white")
+                    d.text((x0 + S(14) - l, y0 + S(8) - t), p["sub"], font=f, fill="white")
         img.convert("RGB").save(outdir / f"tree_{k}.png")
     print(f"tree: {n + 1} frames")
 
@@ -145,22 +153,22 @@ def _wrap(text: str, f, max_w: int) -> list[str]:
 
 def quote(proj: Path, q: dict, outdir: Path) -> None:
     img = _backdrop(proj, q.get("bg")).convert("RGBA")
-    f = font(BLACK, q.get("size", 66))
-    lines = _wrap("“" + q["text"] + "”", f, 1300)
+    f = font(BLACK, S(q.get("size", 66)))
+    lines = _wrap("“" + q["text"] + "”", f, S(1300))
     lh = int(f.size * 1.22)
-    fb = font(BOLD, 30)
-    bw = 1460
-    bh = 120 + lh * len(lines) + 70
+    fb = font(BOLD, S(30))
+    bw = S(1460)
+    bh = S(120) + lh * len(lines) + S(70)
     card = Image.new("RGBA", (bw, bh), (0, 0, 0, 0))
     d = ImageDraw.Draw(card)
-    d.rounded_rectangle([0, 0, bw - 1, bh - 1], radius=18, fill=(250, 248, 242, 255))
-    d.rectangle([0, 0, 14, bh], fill=RED)
-    y = 60
+    d.rounded_rectangle([0, 0, bw - 1, bh - 1], radius=S(18), fill=(250, 248, 242, 255))
+    d.rectangle([0, 0, S(14), bh], fill=RED)
+    y = S(60)
     for ln in lines:
-        d.text((80, y), ln, font=f, fill=(18, 18, 18))
+        d.text((S(80), y), ln, font=f, fill=(18, 18, 18))
         y += lh
-    d.text((80, y + 22), "— " + q["by"].upper(), font=fb, fill=(170, 20, 20))
-    card = shadowed(card.rotate(q.get("rot", -1.2), expand=True, resample=Image.BICUBIC), off=10, blur=18)
+    d.text((S(80), y + S(22)), "— " + q["by"].upper(), font=fb, fill=(170, 20, 20))
+    card = shadowed(card.rotate(q.get("rot", -1.2), expand=True, resample=Image.BICUBIC), off=S(10), blur=S(18))
     img.alpha_composite(card, (round(W / 2 - card.width / 2), round(H / 2 - card.height / 2)))
     img.convert("RGB").save(outdir / f"quote_{q['id']}.png")
     print(f"quote_{q['id']}.png")
@@ -169,22 +177,25 @@ def quote(proj: Path, q: dict, outdir: Path) -> None:
 def title(proj: Path, t: dict, outdir: Path) -> None:
     img = _backdrop(proj, t.get("bg")).convert("RGBA")
     d = ImageDraw.Draw(img)
-    f = font(BLACK, t.get("size", 120))
-    _center_text(d, W / 2, H / 2 - 110, t["text"], f)
+    f = font(BLACK, S(t.get("size", 120)))
+    _center_text(d, W / 2, H / 2 - S(110), t["text"], f)
     if t.get("sub"):
-        fs = font(BOLD, 40)
+        fs = font(BOLD, S(40))
         l, tt, r, b = fs.getbbox(t["sub"])
-        bw, bh = r - l + 50, b - tt + 26
-        x0, y0 = W / 2 - bw / 2, H / 2 + 50
+        bw, bh = r - l + S(50), b - tt + S(26)
+        x0, y0 = W / 2 - bw / 2, H / 2 + S(50)
         d.rectangle([x0, y0, x0 + bw, y0 + bh], fill=RED)
-        d.text((x0 + 25 - l, y0 + 13 - tt), t["sub"], font=fs, fill="white")
+        d.text((x0 + S(25) - l, y0 + S(13) - tt), t["sub"], font=fs, fill="white")
     img.convert("RGB").save(outdir / f"title_{t['id']}.png")
     print(f"title_{t['id']}.png")
 
 
 def main(slug: str) -> None:
+    global W, H, K
     proj = ROOT / "projects" / slug
     spec = json.loads((proj / "graphics.json").read_text(encoding="utf-8"))
+    W, H = spec.get("size", [1920, 1080])
+    K = H / 1080
     outdir = proj / spec.get("out", "assets/gfx")
     outdir.mkdir(parents=True, exist_ok=True)
     if spec.get("tree"):

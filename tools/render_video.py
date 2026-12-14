@@ -9,7 +9,7 @@ Every shot and overlay is anchored to a WORD INDEX in words.json ("at": 40 means
 narrator says word 40"), so pictures, names, years and numbers land exactly on the word.
 Run `python tools/render_video.py <slug> --words` to print the numbered words.
 
-Output: projects/<slug>/out/video.mp4 (1920x1080, 30 fps, H.264 + AAC)
+Output: projects/<slug>/out/video.mp4 (edit "size", default 1920x1080; 30 fps, H.264 + AAC)
 
 edit.json shot fields
     at        word index where the shot starts (first shot always starts at 0s)
@@ -20,7 +20,9 @@ edit.json shot fields
                "side": "left"|"center"|"right", "blur": r, "dark": 0..1, "bw": bool}
               {"vid": path, "start": sec, "reverse": bool, "dark": 0..1, "bw": bool,
                "crop": [x0,y0,x1,y1] fractions (reframe out channel logos / news-frame borders),
-               "fit": true (show the cropped picture whole on a blurred copy), "zoom": [z0,z1]}
+               "fit": true (show the cropped picture whole on a blurred copy), "zoom": [z0,z1],
+               "print": true (low-res source: a small white-border print, never stretched
+               full-screen; "rot" degrees tilt)}
               {"split": [pathA, pathB], "focus": [[x,y],[x,y]]}
               {"color": "#hex"}           gradient card
               card photos pop in (scale up with a small overshoot); "pop": false turns it off
@@ -48,6 +50,11 @@ edit.json top-level
     sfx         {"name": file}; sfx_volume {"name": v}; sfx_tempo {"name": 0.5..1}
     transition  crossfade seconds between shots (default 0.45; 0 = hard cuts)
     captions    {"show": false} hides the word captions
+    size        [W, H] output size (default [1920, 1080]); overlays, borders and blurs scale
+                with H/1080, so [2560, 1440] gives a true 1440p render
+    crf         x264 quality (default 19; ~17 for 1440p uploads)
+    card_max_up how far a small photo may be enlarged as a print card (default 1.8; 1.5 keeps
+                low-res stills small and sharp)
 """
 from __future__ import annotations
 
@@ -74,6 +81,12 @@ YELLOW, RED, WHITE = "#FFE600", "#FF2B2B", "#FFFFFF"
 POS = {"center": (0.5, 0.45), "top": (0.5, 0.16), "upper": (0.5, 0.3), "lower": (0.5, 0.64)}
 
 W, H, FPS = 1920, 1080, 30
+K = 1.0  # overlay / border scale = H / 1080
+CARD_MAX_UP = 1.8
+
+
+def ks(v: float) -> int:
+    return max(1, round(v * K))
 
 
 def P(proj, rel) -> Path:
@@ -126,14 +139,14 @@ def finish(im: Image.Image, bg: dict) -> Image.Image:
 
 def fit_on_blur(im: Image.Image, w: int, h: int, frac=0.9, side="center") -> Image.Image:
     """The WHOLE photo, never cropped, centred on a blurred, darkened copy of itself."""
-    back = darken(cover(im, w, h, (0.5, 0.4)).filter(ImageFilter.GaussianBlur(45)), 0.55)
+    back = darken(cover(im, w, h, (0.5, 0.4)).filter(ImageFilter.GaussianBlur(45 * K)), 0.55)
     s = min(w * frac / im.width, h * frac / im.height)
     fg = im.resize((max(1, round(im.width * s)), max(1, round(im.height * s))), Image.LANCZOS)
-    pad = 40
+    pad = ks(40)
     sh = Image.new("RGBA", (fg.width + 2 * pad, fg.height + 2 * pad), (0, 0, 0, 0))
-    ImageDraw.Draw(sh).rectangle([pad + 10, pad + 14, pad + fg.width + 10, pad + fg.height + 14],
+    ImageDraw.Draw(sh).rectangle([pad + ks(10), pad + ks(14), pad + fg.width + ks(10), pad + fg.height + ks(14)],
                                  fill=(0, 0, 0, 200))
-    sh = sh.filter(ImageFilter.GaussianBlur(20))
+    sh = sh.filter(ImageFilter.GaussianBlur(20 * K))
     sh.paste(fg, (pad, pad))
     cx = {"left": 0.32, "center": 0.5, "right": 0.68}[side] * w
     back.paste(sh, (round(cx - sh.width / 2), round(h / 2 - sh.height / 2)), sh)
@@ -145,7 +158,7 @@ def img_mode(im: Image.Image, bg: dict) -> str:
     mode = bg.get("mode", "fit")
     if mode == "full" and im.width / im.height < 1.45:
         mode = "fit"
-    if mode == "fit" and im.height < 800:  # small photo: a tilted print card looks intentional
+    if mode == "fit" and im.height < 800 * K:  # small photo: a tilted print card looks intentional
         mode = "card"
     return mode
 
@@ -153,14 +166,16 @@ def img_mode(im: Image.Image, bg: dict) -> str:
 def card_parts(im: Image.Image, bg: dict, CW: int, CH: int):
     """A photo as a tilted white-border print: (blurred background, print sprite, print centre)."""
     focus = bg.get("focus", (0.5, 0.35))
-    back = darken(cover(im, CW, CH, focus).filter(ImageFilter.GaussianBlur(40)), 0.5)
-    fh = min(round(CH * 0.74), round(im.height * 1.8), round(CW * 0.66 * im.height / im.width))
-    fg = ImageOps.expand(im.resize((round(im.width * fh / im.height), fh), Image.LANCZOS),
-                         border=16, fill="white")
-    sh = Image.new("RGBA", (fg.width + 80, fg.height + 80), (0, 0, 0, 0))
-    ImageDraw.Draw(sh).rectangle([40, 40, 40 + fg.width, 40 + fg.height], fill=(0, 0, 0, 190))
-    sh = sh.filter(ImageFilter.GaussianBlur(18))
-    sh.paste(fg, (28, 28))
+    back = darken(cover(im, CW, CH, focus).filter(ImageFilter.GaussianBlur(40 * K)), 0.5)
+    fh = min(round(CH * 0.74), round(im.height * CARD_MAX_UP), round(CW * 0.66 * im.height / im.width))
+    fg = im.resize((round(im.width * fh / im.height), fh), Image.LANCZOS)
+    if fh > im.height * 1.15:   # upscaled photo: a light unsharp keeps it from looking soft
+        fg = fg.filter(ImageFilter.UnsharpMask(radius=2 * K, percent=60, threshold=2))
+    fg = ImageOps.expand(fg, border=ks(16), fill="white")
+    sh = Image.new("RGBA", (fg.width + ks(80), fg.height + ks(80)), (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rectangle([ks(40), ks(40), ks(40) + fg.width, ks(40) + fg.height], fill=(0, 0, 0, 190))
+    sh = sh.filter(ImageFilter.GaussianBlur(18 * K))
+    sh.paste(fg, (ks(28), ks(28)))
     sh = sh.rotate(bg.get("rot", -2.5), expand=True, resample=Image.BICUBIC)
     cx = {"left": 0.3, "center": 0.5, "right": 0.7}[bg.get("side", "center")] * CW
     return back, sh, (cx, CH / 2)
@@ -208,19 +223,36 @@ def ImageColorRGB(hexstr: str):
 class Clip:
     """Streams frames of a video file, already scaled/cropped to W x H."""
 
-    def __init__(self, path: Path, start: float, dur: float, reverse: bool, crop=None, fit=False):
+    def __init__(self, path: Path, start: float, dur: float, reverse: bool, crop=None, fit=False,
+                 prnt=False, rot=0.0):
         vf = ""
+        x0, y0, x1, y1 = crop or (0, 0, 1, 1)
         if crop:  # [x0, y0, x1, y1] as fractions of the source frame
-            x0, y0, x1, y1 = crop
             vf = f"crop=iw*{x1 - x0:.4f}:ih*{y1 - y0:.4f}:iw*{x0:.4f}:ih*{y0:.4f},"
-        if fit:   # the (cropped) picture whole, centred on a blurred copy of itself
+        sw, shh = src_size(path)
+        cw, ch = sw * (x1 - x0), shh * (y1 - y0)
+        L = ":flags=lanczos"
+
+        def sharp(scale):  # light unsharp only on upscaled sources
+            return ",unsharp=5:5:0.55:5:5:0" if scale > 1.15 else ""
+        if prnt:  # low-res source: a framed print on a blurred copy, never stretched full-screen
+            ph = int(min(H * 0.66, max(ch * 2.0, H * 0.46))) // 2 * 2
+            b = ks(14)
+            vf += (f"split[a][b];[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
+                   f"gblur=sigma={28 * K:.0f},eq=brightness=-0.2[bg];"
+                   f"[b]scale=-2:{ph}{L}{sharp(ph / ch)},pad=iw+{2 * b}:ih+{2 * b}:{b}:{b}:white,"
+                   f"format=rgba,pad=iw+4:ih+4:2:2:color=black@0,rotate={rot * 3.14159 / 180:.4f}:c=none:ow=rotw({rot * 3.14159 / 180:.4f}):"
+                   f"oh=roth({rot * 3.14159 / 180:.4f})[fg];"
+                   f"[bg][fg]overlay=(W-w)/2:(H-h)/2,format=rgb24,fps={FPS}")
+        elif fit:   # the (cropped) picture whole, centred on a blurred copy of itself
             fw, fh = int(W * 0.9) // 2 * 2, int(H * 0.9) // 2 * 2
             vf += (f"split[a][b];[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
-                   f"gblur=sigma=28,eq=brightness=-0.13[bg];"
-                   f"[b]scale={fw}:{fh}:force_original_aspect_ratio=decrease[fg];"
+                   f"gblur=sigma={28 * K:.0f},eq=brightness=-0.13[bg];"
+                   f"[b]scale={fw}:{fh}:force_original_aspect_ratio=decrease{L}{sharp(min(fw / cw, fh / ch))}[fg];"
                    f"[bg][fg]overlay=(W-w)/2:(H-h)/2,fps={FPS}")
         else:
-            vf += f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}"
+            vf += (f"scale={W}:{H}:force_original_aspect_ratio=increase{L},crop={W}:{H}"
+                   f"{sharp(max(W / cw, H / ch))},fps={FPS}")
         if reverse:
             vf += ",reverse"
         self.p = subprocess.Popen(
@@ -238,6 +270,14 @@ class Clip:
         self.p.kill()
 
 
+@functools.lru_cache(maxsize=None)
+def src_size(path: Path) -> tuple[int, int]:
+    r = subprocess.run([shutil.which("ffprobe") or "ffprobe", "-v", "error", "-select_streams", "v:0",
+                        "-show_entries", "stream=width,height", "-of", "csv=p=0", str(path)],
+                       capture_output=True, text=True).stdout.strip().split(",")
+    return int(r[0]), int(r[1])
+
+
 def view(canvas: Image.Image, zoom: float, cx: float, cy: float) -> Image.Image:
     CW, CH = canvas.size
     vw, vh = CW / zoom, CH / zoom
@@ -246,7 +286,8 @@ def view(canvas: Image.Image, zoom: float, cx: float, cy: float) -> Image.Image:
     if canvas.size == (W, H) and zoom == 1:
         return canvas
     return canvas.transform((W, H), Image.AFFINE,
-                            (vw / W, 0, cx - vw / 2, 0, vh / H, cy - vh / 2), Image.BILINEAR)
+                            (vw / W, 0, cx - vw / 2, 0, vh / H, cy - vh / 2),
+                            Image.BICUBIC if K > 1 else Image.BILINEAR)
 
 
 # ---------------------------------------------------------------- overlays
@@ -260,7 +301,8 @@ def shadowed(img: Image.Image, off=8, blur=10, alpha=170) -> Image.Image:
     return out
 
 
-def text_sprite(text, size, color=WHITE, box=None, rot=0, fonts=IMPACT, max_w=W * 0.88):
+def text_sprite(text, size, color=WHITE, box=None, rot=0, fonts=IMPACT, max_w=None):
+    max_w = max_w or W * 0.88
     while True:
         f = font(fonts, size)
         sw = 0 if box else max(4, size // 14)
@@ -279,30 +321,30 @@ def text_sprite(text, size, color=WHITE, box=None, rot=0, fonts=IMPACT, max_w=W 
 
 
 def lower_sprite(title, sub):
-    ft, fs = font(BLACK, 46), font(BOLD, 30)
+    ft, fs = font(BLACK, ks(46)), font(BOLD, ks(30))
     tw = ft.getbbox(title)[2]
     sw = fs.getbbox(sub.upper())[2] if sub else 0
-    w, h = max(tw, sw) + 64, 118 if sub else 76
+    w, h = max(tw, sw) + ks(64), ks(118) if sub else ks(76)
     img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     d.rectangle([0, 0, w, h], fill=(12, 12, 12, 225))
-    d.rectangle([0, 0, 8, h], fill=RED)
-    d.text((30, 10), title, font=ft, fill=WHITE)
+    d.rectangle([0, 0, ks(8), h], fill=RED)
+    d.text((ks(30), ks(10)), title, font=ft, fill=WHITE)
     if sub:
-        d.text((31, 72), sub.upper(), font=fs, fill=(235, 235, 235))
-    return shadowed(img, off=3, blur=4, alpha=120)
+        d.text((ks(31), ks(72)), sub.upper(), font=fs, fill=(235, 235, 235))
+    return shadowed(img, off=ks(3), blur=ks(4), alpha=120)
 
 
 def date_sprite(text):
-    f = font(BLACK, 60)
+    f = font(BLACK, ks(60))
     l, t, r, b = f.getbbox(text)
-    w, h = r - l + 70, b - t + 34
+    w, h = r - l + ks(70), b - t + ks(34)
     img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     d.rectangle([0, 0, w, h], fill=(8, 8, 8, 200))
-    d.rectangle([0, 0, 10, h], fill=RED)
-    d.text((38 - l, 17 - t), text, font=f, fill=WHITE)
-    return shadowed(img, off=3, blur=4, alpha=120)
+    d.rectangle([0, 0, ks(10), h], fill=RED)
+    d.text((ks(38) - l, ks(17) - t), text, font=f, fill=WHITE)
+    return shadowed(img, off=ks(3), blur=ks(4), alpha=120)
 
 
 def glitch(frame: Image.Image, k: int, rnd: random.Random) -> Image.Image:
@@ -386,14 +428,14 @@ def caption_sprite(texts: tuple, active: int, size=68):
 # ---------------------------------------------------------------- render
 def src_sprite(text):
     """Small 'SOURCE' label for a real soundbite or clip, bottom-right."""
-    f = font(BOLD, 26)
+    f = font(BOLD, ks(26))
     l, t, r, b = f.getbbox(text.upper())
-    w, h = r - l + 40, b - t + 22
+    w, h = r - l + ks(40), b - t + ks(22)
     img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     d.rectangle([0, 0, w, h], fill=(10, 10, 10, 190))
-    d.rectangle([w - 6, 0, w, h], fill=RED)
-    d.text((16 - l, 11 - t), text.upper(), font=f, fill=(240, 240, 240))
+    d.rectangle([w - ks(6), 0, w, h], fill=RED)
+    d.text((ks(16) - l, ks(11) - t), text.upper(), font=f, fill=(240, 240, 240))
     return img
 
 
@@ -407,11 +449,14 @@ def paste_center(frame, spr, cx, cy, alpha=1.0, scale=1.0):
     frame.paste(spr, (round(cx - spr.width / 2), round(cy - spr.height / 2)), spr)
 
 
-def render(slug: str, preview: bool = False) -> Path:
-    global W, H, FPS
+def render(slug: str, preview: bool = False, until: float | None = None, chunk: tuple[int, int] | None = None,
+           assemble: int = 0) -> Path:
+    global W, H, FPS, K, CARD_MAX_UP
     proj = ROOT / "projects" / slug
     edit = json.loads((proj / "edit.json").read_text(encoding="utf-8"))
     W, H = edit.get("size", [1920, 1080])
+    K = H / 1080
+    CARD_MAX_UP = edit.get("card_max_up", 1.8)
     FPS = edit.get("fps", 30)
     hiphop = edit.get("style", "hiphop") == "hiphop"
     gritty = edit.get("look", "natural") == "gritty"
@@ -431,7 +476,7 @@ def render(slug: str, preview: bool = False) -> Path:
             ov["t0"] = max(s["t0"], wt(ov["at"]) - 0.03) if "at" in ov else s["t0"]
             ov["t1"] = min(s["t1"], wt(ov["until"]) - 0.05) if "until" in ov else s["t1"]
             if ov["kind"] == "stamp":
-                ov["spr"] = text_sprite(ov["text"], ov.get("size", 150), ov.get("color", WHITE),
+                ov["spr"] = text_sprite(ov["text"], ks(ov.get("size", 150)), ov.get("color", WHITE),
                                         ov.get("box"), ov.get("rot", 0))
             elif ov["kind"] == "lower":
                 ov["spr"] = lower_sprite(ov["title"], ov.get("sub", ""))
@@ -442,7 +487,7 @@ def render(slug: str, preview: bool = False) -> Path:
             elif ov["kind"] == "vs":
                 ov["spr"] = vs_sprite()
             if ov.get("tag"):
-                ov["tag_spr"] = text_sprite(ov["tag"], 30, WHITE, box=RED, fonts=BOLD)
+                ov["tag_spr"] = text_sprite(ov["tag"], ks(30), WHITE, box=RED, fonts=BOLD)
 
     show_caps = edit.get("captions", {}).get("show", True)
     groups = caption_groups(caption_tokens(words, edit.get("captions", {}).get("map", {})),
@@ -450,11 +495,23 @@ def render(slug: str, preview: bool = False) -> Path:
 
     vign = Image.new("L", (W, H), 0)
     ImageDraw.Draw(vign).ellipse([-W * 0.25, -H * 0.35, W * 1.25, H * 1.35], fill=255)
-    vign = vign.filter(ImageFilter.GaussianBlur(160)).point(lambda v: int((255 - v) * (0.75 if gritty else 0.4)))
+    vign = vign.filter(ImageFilter.GaussianBlur(160 * K)).point(lambda v: int((255 - v) * (0.75 if gritty else 0.4)))
     black, white = Image.new("RGB", (W, H)), Image.new("RGB", (W, H), "white")
 
     out = proj / "out"
-    silent = out / "_video_silent.mp4"
+    tag = f"_until{int(until)}" if until else ""
+    silent = out / f"_video_silent{tag}.mp4"
+    nframes = int(min(D, until or D) * FPS)
+    # parallel render: --chunk i/N renders one slice (cut on a shot start) to _part<i>.mp4,
+    # --assemble N joins the slices and adds the audio
+    bounds = None
+    if chunk or assemble:
+        n_ch = chunk[1] if chunk else assemble
+        starts = sorted({round(x["t0"] * FPS) for x in shots})
+        cuts = [0] + [min(starts, key=lambda f: abs(f - nframes * k / n_ch)) for k in range(1, n_ch)] + [nframes]
+        bounds = cuts
+    if chunk:
+        silent = out / f"_part{chunk[0]}.mp4"
     # hip-hop look: crushed blacks, cool shadows / warm highlights, moving film grain
     grade = ("eq=contrast=1.12:saturation=0.82:gamma=0.96,"
              "colorbalance=rs=-0.04:bs=0.06:rh=0.05:bh=-0.04,noise=alls=9:allf=t")
@@ -462,27 +519,31 @@ def render(slug: str, preview: bool = False) -> Path:
         [FFMPEG, "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
          "-r", str(FPS), "-i", "-"] + (["-vf", grade if gritty else "eq=contrast=1.03:saturation=1.02"]) +
         ["-c:v", "libx264", "-preset", "veryfast" if preview else "medium",
-         "-crf", "19", "-pix_fmt", "yuv420p", str(silent)], stdin=subprocess.PIPE)
-
-    nframes = int(D * FPS)
+         "-crf", str(edit.get("crf", 19)), "-pix_fmt", "yuv420p", str(silent)],
+        stdin=subprocess.PIPE) if not assemble else None
     xf_s = edit.get("transition", 0.45)          # crossfade seconds between shots (0 = hard cut)
     xf_n = max(0, int(round(xf_s * FPS)))
     last_base, xf_from = None, None
     cur, canvas, clip, pop_parts, src_canvas = None, None, None, None, None
     rnd = random.Random(7)
     t_start = time.time()
-    for fi in range(nframes):
+    f_a, f_b = 0, nframes
+    if chunk:
+        f_a, f_b = bounds[chunk[0]], bounds[chunk[0] + 1]
+    for fi in range(max(0, f_a - 1), f_b) if not assemble else ():
         t = fi / FPS
         s = next(x for x in shots if x["t0"] <= t < x["t1"] or x is shots[-1])
         if s is not cur:
+            late = max(0.0, t - s["t0"]) if fi == max(0, f_a - 1) else 0.0   # slice starts mid-shot
             xf_from = last_base if cur is not None else None
             if clip:
                 clip.close()
             clip, canvas, cur = None, None, s
             bg = s["bg"]
             if "vid" in bg:
-                clip = Clip(P(proj, bg["vid"]), bg.get("start", 0), s["t1"] - s["t0"] + xf_s, bg.get("reverse"),
-                            bg.get("crop"), bg.get("fit", False))
+                clip = Clip(P(proj, bg["vid"]), bg.get("start", 0) + late, s["t1"] - s["t0"] + xf_s - late,
+                            bg.get("reverse"),
+                            bg.get("crop"), bg.get("fit", False), bg.get("print", False), bg.get("rot", 0.0))
             else:
                 canvas = build_canvas(bg, proj)
                 pop_parts = None
@@ -500,7 +561,7 @@ def render(slug: str, preview: bool = False) -> Path:
         for ov in s.get("overlays", []):
             k = int((t - ov["t0"]) * FPS)
             if ov.get("shake") and 0 <= k < 9:
-                shake = [rnd.uniform(-1, 1) * 18 * (1 - k / 9), rnd.uniform(-1, 1) * 18 * (1 - k / 9)]
+                shake = [rnd.uniform(-1, 1) * 18 * K * (1 - k / 9), rnd.uniform(-1, 1) * 18 * K * (1 - k / 9)]
         if clip:
             src = finish(clip.next(), {"dark": bg.get("dark", 0), "bw": bg.get("bw"),
                                        "blur": bg.get("blur")})
@@ -541,7 +602,7 @@ def render(slug: str, preview: bool = False) -> Path:
             k = (t - ov["t0"]) * FPS
             if hiphop:   # fade + slide up, no bounce
                 pop, alpha = 1.0, min(1.0, (k + 1) / 7)
-                rise = 26 * (1 - ease(k / 8))
+                rise = 26 * K * (1 - ease(k / 8))
             else:
                 pop, alpha = 1 + 0.35 * (1 - ease(k / 5)), min(1.0, (k + 1) / 3)
                 rise = 0
@@ -549,26 +610,26 @@ def render(slug: str, preview: bool = False) -> Path:
             cx, cy = cx * W + (shake[0] if ov.get("shake") else 0), cy * H + (shake[1] if ov.get("shake") else 0) + rise
             if ov["kind"] == "lower":
                 spr = ov["spr"]
-                x = 70 - 700 * (1 - ease(k / 9))
-                frame.paste(spr, (round(x), H - (250 if not show_caps else 420)), spr)
+                x = (70 - 700 * (1 - ease(k / 9))) * K
+                frame.paste(spr, (round(x), H - round((250 if not show_caps else 420) * K)), spr)
                 continue
             if ov["kind"] == "src":
                 spr = ov["spr"]
                 if alpha < 1:
                     spr = spr.copy()
                     spr.putalpha(spr.getchannel("A").point(lambda a: int(a * alpha)))
-                frame.paste(spr, (W - spr.width - 56, H - spr.height - 56), spr)
+                frame.paste(spr, (W - spr.width - ks(56), H - spr.height - ks(56)), spr)
                 continue
             if ov["kind"] == "date":
                 spr = ov["spr"]
                 if alpha < 1:
                     spr = spr.copy()
                     spr.putalpha(spr.getchannel("A").point(lambda a: int(a * alpha)))
-                frame.paste(spr, (60, round(56 + rise)), spr)
+                frame.paste(spr, (ks(60), round(56 * K + rise)), spr)
                 continue
             if ov["kind"] == "counter":
                 v = ov["value"] * smooth((t - ov["t0"]) / ov.get("count_s", 0.7))
-                spr = text_sprite(f'{ov.get("prefix", "")}{int(v):,}', ov.get("size", 190),
+                spr = text_sprite(f'{ov.get("prefix", "")}{int(v):,}', ks(ov.get("size", 190)),
                                   ov.get("color", "#3CFF7A"))
                 paste_center(frame, spr, cx, cy, alpha, pop if k < 5 else 1.0)
                 spr_h = spr.height
@@ -576,7 +637,7 @@ def render(slug: str, preview: bool = False) -> Path:
                 paste_center(frame, ov["spr"], cx, cy, alpha, pop if k < 5 else 1.0)
                 spr_h = ov["spr"].height
             if ov.get("tag_spr"):
-                paste_center(frame, ov["tag_spr"], cx, cy - spr_h / 2 - 22, alpha)
+                paste_center(frame, ov["tag_spr"], cx, cy - spr_h / 2 - 22 * K, alpha)
 
         if s.get("flash") and lf < 4:
             frame = Image.blend(frame, white, [0.85, 0.55, 0.3, 0.12][lf])
@@ -589,13 +650,23 @@ def render(slug: str, preview: bool = False) -> Path:
             spr = caption_sprite(tuple(tk["text"] for tk in g["toks"]), act)
             frame.paste(spr, (round(W / 2 - spr.width / 2), H - 70 - spr.height), spr)
 
-        enc.stdin.write(frame.tobytes())
+        if fi >= f_a:
+            enc.stdin.write(frame.tobytes())
         if fi % 150 == 0:
             print(f"  frame {fi}/{nframes}  ({time.time() - t_start:.0f}s)", flush=True)
     if clip:
         clip.close()
-    enc.stdin.close()
-    enc.wait()
+    if enc:
+        enc.stdin.close()
+        enc.wait()
+    if chunk:
+        print(f"wrote {silent}  (frames {f_a}-{f_b}, {time.time() - t_start:.0f}s)")
+        return silent
+    if assemble:
+        lst = out / "_parts.txt"
+        lst.write_text("".join(f"file '_part{i}.mp4'\n" for i in range(assemble)), encoding="utf-8")
+        subprocess.run([FFMPEG, "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst),
+                        "-c", "copy", str(silent)], check=True)
 
     # ---- audio: voice + ducked music + sfx on the cuts
     sfx_files = edit.get("sfx", {})
@@ -645,9 +716,9 @@ def render(slug: str, preview: bool = False) -> Path:
         idx += 1
     fc.append(f"{''.join(mix)}amix=inputs={len(mix)}:normalize=0:duration=longest,"
               f"loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[aout]")  # YouTube loudness
-    final = out / "video.mp4"
+    final = out / f"video{tag}.mp4"
     cmd += ["-filter_complex", ";".join(fc), "-map", "0:v", "-map", "[aout]", "-c:v", "copy",
-            "-c:a", "aac", "-b:a", "192k", "-t", f"{D:.3f}", "-movflags", "+faststart", str(final)]
+            "-c:a", "aac", "-b:a", "192k", "-t", f"{min(D, until or D):.3f}", "-movflags", "+faststart", str(final)]
     subprocess.run(cmd, check=True)
     silent.unlink(missing_ok=True)
     print(f"wrote {final}  ({D:.1f}s, {nframes} frames, {time.time() - t_start:.0f}s)")
@@ -659,12 +730,16 @@ def main() -> int:
     ap.add_argument("slug")
     ap.add_argument("--words", action="store_true", help="print numbered words and exit")
     ap.add_argument("--preview", action="store_true", help="faster, lower-quality encode")
+    ap.add_argument("--until", type=float, help="render only the first N seconds (to out/video_untilN.mp4)")
+    ap.add_argument("--chunk", help="i/N: render slice i of N (parallel render; then --assemble N)")
+    ap.add_argument("--assemble", type=int, default=0, help="join N rendered slices and add the audio")
     a = ap.parse_args()
     if a.words:
         words = json.loads((ROOT / "projects" / a.slug / "out" / "words.json").read_text("utf-8"))
         print("  ".join(f"{i}:{w['w']}@{w['start']}" for i, w in enumerate(words)))
         return 0
-    render(a.slug, a.preview)
+    ch = tuple(int(x) for x in a.chunk.split("/")) if a.chunk else None
+    render(a.slug, a.preview, a.until, ch, a.assemble)
     return 0
 
 

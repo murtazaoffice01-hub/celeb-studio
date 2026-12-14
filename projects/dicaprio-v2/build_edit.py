@@ -44,7 +44,7 @@ XH = V + "Xh4adRKtCUA.mp4"      # Israeli TV, 2010
 XHC = [0.1, 0.0, 0.9, 0.8]      # Hebrew subtitles cut off
 FK = V + "fkTcfHb7pwk.mp4"      # Late Show with David Letterman, 2009
 FKC = [0.13, 0.03, 0.87, 0.95]
-KM = V + "0KJ9AYDQVAQ.mp4"      # Live with Kelly and Michael, after the Oscars 2016
+KM = V + "xZT0m8k9_3g.mp4"      # Live with Kelly and Michael, after the Oscars 2016 (720p upload)
 KMC = [0.3, 0.0, 1.0, 0.8]
 KH = V + "khALLbGjOT0.mp4"      # Camila Morrone, Instagram video, 2019
 KHC = [0.27, 0.0, 0.73, 0.88]
@@ -89,6 +89,17 @@ G7 = V + "9pjGGHhVq3Q.mp4"      # E! News, Golden Globes 2026
 G7C = [0.0, 0.15, 0.82, 0.68]
 SH = V + "h4Qk6MAD1Yo.mp4"      # Saint-Tropez harbour
 SHC = [0.15, 0.2, 0.8, 0.82]
+FV = V + "65j8qTXvPwM.mp4"      # FashionTV, Chopard party, Cannes, May 2011 (Bar Refaeli)
+FVC = [0.2, 0.12, 0.9, 0.86]   # FTV logo top-left, name caption bottom-right cut off
+CN = V + "8nYH7AFXNRE.mp4"      # Conan (TBS), Bar Refaeli, 2012
+CNC = [0.0, 0.0, 1.0, 1.0]
+TO = V + "8K9smkJqdhI.mp4"      # BILD, Toni Garrn
+TOC = [0.22, 0.1, 0.9, 1.0]
+EP = V + "epPG8WppP6Y.mp4"      # Leo & Kelly Rohrbach, 2015
+EPC = [0.12, 0.03, 0.88, 0.78]
+# Clips below 720p (OX 300p, XH 360p, FK 240p) are only used for their soundbites,
+# shown as a framed print (PR) instead of being stretched full-screen.
+PR = {"print": True}
 
 ZIN, ZOUT = [1.0, 1.06], [1.07, 1.0]
 shots, last = [], 0
@@ -107,6 +118,10 @@ def shot(phrase, bg, ov=(), **kw):
         bg["start"] = round(w["src_t"] - 0.05, 3)
     if "img" in bg and bg.get("mode") == "card":
         bg.setdefault("rot", next(rot))
+        bg.setdefault("zoom", [1.0, 1.06])   # photos always get a slow push-in
+    if bg.get("print"):
+        bg.setdefault("rot", next(rot) * 0.6)
+        bg.setdefault("zoom", [1.0, 1.04])
     bg.setdefault("zoom", ZIN if len(shots) % 2 == 0 else ZOUT)
     s = {"at": i, "bg": bg, **kw}
     if ov:
@@ -150,30 +165,33 @@ LET = src("Late Show with David Letterman · 2009")
 CAMIG = src("Camila Morrone · Instagram · July 2019")
 VOGUE = src("Vogue France · 2025")
 
-# ================= cold open
-shot("Gisele nineteen", card("gis_2000.jpg"))
-shot("Bar Refaeli twenty", card("bar.jpg"))
-shot("Blake Lively twenty", card("blake_60m.jpg"))
-shot("Toni Garrn twenty", card("toni_port.jpg"))
-shot("Nina Agdal twenty", card("nina.jpg"))
-shot("Camila Morrone twenty", card("cam_lacma.jpg"))
-shot("Different women", vid(N2, 96.0, N2C, fit=True))
+# ================= cold open (moving footage, quick cuts, an early bite)
+shot("Gisele nineteen", vid(XU, 12.0, XUC))
+shot("Bar Refaeli twenty", vid(FV, 36.2, FVC))
+shot("Blake Lively twenty", vid(TY, 459.0, TYC))
+shot("Toni Garrn twenty", vid(TO, 20.0, TOC, fit=True))
+shot("Nina Agdal twenty", vid(NI, 61.6, [0.0, 0.0, 0.49, 0.84], fit=True))
+shot("Camila Morrone twenty", vid(QU, 84.0, QUC))
+shot("Different women", vid(EM, 6.35, EMC))          # crowd only: whip-pan into an interview at ~8.9
+shot("Different countries", vid(JQ, 40.3, JQC))
+shot("Different decades", vid(TI, 58.0, TIC, fit=True))   # young Leo, 1997
 shot("And one man", vid(TY, 35.0, TYC))
+shot("That's true", vid(TY, 0, TYC), [M60, lower("LEONARDO DICAPRIO", "Actor · born November 11, 1974", "That's")], sync=True)
 shot("In 2019 somebody", gfx("chart_open.png"))
 shot("His age going up", vid(UZ, 30.0))
 shot("Hers stuck", gfx("chart_open.png"))
 shot("It was posted", vid(TY, 421.0, TYC))
 shot("According to that chart", gfx("title_rule.png"))
 shot("It went viral", vid(UZ, 16.0))
-shot("Because every few years", card("nina_leo.jpg"))
-shot("Well you can't", vid(TY, 0, TYC), [M60, lower("LEONARDO DICAPRIO", "Actor · born November 11, 1974", "Well")], sync=True)
+shot("Because every few years", vid(NI, 4.0, NIC))
+shot("Well you can't", vid(TY, 0, TYC), [M60], sync=True)
 shot("And along the way", vid(TY, 37.6, TYC))
 shot("For every woman", gfx("score_gis.png"))
 shot("Watch the gap", gfx("score_cam.png"))
 shot("Okay So let's not", vid(UZ, 54.0))
-shot("Every relationship in order", card("cam_leo_osc.jpg"))
+shot("Every relationship in order", vid(JQ, 60.5, JQC))
 shot("Because the most interesting", vid(VG, 85.0, VGC))
-shot("a girlfriend turned", card("vit_walk.jpg"))
+shot("a girlfriend turned", vid(ST, 4.0, STC, fit=True))
 shot("This is the dark history", full(GF + "title_main.png"))
 
 # ================= Leo before the list
@@ -183,13 +201,13 @@ shot("Then came 1997", vid(TI, 20.0, TIC, fit=True), [date("1997")])
 shot("And overnight", card("leo_titanic.jpg"))
 shot("They called it Leomania", vid(TI, 45.0, TIC, fit=True))
 shot("Teenagers taping", vid(FT, 95.0, FTC, fit=True))
-shot("I don't really know", vid(OX, 0, OXC, fit=True), [INS], sync=True)
-shot("He even got chased", vid(OX, 64.0, OXC, fit=True))
-shot("Yeah yeah it was pretty", vid(OX, 0, OXC, fit=True), [INS], sync=True)
-shot("Absolutely Yeah", vid(OX, 0, OXC, fit=True), [INS], sync=True)
+shot("I don't really know", vid(OX, 0, OXC, **PR), [INS], sync=True)
+shot("He even got chased", vid(TI, 71.5, TIC, fit=True))
+shot("Yeah yeah it was pretty", vid(OX, 0, OXC, **PR), [INS], sync=True)
+shot("Absolutely Yeah", vid(OX, 0, OXC, **PR), [INS], sync=True)
 shot("That was him", vid(TI, 90.0, TIC, fit=True))
-shot("But everywhere he went", vid(AE, 112.0, AEC, fit=True))
-shot("there was a model", vid(AE, 2.0, AEC, fit=True))
+shot("But everywhere he went", vid(TI, 100.0, TIC, fit=True))
+shot("there was a model", vid(XU, 24.0, XUC))
 shot("So this is the guy", card("leo_60m.jpg"))
 shot("Years later he described", vid(TY, 102.0, TYC))
 shot("I look at being", vid(TY, 0, TYC), [M60], sync=True)
@@ -197,57 +215,60 @@ shot("And the first big", card("gis.jpg"))
 
 # ================= Gisele
 shot("Gisele Bundchen A Brazilian", card("gis_2000.jpg"), [lower("GISELE BÜNDCHEN", "Brazilian supermodel · born July 1980", "Gisele")])
-shot("She was born in July", vid(AE, 672.0, AEC, fit=True), [date("1999")])
-shot("Leo was twenty-four", card("gis_osc05.jpg"))
+shot("She was born in July", card("gis3.jpg"))
+shot("When they met in 1999", vid(XU, 22.75, XUC), [date("1999")])
+shot("Leo was twenty-four", vid(FT, 60.0, FTC, fit=True))
 shot("I met him a few months", vid(XU, 0, XUC), [src("Entertainment Tonight archive · 2000")], sync=True)
 shot("Almost my age Remember", card("gis2.jpg"))
-shot("For five years", vid(CO, 2.0, COC, fit=True))
+shot("For five years", vid(XU, 19.2, XUC))
+shot("Runways premieres", card("gis_runway.jpg"))
 shot("In 2004 People magazine", card("gis3.jpg"), [date("2004")])
-shot("And in 2005 Gisele went", vid(N2, 93.0, N2C, fit=True), [date("2005")])
-shot("when he was nominated", vid(N2, 102.0, N2C, fit=True))
-shot("But Gisele later said", card("gis_runway.jpg"))
+shot("And in 2005 Gisele went", card("gis_osc_60m.jpg"), [date("2005")])
+shot("when he was nominated", vid(XU, 11.7, XUC))
+shot("From the outside", card("gis2.jpg"))
+shot("But Gisele later said", card("gis_int.jpg"))
 shot("She started changing", card("gis_vh1.jpg"))
-shot("And in her memoir", card("gis_int.jpg"))
+shot("And in her memoir", card("gis_osc05b.jpg"))
 shot("Was I alone", full(GF + "quote_gisele.png"))
-shot("While he stayed the same", card("gis_osc05b.jpg"))
-shot("They split in 2005", vid(N2, 108.0, N2C, fit=True))
-shot("Gisele had turned", card("gis_osc_60m.jpg"))
+shot("While he stayed the same", card("leo_60m.jpg"))
+shot("They split in 2005", vid(TY, 466.3, TYC))
+shot("Gisele had turned", card("gis.jpg"))
 shot("Scoreboard Leo thirty Gisele", gfx("score_gis.png"))
 shot("Remember that number", gfx("score_gis.png"))
 shot("Gisele went on to marry", card("gis2.jpg"))
 shot("And Leo By the end", vid(TY, 391.5, TYC))
 
 # ================= Bar Refaeli
-shot("November 2005 A party", card("bar.jpg"), [date("2005")])
-shot("That's where Leo met", vid(FK, 70.0, FKC, fit=True), [lower("BAR REFAELI", "Israeli model · born June 1985", "Bar")])
-shot("He had just turned", card("leo_portrait.jpg"))
+shot("November 2005 A party", vid(FV, 35.1, FVC), [date("2005")])
+shot("That's where Leo met", vid(CN, 8.4, CNC), [lower("BAR REFAELI", "Israeli model · born June 1985", "Bar")])
+shot("He had just turned", vid(TY, 106.5, TYC))   # 60 Min close-up (40.24+ is a Titanic film clip)
 shot("This one got serious", card("bar_leo.jpg"), [date("2007")])
-shot("They met the president", vid(XH, 64.0, XHC))
-shot("And when Leo talked", vid(XH, 16.0, XHC))
-shot("Israel was great", vid(XH, 0, XHC), [ISR], sync=True)
-shot("But talking about her", vid(FK, 100.0, FKC, fit=True), [date("2009")])
-shot("went on David Letterman", vid(FK, 140.0, FKC, fit=True))
-shot("You cannot", vid(FK, 0, FKC, fit=True), [LET], sync=True)
-shot("You can I'm not", vid(FK, 0, FKC, fit=True), [LET], sync=True)
-shot("And when an Israeli", vid(XH, 96.0, XHC))
-shot("Let's see I knew", vid(XH, 0, XHC), [ISR], sync=True)
-shot("No comment That's", vid(XH, 60.0, XHC))
-shot("They split in 2009", card("bar_letterman.jpg"))
+shot("They met the president", card("bar.jpg"))
+shot("And when Leo talked", vid(XH, 16.0, XHC, **PR))
+shot("Israel was great", vid(XH, 0, XHC, **PR), [ISR], sync=True)
+shot("But talking about her", vid(CN, 76.0, CNC), [date("2009")])
+shot("went on David Letterman", vid(FK, 140.0, FKC, **PR))
+shot("You cannot", vid(FK, 0, FKC, **PR), [LET], sync=True)
+shot("You can I'm not", vid(FK, 0, FKC, **PR), [LET], sync=True)
+shot("And when an Israeli", vid(XH, 96.0, XHC, **PR))
+shot("Let's see I knew", vid(XH, 0, XHC, **PR), [ISR], sync=True)
+shot("No comment That's", vid(CN, 130.5, CNC))
+shot("They split in 2009", card("bar_conan.jpg"))
 shot("They got back together", card("bar_leo.jpg"), [date("2010")])
-shot("And in May 2011", card("bar.jpg"), [date("2011")])
-shot("Bar Refaeli was twenty-five", card("bar_letterman.jpg"))
+shot("And in May 2011", vid(FV, 33.55, FVC), [date("2011")])   # Bar only: FTV cuts to Jane Fonda at 39.32
+shot("Bar Refaeli was twenty-five", vid(CN, 29.0, CNC))
 shot("Scoreboard Leo thirty-six Bar", gfx("score_bar.png"))
-shot("Bar Refaeli married", vid(FK, 192.0, FKC, fit=True))
+shot("Bar Refaeli married", vid(CN, 168.8, CNC))
 shot("Two serious relationships", card("gis.jpg"))
-shot("At this point", card("bar_letterman.jpg"))
+shot("At this point", card("bar.jpg"))
 shot("But watch what happens", vid(TY, 210.0, TYC))
 
 # ================= Blake
-shot("2011 Leo is thirty-six", card("leo_portrait.jpg"), [date("2011")])
+shot("2011 Leo is thirty-six", card("leo_cannes.jpg"), [date("2011")])
 shot("Blake Lively the star", card("blake_60m.jpg"), [lower("BLAKE LIVELY", "Actress, Gossip Girl · born August 1987", "Blake")])
 shot("Before Leo she'd", card("blake_photo.jpg"))
-shot("That summer they were", vid(TY, 455.9, TYC))
-shot("By October", card("blake.jpg"))
+shot("That summer they were", vid(TY, 455.0, TYC))
+shot("By October", vid(TY, 457.0, TYC))
 shot("They got married less", card("blake_night.jpg"))
 shot("Scoreboard Leo thirty-six Blake", gfx("score_blake.png"))
 
@@ -258,7 +279,7 @@ shot("They went to Hawaii", vid(DW, 30.0, DWC, fit=True))
 shot("On paper", card("erin_leo.jpg"))
 shot("private vacations", vid(DW, 33.0, DWC, fit=True))
 shot("Scoreboard Leo thirty-seven", gfx("score_erin.png"))
-shot("It lasted until", card("leo_event.jpg"), [date("2012")])
+shot("It lasted until", card("erin_leo.jpg"), [date("2012")])
 shot("Years later Erin", card("erin.jpg"))
 shot("Today she's married", vid(TY, 521.0, TYC))
 
@@ -278,7 +299,7 @@ shot("Because Leo was forty", vid(TY, 430.0, TYC))
 # ================= Kelly
 shot("In 2015 it was model", card("kelly.jpg"), [date("2015"), lower("KELLY ROHRBACH", "Model & actress · born January 1990", "Kelly")])
 shot("They were photographed together", card("kelly_leo.jpg"))
-shot("By December", vid(KE, 2.0, KEC, fit=True))
+shot("By December", vid(EP, 20.0, EPC))
 shot("Kelly went on to play", card("kelly.jpg"))
 shot("Ended at twenty-five", card("kelly_leo.jpg"))
 shot("Scoreboard Leo forty-one", gfx("score_kelly.png"))
@@ -291,8 +312,8 @@ shot("This film it was", vid(KM, 0, KMC), [src("Live with Kelly and Michael · F
 # ================= Nina
 shot("May 2016 Three months", card("nina_leo2.jpg"))
 shot("And he's seen with Danish", card("nina_carpet.jpg"), [lower("NINA AGDAL", "Danish model · born March 1992", "Danish")])
-shot("They spent a year", card("nina_walk.jpg"))
-shot("In the summer of 2016", card("nina_leo.jpg"))
+shot("They spent a year", card("nina_leo.jpg"))
+shot("In the summer of 2016", card("nina_walk.jpg"))
 shot("And then in May 2017", card("nina_si.jpg"), [date("2017")])
 shot("and that Leo just", vid(NI, 36.0, NIC))
 shot("Nina Agdal had turned", card("nina.jpg"))
@@ -406,7 +427,7 @@ shot("Or is this just", card("cam_leo_osc.jpg"))
 shot("Tell me in the comments", full(GF + "title_main.png"))
 
 edit = {
-    "size": [1920, 1080], "fps": 30, "style": "hiphop", "look": "natural",
+    "size": [2560, 1440], "crf": 17, "card_max_up": 1.5, "fps": 30, "style": "hiphop", "look": "natural",
     "captions": {"show": False}, "transition": 0.35, "cut_lead": 0.05, "tail": 2.0,
     "music": {"file": "../nick-cannon-list/assets/audio/music_blacked.mp3", "start": 0, "volume": 0.09},
     "shots": shots,

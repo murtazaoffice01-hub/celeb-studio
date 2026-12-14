@@ -1,4 +1,4 @@
-{"out": "assets/gfx",
+{"out": "assets/gfx", "size": [2560, 1440],
  "quotes": [
    {"id": "gisele", "text": "Was I alone in wanting to do some serious soul-searching while he stayed the same? In the end, unfortunately, the answer was yes.", "by": "Gisele Bündchen · Lessons (memoir, 2018) · via Porter", "bg": "assets/cards/gis3.jpg", "size": 62},
    {"id": "camila", "text": "Anyone should be able to date who they want to date.", "by": "Camila Morrone · Los Angeles Times · December 2019", "bg": "assets/cards/cam_osc.jpg", "size": 80, "rot": 1.2},
