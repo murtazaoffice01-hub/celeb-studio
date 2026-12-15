@@ -1,75 +1,60 @@
-# LATEST — 2026-12-14 (PKT)
+# Latest research — 2026-12-15 (PKT)
 
+> Data note: `tools/collect.py` returned 0 items again (agent proxy blocks Reddit, Google News RSS, YouTube feeds, TMZ, etc.), and WebFetch could not open article pages. Everything below comes from ~35 WebSearch result summaries only — **article bodies were not opened**, so every date and detail needs a quick check against the linked source before scripting. No pick today has a news peg inside the last 72h, so all three are evergreen picks; none reached 75, so no 🔥. Scores are not view guarantees.
 
-> Quiet, thin news day. No 🔥 today: no pick scored 75+ and no comparable SLOAN/Neptune video for these men is a 3x+ outlier. Scores are planning aids, not view guarantees.
-> Research limits today: Reddit, Google Trends/News RSS, YouTube feeds and several gossip sites were blocked by the network policy, so `raw.md` is empty and the competitor-upload check could not be run. All facts below come from WebSearch result snippets; open each link before scripting.
-
-## 1. The Harry Styles List Is MESSIER Than You Remember..
-**Alt title (SLOAN style):** The DARK Pattern in Harry Styles' Love Life: Taylor, Kendall, Olivia & the Engagement He Never Announced
-**Score:** 61/100 — name 20 · depth 14 · peg 0 · DNA 5 · spine 6 · gap 10 · heat 6
-**Format:** The List
-**Why now:** Harry Styles and Zoë Kravitz were reported engaged (People/Page Six, 27 Apr 2026) and neither has publicly confirmed it ([Hola](https://www.hola.com/us/celebrities/20260427898211/harry-styles-zoe-kravitz-engagement-confirmed/), [Rolling Stone CA](https://ca.rollingstone.com/harry-styles-and-zoe-kravitz-are-engaged/)). A Hola piece (21 May 2026) cites an insider saying a small wedding "in the UK around Christmastime" ([Hola](https://www.hola.com/us/celebrities/20260521902981/zoe-kravitz-harry-styles-wedding-plans-what-we-know/)). Anonymous-insider claim; no confirmed date. No fresh 72h news found, so peg = 0 — but a wedding rumour landing in December is a live timing hook.
-**Why it lasts:** Every Harry Styles era (1D, solo, Don't Worry Darling, engagement) keeps people searching his exes. Name search demand is permanent.
-**The spine:** He never confirms anyone, and every relationship is "reported" — we count how many famous women were "never confirmed."
-**Comparable:** No Harry dating-history video from SLOAN or Neptune in the library. Closest: SLOAN "GEORGE CLOONEY and HARRY STYLES BIZARRE RELATIONSHIP" 244K, 1.25x — https://www.youtube.com/watch?v=wY8kUWJpJR8. Under 3x — no 🔥.
-**Thumbnail:** N01 The List (alt S07 Split Verdict) · caption: "NEVER CONFIRMED" (or "SHE KNEW") · faces: Harry centre-left, 2–3 exes right, ring circled in red
+## 1. The Lil Wayne List Is Crazier Than You Remember.. (Age Gap, Engagements & the Women He Keeps Replacing)
+**Alt title (SLOAN style):** The DARK History of Lil Wayne's Relationships (DENISE, MADI & THE ENGAGEMENT HE DENIED, THEN CONFIRMED)
+**Score:** 71/100 — name 15 · depth 20 · peg 0 · DNA 15 · spine 10 · gap 5 · heat 6
+**Format:** The List (re-angle of a proven Neptune hit)
+**Why now:** Wayne, 44, introduced 23-year-old Madi Cannon as his "fiancée" on a FaceTime call (~29 Sep 2026) after saying in a 5 Jul video he was not engaged and that they had split ([theGrio](https://thegrio.com/2026/09/29/lil-wayne-engaged-madi-cannon/), [The Source](https://thesource.com/2026/09/30/lil-wayne-announces-engagement-to-23-year-old-madi-cannon-on-social-media-months-after-denying-it/), [Just Jared, 6 Jul](https://www.justjared.com/2026/07/06/lil-wayne-confirms-split-from-madi-cannon-shuts-down-engagement-rumors/)). Ring reveal and wedding-performer comments followed ([HNHH](https://www.hotnewhiphop.com/1012875-lil-wayne-madi-cannon-engagement-ring), [Complex](https://www.complex.com/music/a/alex-ocho/lil-wayne-anita-baker-wedding-performer)). Peg is ~11 weeks old: no 72h peg found.
+**Why it lasts:** Many documented partners across 20+ years, a fiancée/denial/fiancée loop, and a built-in age-gap hook.
+**The spine:** "The engagement he denies, then confirms" + the widening age gap (44 vs 23). Must be checked against the full timeline in the subject file before use.
+**Comparable:** Ryan Neptune, "The Lil Wayne List is Crazier Than You Think.." — 103K views, 20.4 min, **6.06x** ([link](https://www.youtube.com/watch?v=eBnz8JYpV08)). Wayne's non-list SLOAN video "Lil Wayne's NASTY Relationship with Birdman" 537K, 2.08x ([link](https://www.youtube.com/watch?v=nqB-u2QsXWM)). Date of the Neptune video not in our CSV — if recent, re-angle harder.
+**Thumbnail:** M01 Age Tags · caption: "NEVER OVER 25" (only if the file proves it; alt "THE ENGAGEMENT") · faces: Wayne big, Madi Cannon, Denise Bidot small
 **Chapters (≈20 min):**
-  0:00 cold open — engagement reported, never confirmed
-  1:00 why now + the "never confirms" spine
-  2:00 Caroline Flack (reported 2011–12)
-  4:00 Taylor Swift (reported 2012–13)
-  6:00 Kendall Jenner (rumoured on and off 2013–16)
-  8:00 Camille Rowe (2017) and "Cherry"
-  10:00 Olivia Wilde (~2020/21–2022; sources disagree on start)
-  13:00 Emily Ratajkowski (2023 rumours), Taylor Russell (split reported)
-  15:00 Zoë Kravitz — Aug 2025 Rome, Apr 2026 ring
-  18:00 the pattern + where he is now
+  0:00 cold open — "I'm marrying this one" after denying it on 5 Jul
+  1:00 why now + the engagement loop and age gap
+  2:00 early years — partners and kids (fill from subject file; sources needed)
+  … one chapter per relationship, chronological
+  14:00 Denise Bidot (began 2019, reportedly ended Mother's Day 2025 per her claim)
+  16:00 Madi Cannon: May 2026 report → July denial/split → Sept "fiancée" → ring
+  18:00 the pattern + open question
 **Key facts (sourced):**
-- Swift/Styles "off and on" Mar 2012–Jan 2013, per timelines ([Yahoo timeline](https://au.news.yahoo.com/emily-ratajkowski-olivia-wilde-full-175545510.html)).
-- Kendall Jenner: reported dating at different times 2013–2016, neither confirmed ([Grazia](https://graziamagazine.com/us/articles/harry-styles-dating-history-timeline/)).
-- Camille Rowe: started 2017, introduced via Alexa Chung; referenced in "Cherry" ([Grazia](https://graziamagazine.com/us/articles/harry-styles-dating-history-timeline/)).
-- Olivia Wilde: met on Don't Worry Darling; longest known relationship, ~2 years; start date disputed 2020 vs 2021 ([AOL](https://www.aol.com/articles/harry-styles-dating-history-kendall-123000141.html)).
-- Kravitz first linked Aug 2025 ([iHeart](https://www.iheart.com/content/2025-08-25-harry-styles-sparks-romance-rumors-with-a-list-actress/)); first public kiss reported London, 21–23 Apr 2026 ([Hola](https://www.hola.com/us/celebrities/20260423897563/harry-styles-zoe-kravitz-first-public-kiss/)).
-- Baby/two-weddings talk is insider-sourced only ([IBTimes](https://www.ibtimes.co.uk/harry-styles-zoe-kravitz-engagement-1794821)).
-**Risk:** Almost everything is "reported"/"rumoured"; engagement is unconfirmed by the couple. Dates conflict between outlets — say so on screen. No minors.
+- Reported secret engagement to a woman in her 20s from Indiana, late May 2026 (TMZ via [XXL](https://www.xxlmag.com/lil-wayne-secretly-engaged-woman-indiana/)); unconfirmed by Wayne at the time.
+- 5–6 Jul 2026: Wayne said they split / not engaged ([Just Jared](https://www.justjared.com/2026/07/06/lil-wayne-confirms-split-from-madi-cannon-shuts-down-engagement-rumors/), [Complex](https://www.complex.com/music/a/backwoodsaltar/lil-wayne-denies-engagement-breakup)).
+- Late Sep 2026: calls her his fiancée ([theGrio](https://thegrio.com/2026/09/29/lil-wayne-engaged-madi-cannon/)). Sources disagree on timing of reconciliation — none give a date.
+- Denise Bidot claimed he ended it on Mother's Day 2025 ([Music Times](https://www.musictimes.com/articles/108764/20250514/lil-wayne-allegedly-ended-relationship-evicted-denise-bidot-mothers-day.htm)) — her allegation.
+**Risk:** none; keep "reported/alleged" on the engagement and Bidot claims.
 
----
-## 2. Young Thug's Baby-Mama Math Is Crazier Than You Remember..
-**Alt title (SLOAN style):** Young Thug's Love Life: 6 Kids, a Famous Fiancée & the Fiancée Before Her
-**Score:** 59/100 — name 15 · depth 14 · peg 0 · DNA 10 · spine 8 · gap 10 · heat 2
-**Format:** The List (kids-count spine, like Neptune's NBA YoungBoy 35.7x)
-**Why now:** Young Thug proposed to Mariah the Scientist onstage at his Hometown Hero benefit concert on 16 Dec 2025 — one-year anniversary is in two days ([Uproxx](https://uproxx.com/music/young-thug-mariah-the-scientist-engaged-proposal), [Fox 5 Atlanta](https://www.fox5atlanta.com/news/young-thug-proposes-mariah-scientist-during-atlanta-concert)). No wedding date or pregnancy confirmed in anything found; he joked he "put a baby in" her (Nov 2025, [TMZ](https://www.tmz.com/2025/11/14/young-thug-boasts-getting-mariah-the-scientist-pregnant/)). Weak peg — verify whether anything newer exists before committing.
-**Why it lasts:** Family-count and "who are his baby mamas" searches are evergreen; Thug's name stays hot.
-**The spine:** The running kids total vs. number of mothers.
-**Comparable:** Neptune "The NBA YoungBoy List is CRAZIER Than You Remember" 100K, 35.7x — https://www.youtube.com/watch?v=DBJijdy0AX8 (same kids-with-many-women spine, a different man). No Thug list in the library; only a 0.36x news video. Not a 3x comparable on the same subject — no 🔥.
-**Thumbnail:** N05 Then & Now (alt N01 The List) · caption: "FAMILY MATH" · faces: Thug centre-left, Mariah and Jerrika right
-**Chapters (≈18 min):** cold open (the proposal) → spine → first child at 17 → Jerrika Karlae engagement (2015–2020) → mothers of his kids → Mariah (together since ~2021) → proposal → pattern.
-**Key facts (sourced):**
-- Most sources say six children; sources DISAGREE on the number of mothers (three vs four) and names ([Capital XTRA](https://www.capitalxtra.com/news/young-thug-kids-children-baby-mamas/), [Distractify](https://www.distractify.com/p/young-thug-baby-mamas), [Briefly](https://briefly.co.za/facts-lifehacks/celebrities-biographies/225867-young-thugs-kids-meet-6children-started-fathering-age-17)).
-- Jerrika Karlae: engaged 2015, split 2020 per one source ([Capital XTRA](https://www.capitalxtra.com/news/young-thug-kids-children-baby-mamas/)).
-- Mariah: together since 2021 per one outlet ([AOL](https://www.aol.com/lifestyle/young-thug-engaged-singer-mariah-160714683.html)); she said she wants marriage that "doesn't involve an obligation to a baby" early on ([Complex](https://www.complex.com/music/a/jaelaniturnerwilliams/mariah-the-scientist-wants-marriage-obligation-baby)).
-**Risk:** Mother names/count disputed. One mother is reported deceased (2022) — handle with care, source it from a major outlet. He had a RICO case: if mentioned, court records only. Do not centre any child.
+## 2. The Drake List Is More MESSY Than You Remember.. (Rihanna, Serena, the Rumors & the Women Who Said No)
+**Alt title (SLOAN style):** DRAKE'S LOVE LIFE: THE EXES, THE RUMORED BABY & THE WOMEN WHO DENIED HIM
+**Score:** 70/100 — name 20 · depth 20 · peg 0 · DNA 15 · spine 4 · gap 5 · heat 6
+**Format:** The List
+**Why now:** A cluster of unconfirmed items, none a hard peg: rumour that Drake could be the father of Keshia Chanté's first child after her pregnancy announcement (Capital XTRA, Oct 2026 — rumour only) ([link](https://www.capitalxtra.com/news/drake-ex-girlfriend-keshia-chante/)); Pinkchyu repeatedly declining him ([IBTimes](https://www.ibtimes.co.uk/drake-denied-pinkchyu-five-times-she-says-her-cats-leave-no-time-new-partner-1814909)); Sexyy Red dating questions (Sep 2026, no confirmation) ([Capital XTRA](https://www.capitalxtra.com/news/drake-dating-sexyy-red/)); manager denying he is married to Georgia Montour (Jan 2026) ([Capital XTRA](https://www.capitalxtra.com/news/drake-married-engaged-georgia-montour/)).
+**Why it lasts:** Biggest name on the board; a 15-year list that gets searched every time he is linked to someone.
+**The spine:** Weak so far — candidate: "every relationship is a rumour he never confirms." Needs proof in the subject file; do not script until one pattern holds across 4+ chapters.
+**Comparable:** Ryan Neptune "The Drake List is... CRAZY!!!..." 22K, 17.2 min, **2.15x** ([link](https://www.youtube.com/watch?v=VcjiATAjHao)); SLOAN "The Girlfriend That Drake and Scott Disick Don't Want You To Know About" 276K, 0.95x ([link](https://www.youtube.com/watch?v=aAEPt9NQvf0)). Below 3x → no 🔥.
+**Thumbnail:** M04 Cyan Arrow · caption: "THE PATTERN" or "HE CAN'T STOP" · faces: Drake centre-left, Rihanna / Serena small right
+**Chapters (≈20 min):** 0:00 cold open (the rumoured Chanté baby, flagged as unconfirmed) · 1:00 why now · 2:00–17:00 one chapter per partner from [Capital XTRA's full history](https://www.capitalxtra.com/artists/drake/news/girlfriend-dating-relationship-history/) and [Yahoo](https://ca.news.yahoo.com/drakes-dating-history-rihanna-jennifer-222020000.html) (Rihanna, Serena Williams, SZA, Jennifer Lopez, Baby M, Keshia Chanté — verify each) · 18:00 pattern
+**Key facts (sourced):** see links above. Gracie Bon claim he dated and "blackballed" her was shut down by Drake ([The News](https://www.thenews.com.pk/latest/1355502-drake-shuts-down-influencer-gracie-bons-claim-he-dated-blackballed-her)) — claim vs denial.
+**Risk:** two disputed/unconfirmed claims (Chanté baby rumour, Gracie Bon). Use only as "rumoured".
 
----
-## 3. The Offset List Is MESSIER Than You Remember.. (Cardi B, 3 Other Mothers & a Divorce That Won't End)
-**Alt title (SLOAN style):** Offset's TOXIC Love Life: Cheating, Baby Mamas & the Divorce He Wouldn't Sign
-**Score:** 58/100 — name 15 · depth 14 · peg 0 · DNA 10 · spine 8 · gap 5 · heat 6
-**Format:** The List / DARK History
-**Why now:** Divorce from Cardi B still unresolved/unclear in 2026 coverage: one March 2026 report says finalized, an April 2026 report says proceedings continue, and a court denied his DNA-test request for Cardi's baby with Stefon Diggs ([The Source, 11 Apr 2026](https://thesource.com/2026/04/11/court-order-revelation-judge-denies-offsets-dna-request-for-cardi-bs-newborn/), [Tribune, 15 Mar 2026](https://tribune.com.pk/story/2563509/offset-says-he-is-done-with-marriage-after-cardi-b-divorce-and-warns-men-about-commitment)). Sources conflict on whether the divorce is final — say that on screen. No news in the last 72h found.
-**Why it lasts:** Cardi–Offset is a top-searched hip-hop marriage; cheating + custody + tax-debt story is timeless.
-**The spine:** Repeated apologies after cheating, with kids by multiple women.
-**Comparable:** SLOAN "Cardi B's TOXIC Marriage to Offset is OVER" 272K, 1.23x — https://www.youtube.com/watch?v=xs_TOSovS_c; SLOAN "The TRUTH About CARDI B and OFFSET'S MESSY DIVORCE" 149K, 0.81x — https://www.youtube.com/watch?v=mKx9EQIU7oo. Under 3x — no 🔥. No Neptune Offset List.
-**Thumbnail:** S07 Split Verdict (alt M01 Age Tags) · caption: "CAUGHT AGAIN" · faces: Offset centre-left, Cardi right
-**Chapters (≈19 min):** cold open → spine → Shya L'amour (daughter, ~2015) → Oriel Jamie (son, 2015) → Cardi 2017 and kids (2018, 2021, 2024) → cheating years → divorce filing Aug 2024 → custody/spousal support/tax debt → 2026 status → pattern.
-**Key facts (sourced):**
-- Four known relationships with children per AOL: Shya L'amour (daughter), Oriel Jamie (son Kody, 2015), Cardi B (Kulture 2018, Wave 2021, Blossom 2024) ([AOL](https://www.aol.com/entertainment/many-kids-does-offset-meet-215934044.html)); outlets elsewhere say six children total — disputed, check.
-- Cardi filed for divorce Aug 2024; Offset requested joint custody and later spousal support ([The Source](https://thesource.com/2025/03/03/offset-moves-forward-with-divorce-requests-joint-custody-of-kids-with-cardi-b/), [Complex](https://www.complex.com/music/a/jaelaniturnerwilliams/offset-reportedly-asks-cardi-b-spousal-support-divorce)).
-- Paid ~$1.5M tax lien Jan 2026 ([The Source](https://thesource.com/2026/01/19/offset-clears-major-irs-debt-tax-issues/)).
-- Offset has said he regrets "stepping out" on Cardi ([AOL](https://www.aol.com/entertainment/offset-admits-regrets-over-stepping-065041338.html)). Melanie Jayda link is rumour only ([Hola](https://www.hola.com/us/celebrities/20250103739063/cardi-bs-ex-offset-new-relationship-amid-divorce)).
-**Risk:** Overlaps with SLOAN videos on the Cardi divorce. Ongoing legal matter: court records only for divorce terms; settlement figures are unconfirmed gossip. Do not show or centre his children.
+## 3. The Future List Is Crazier Than You Remember.. (Baby-Mama Math, Paternity Suits & the Child Support Fights)
+**Alt title (SLOAN style):** The DARK History of Future's Relationships (PATERNITY SUITS, DENIED CHILDREN & THE EX WHO WANTED HIM JAILED)
+**Score:** 67/100 — name 15 · depth 20 · peg 0 · DNA 15 · spine 10 · gap 5 · heat 2
+**Format:** The List / Dark History (court records only for the suits)
+**Why now:** Paternity suit from ex Layla Sanad filed in Florida (TMZ, 15 Apr 2026): seeks paternity, support, two years retroactive; Future says he pays $3,500/month and moved to shift the case to Arizona ([TMZ](https://www.tmz.com/2026/04/15/future-dealt-paternity-lawsuit-by-his-ex/), [The Source](https://thesource.com/2026/04/17/rapper-future-faces-new-paternity-suit-over-alleged-9th-child/)); another baby mama says he hasn't seen their son in 16 months (TMZ, 16 Apr) ([link](https://www.tmz.com/2026/04/16/futures-baby-mama-slams-him-for-allegedly-not-seeing-son/)). No newer development found — peg is 8 months old.
+**Why it lasts:** "Kids-per-partner running total" is the cleanest spine in the niche; Neptune's Future video is a proven 6x.
+**The spine:** The running count of children and the repeated custody/support court fights.
+**Comparable:** Ryan Neptune "The Future List Is More TOXIC Than You Remember.." 105K, 16.5 min, **6.18x** ([link](https://www.youtube.com/watch?v=NUyy5hFcXPs)). Proven demand; re-angle with 2026 suits + Ciara/Brittni Mealy/Eliza Seraphin chapters.
+**Thumbnail:** N08 Era Card (or X01 Scoreboard for the kids count) · caption: "HE DENIED IT" · faces: Future, 2–3 mothers small
+**Chapters (≈20 min):** 0:00 cold open — the running kid count · 1:00 why now (Sanad suit) · 2:00–17:00 one chapter per mother (Eliza Seraphin dispute, Brittni Mealy $5,000/mo order and contempt request per [Black Enterprise](https://blackenterprise.com/futures-child-support-for-5k-month) / [HNHH](https://www.hotnewhiphop.com/986741-futures-ex-girlfriend-demands-he-face-jail-time), Layla Sanad — verify, plus Ciara) · 18:00 pattern
+**Key facts (sourced):** see links. The exact number of children varies by outlet (Distractify says 8 baby mamas, HNHH has a "complete guide") — pick one sourced number in the subject file ([Distractify](https://www.distractify.com/p/how-many-baby-mamas-does-future-have), [HNHH](https://www.hotnewhiphop.com/169927-futures-baby-mamas-a-complete-guide-news)).
+**Risk:** legal-ish: use court filings and "alleged"; Future has denied paternity claims in the past ([Yahoo](https://www.yahoo.com/entertainment/rapper-future-denies-fathering-7th-163838893.html)).
 
----
 ## Reserves
-- **Gunna** (~56): split from Briana Monique reported ~7–8 Dec 2026 ("I'm better by myself"); cause and exact date unconfirmed ([Capital XTRA](https://www.capitalxtra.com/news/gunna-splits-girlfriend-briana-monique/), [Complex](https://www.complex.com/pop-culture/a/backwoodsaltar/briana-monique-gunna-breakup-instagram)). Freshest peg of the day but thin depth; untouched by competitors. Wait for more history.
-- **Chance the Rapper** (~42): announced third daughter Hayli 15 Nov 2026; mother not publicly identified; divorce from Kirsten Corley announced Apr 2024 ([TheGrio](https://thegrio.com/2026/11/16/chance-the-rapper-welcomes-daughter-hayli/), [Capital XTRA](https://www.capitalxtra.com/news/chance-the-rapper-new-girlfriend-baby-mama-kids/)). Peg is 4 weeks old and the story is thin.
-- **Meek Mill** (~40): no 2026 peg found; Milan Harris split July 2020, Nicki Minaj 2015–17; Neptune video only 0.17x ([Essence](https://essence.com/love/meek-mill-milan-harris-break-up)).
+- **Ray J** (~54 after −10 legal penalty): freshest peg of all — Princess Love told him on a 9 Dec 2026 Kick stream she's ready to divorce, days after a 24 Nov livestream incident with Celina Powell ([Baller Alert](https://balleralert.com/9d7m), [Bollywood Shaadis](https://www.bollywoodshaadis.com/articles/princess-love-ray-j-divorce-87508)); ongoing Kardashian/Jenner lawsuit ([AOL](https://www.aol.com/articles/kim-kardashian-ray-j-legal-164322786.html)); Nov 2025 arrest after a livestream dispute, court date reportedly 19 Dec (year unclear) ([BET](https://www.bet.com/article/nd4lxy/ray-j-arrested-after-thanksgiving-livestream-turns-violent)) → court records only. Neptune "The Ray J List" 26K, **2.0x** ([link](https://www.youtube.com/watch?v=1oDH1Cq-R3c)). Best news-driven option if the creator accepts the legal constraints.
+- **Shia LaBeouf** (~59): Mia Goth filed 6/7 Oct 2026 (separation date listed 28 Jul 2025; asks custody of their 4-year-old) ([ABC/AP](https://abcnews.com/Entertainment/wireStory/mia-goth-files-divorce-shia-labeouf-10-years-137080615)); FKA twigs suit, Sia claims, June 2026 plea to three counts of simple battery → court records only. Untouched by competitors. Actor, so a different audience.
+- **Soulja Boy** (~54): Jackilyn Martinez asks sole custody + $75,000 (TMZ 4 Dec 2026) ([TMZ](https://www.tmz.com/2026/12/04/soulja-boy-baby-mama-jackilyn-confirms-dna-test/), [Complex](https://www.complex.com/music/a/treyalston/soulja-boy-son-once-2026)); untouched by competitors; thin depth.
+- **Tyga** (~50): People-sourced report of Madelaine Petsch split ~12 Nov 2026 ([Entertainment Now](https://entertainmentnow.com/celebrity/tyga-madelaine-petsch-breakup/)); Neptune's Tyga List only 0.61x ([link](https://www.youtube.com/watch?v=gh2vnfgmGXs)) — weak demand.
+- **Gunna** (~56): split from Briana Monique reported 7–8 Dec (still unconfirmed by either) ([Capital XTRA](https://www.capitalxtra.com/news/gunna-splits-girlfriend-briana-monique/)); already a reserve on 14 Dec.
