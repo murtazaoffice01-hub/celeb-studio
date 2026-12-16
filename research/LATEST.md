@@ -1,60 +1,67 @@
-# Latest research — 2026-12-15 (PKT)
+# LATEST — research 2026-12-16 (PKT)
 
-> Data note: `tools/collect.py` returned 0 items again (agent proxy blocks Reddit, Google News RSS, YouTube feeds, TMZ, etc.), and WebFetch could not open article pages. Everything below comes from ~35 WebSearch result summaries only — **article bodies were not opened**, so every date and detail needs a quick check against the linked source before scripting. No pick today has a news peg inside the last 72h, so all three are evergreen picks; none reached 75, so no 🔥. Scores are not view guarantees.
 
-## 1. The Lil Wayne List Is Crazier Than You Remember.. (Age Gap, Engagements & the Women He Keeps Replacing)
-**Alt title (SLOAN style):** The DARK History of Lil Wayne's Relationships (DENISE, MADI & THE ENGAGEMENT HE DENIED, THEN CONFIRMED)
-**Score:** 71/100 — name 15 · depth 20 · peg 0 · DNA 15 · spine 10 · gap 5 · heat 6
-**Format:** The List (re-angle of a proven Neptune hit)
-**Why now:** Wayne, 44, introduced 23-year-old Madi Cannon as his "fiancée" on a FaceTime call (~29 Sep 2026) after saying in a 5 Jul video he was not engaged and that they had split ([theGrio](https://thegrio.com/2026/09/29/lil-wayne-engaged-madi-cannon/), [The Source](https://thesource.com/2026/09/30/lil-wayne-announces-engagement-to-23-year-old-madi-cannon-on-social-media-months-after-denying-it/), [Just Jared, 6 Jul](https://www.justjared.com/2026/07/06/lil-wayne-confirms-split-from-madi-cannon-shuts-down-engagement-rumors/)). Ring reveal and wedding-performer comments followed ([HNHH](https://www.hotnewhiphop.com/1012875-lil-wayne-madi-cannon-engagement-ring), [Complex](https://www.complex.com/music/a/alex-ocho/lil-wayne-anita-baker-wedding-performer)). Peg is ~11 weeks old: no 72h peg found.
-**Why it lasts:** Many documented partners across 20+ years, a fiancée/denial/fiancée loop, and a built-in age-gap hook.
-**The spine:** "The engagement he denies, then confirms" + the widening age gap (44 vs 23). Must be checked against the full timeline in the subject file before use.
-**Comparable:** Ryan Neptune, "The Lil Wayne List is Crazier Than You Think.." — 103K views, 20.4 min, **6.06x** ([link](https://www.youtube.com/watch?v=eBnz8JYpV08)). Wayne's non-list SLOAN video "Lil Wayne's NASTY Relationship with Birdman" 537K, 2.08x ([link](https://www.youtube.com/watch?v=nqB-u2QsXWM)). Date of the Neptune video not in our CSV — if recent, re-angle harder.
-**Thumbnail:** M01 Age Tags · caption: "NEVER OVER 25" (only if the file proves it; alt "THE ENGAGEMENT") · faces: Wayne big, Madi Cannon, Denise Bidot small
+> **Data caveat:** the collector and article fetches were blocked, so this run used ~30 web-search summaries only. No candidate has a verified news peg from the last 72 hours, so no pick scores 75+ and **none is marked 🔥**. Scores are estimates, not view guarantees.
+
+## 1. Justin Bieber's MESSY Love Life: Selena, Hailey & the Divorce Rumors That Never Stop
+**Alt title (Neptune style):** The Justin Bieber List Is MESSIER Than You Remember..
+**Score:** 70/100 — name 20 · depth 14 · peg 0 · DNA 10 · spine 6 · gap 10 · heat 10
+**Format:** The List / Inside
+**Why now:** Divorce rumours keep resurfacing — latest wave in Oct 2026 after a tense-looking clip; couple marked 8th anniversary 13 Sep; no split announced and sources are anonymous/fan speculation (IBTimes https://www.ibtimes.co.uk/justin-hailey-bieber-clip-divorce-speculation-1824130 · https://www.ibtimes.co.uk/justin-hailey-bieber-marriage-therapy-claims-unconfirmed-1824967 · https://www.thenews.com.pk/latest/1343350-justin-bieber-and-wife-hailey-address-ongoing-marriage-rumors). Peg is >7 days old, so 0.
+**Why it lasts:** Selena-vs-Hailey is permanent Google/YouTube search demand; a chronological list (Selena on-off years → Hailey marriage) re-ranks whenever a new rumour hits.
+**The spine:** The Selena Gomez shadow — every new relationship gets measured against her (comparison pattern); keep as a *weak* spine until more rows are sourced.
+**Comparable:** SLOAN "EXPOSING Justin Bieber's SECRET Son with Kourtney Kardashian" — 954K, 4.15x outlier (https://www.youtube.com/watch?v=40H3yz_3m3A). That is a rumour video; it proves Bieber name-demand, not the List format. No Neptune Bieber List → gap.
+**Thumbnail:** S04 Circle the Clue (alt M03 Young vs Old Inset) · caption: "IT NEVER ENDS" · faces: Justin big, Selena + Hailey smaller
 **Chapters (≈20 min):**
-  0:00 cold open — "I'm marrying this one" after denying it on 5 Jul
-  1:00 why now + the engagement loop and age gap
-  2:00 early years — partners and kids (fill from subject file; sources needed)
-  … one chapter per relationship, chronological
-  14:00 Denise Bidot (began 2019, reportedly ended Mother's Day 2025 per her claim)
-  16:00 Madi Cannon: May 2026 report → July denial/split → Sept "fiancée" → ring
-  18:00 the pattern + open question
+  0:00 cold open — the divorce rumour that returns every few months
+  1:00 why now + the spine
+  2:00 Selena Gomez era (on-off) — needs sources
+  6:00 the gap years / other linked women — needs sources
+  10:00 Hailey Baldwin — engagement, 2018 wedding (anniversary 13 Sep)
+  15:00 2024–26 rumour cycles and denials
+  18:00 the pattern + where he is now
 **Key facts (sourced):**
-- Reported secret engagement to a woman in her 20s from Indiana, late May 2026 (TMZ via [XXL](https://www.xxlmag.com/lil-wayne-secretly-engaged-woman-indiana/)); unconfirmed by Wayne at the time.
-- 5–6 Jul 2026: Wayne said they split / not engaged ([Just Jared](https://www.justjared.com/2026/07/06/lil-wayne-confirms-split-from-madi-cannon-shuts-down-engagement-rumors/), [Complex](https://www.complex.com/music/a/backwoodsaltar/lil-wayne-denies-engagement-breakup)).
-- Late Sep 2026: calls her his fiancée ([theGrio](https://thegrio.com/2026/09/29/lil-wayne-engaged-madi-cannon/)). Sources disagree on timing of reconciliation — none give a date.
-- Denise Bidot claimed he ended it on Mother's Day 2025 ([Music Times](https://www.musictimes.com/articles/108764/20250514/lil-wayne-allegedly-ended-relationship-evicted-denise-bidot-mothers-day.htm)) — her allegation.
-**Risk:** none; keep "reported/alleged" on the engagement and Bidot claims.
+- Eight-year wedding anniversary 13 Sep 2026; no separation announced — https://www.ibtimes.co.uk/justin-hailey-bieber-marriage-therapy-claims-unconfirmed-1824967
+- Mar 2026 they pushed back on rumours with an Instagram photo — https://www.ibtimes.co.uk/justin-bieber-hailey-bieber-divorce-rumours-explained-why-2022-podcast-clip-sparked-new-1789287 (see snippet; date from search summary)
+- Prenup claim (Feb 2026) rests on anonymous sources — treat as unverified.
+**Risk:** one disputed claim class — all divorce talk is **alleged/unconfirmed**; script must say so. Selena/Hailey rows need links before scripting.
 
-## 2. The Drake List Is More MESSY Than You Remember.. (Rihanna, Serena, the Rumors & the Women Who Said No)
-**Alt title (SLOAN style):** DRAKE'S LOVE LIFE: THE EXES, THE RUMORED BABY & THE WOMEN WHO DENIED HIM
-**Score:** 70/100 — name 20 · depth 20 · peg 0 · DNA 15 · spine 4 · gap 5 · heat 6
+## 2. The Pete Davidson List Is CRAZIER Than You Remember.. (Ariana, Kim & the Ex Who Says She's Parenting Alone)
+**Alt title (SLOAN style):** The DARK Side of Pete Davidson's Relationships (ENGAGED IN WEEKS, DUMPED, AND A BABY AT THE END)
+**Score:** 69/100 — name 15 · depth 20 · peg 0 · DNA 10 · spine 8 · gap 10 · heat 6
 **Format:** The List
-**Why now:** A cluster of unconfirmed items, none a hard peg: rumour that Drake could be the father of Keshia Chanté's first child after her pregnancy announcement (Capital XTRA, Oct 2026 — rumour only) ([link](https://www.capitalxtra.com/news/drake-ex-girlfriend-keshia-chante/)); Pinkchyu repeatedly declining him ([IBTimes](https://www.ibtimes.co.uk/drake-denied-pinkchyu-five-times-she-says-her-cats-leave-no-time-new-partner-1814909)); Sexyy Red dating questions (Sep 2026, no confirmation) ([Capital XTRA](https://www.capitalxtra.com/news/drake-dating-sexyy-red/)); manager denying he is married to Georgia Montour (Jan 2026) ([Capital XTRA](https://www.capitalxtra.com/news/drake-married-engaged-georgia-montour/)).
-**Why it lasts:** Biggest name on the board; a 15-year list that gets searched every time he is linked to someone.
-**The spine:** Weak so far — candidate: "every relationship is a rumour he never confirms." Needs proof in the subject file; do not script until one pattern holds across 4+ chapters.
-**Comparable:** Ryan Neptune "The Drake List is... CRAZY!!!..." 22K, 17.2 min, **2.15x** ([link](https://www.youtube.com/watch?v=VcjiATAjHao)); SLOAN "The Girlfriend That Drake and Scott Disick Don't Want You To Know About" 276K, 0.95x ([link](https://www.youtube.com/watch?v=aAEPt9NQvf0)). Below 3x → no 🔥.
-**Thumbnail:** M04 Cyan Arrow · caption: "THE PATTERN" or "HE CAN'T STOP" · faces: Drake centre-left, Rihanna / Serena small right
-**Chapters (≈20 min):** 0:00 cold open (the rumoured Chanté baby, flagged as unconfirmed) · 1:00 why now · 2:00–17:00 one chapter per partner from [Capital XTRA's full history](https://www.capitalxtra.com/artists/drake/news/girlfriend-dating-relationship-history/) and [Yahoo](https://ca.news.yahoo.com/drakes-dating-history-rihanna-jennifer-222020000.html) (Rihanna, Serena Williams, SZA, Jennifer Lopez, Baby M, Keshia Chanté — verify each) · 18:00 pattern
-**Key facts (sourced):** see links above. Gracie Bon claim he dated and "blackballed" her was shut down by Drake ([The News](https://www.thenews.com.pk/latest/1355502-drake-shuts-down-influencer-gracie-bons-claim-he-dated-blackballed-her)) — claim vs denial.
-**Risk:** two disputed/unconfirmed claims (Chanté baby rumour, Gracie Bon). Use only as "rumoured".
+**Why now:** Not a 72h peg. Latest verified: daughter Scottie born 12 Dec 2025 (one-year mark this week); split from Elsie Hewitt reported May 2026; Hewitt's TikTok claims of parenting alone, his camp denies (https://thedailybeast.com/obsessed/pete-davidson-splits-from-partner-elsie-hewitt-5-months-after-welcoming-first-child/ · https://www.ibtimes.co.uk/pete-davidson-fury-kim-kardashians-ex-breaks-silence-after-elsie-hewitt-claimed-shes-paying-his-1797651); Aug 2026 report he is dating again (https://www.hola.com/us/celebrities/20260804916437/pete-davidson-dating-again-brooks-nader-sister-sarah-jane/).
+**Why it lasts:** A-list ex roster is fixed history (Carly Aquilino, Cazzie David, Ariana Grande, Kate Beckinsale, Margaret Qualley, Kaia Gerber, Phoebe Dynevor, Kim Kardashian, Chase Sui Wonders, Madelyn Cline, Elsie Hewitt — per https://www.aol.com/news/pete-davidson-dating-history-ariana-114431533.html and https://www.etonline.com/pete-davidsons-star-studded-dating-history-a-complete-timeline-134989).
+**The spine:** Famous partner → short relationship → fast next name; 10+ names in ~10 years, ending in his first child.
+**Comparable:** Untouched as a List by Neptune. SLOAN has only gossip roundups mentioning him (best 306K / 0.99x, https://www.youtube.com/watch?v=TmKKzcpc8kM) — so no proven 3x outlier.
+**Thumbnail:** X05 Blank Space (alt S10 Mugshot Energy) · caption: "THE ROSTER" · faces: Pete centre, Ariana + Kim right
+**Chapters (≈20 min):**
+  0:00 cold open — engaged to Ariana within weeks (2018)
+  1:00 why now + the spine
+  2:00 2015–16 Carly Aquilino, Cazzie David
+  5:00 2018 Ariana Grande
+  8:00 2019 Kate Beckinsale, Margaret Qualley, Kaia Gerber
+  11:00 2021 Phoebe Dynevor → Kim Kardashian (Nov 2021–Aug 2022)
+  14:00 2023 Chase Sui Wonders, Madelyn Cline rumour
+  16:00 2025–26 Elsie Hewitt, baby Scottie, the split and the dispute
+  18:00 the pattern + where he is now
+**Key facts (sourced):** dates above from the two timeline links; Scottie born 12 Dec 2025 and split reported May 2026 per Daily Beast link; Kim relationship Nov 2021–Aug 2022 per Yahoo timeline https://www.yahoo.com/entertainment/history-pete-davidsons-star-studded-210007573.html (search summary). Exact ages/dates of earlier rows still need source checking.
+**Risk:** Elsie Hewitt claims vs his camp's denial — present both as **alleged / denied**; no minors as focus (baby is context only, never the focus).
 
-## 3. The Future List Is Crazier Than You Remember.. (Baby-Mama Math, Paternity Suits & the Child Support Fights)
-**Alt title (SLOAN style):** The DARK History of Future's Relationships (PATERNITY SUITS, DENIED CHILDREN & THE EX WHO WANTED HIM JAILED)
-**Score:** 67/100 — name 15 · depth 20 · peg 0 · DNA 15 · spine 10 · gap 5 · heat 2
-**Format:** The List / Dark History (court records only for the suits)
-**Why now:** Paternity suit from ex Layla Sanad filed in Florida (TMZ, 15 Apr 2026): seeks paternity, support, two years retroactive; Future says he pays $3,500/month and moved to shift the case to Arizona ([TMZ](https://www.tmz.com/2026/04/15/future-dealt-paternity-lawsuit-by-his-ex/), [The Source](https://thesource.com/2026/04/17/rapper-future-faces-new-paternity-suit-over-alleged-9th-child/)); another baby mama says he hasn't seen their son in 16 months (TMZ, 16 Apr) ([link](https://www.tmz.com/2026/04/16/futures-baby-mama-slams-him-for-allegedly-not-seeing-son/)). No newer development found — peg is 8 months old.
-**Why it lasts:** "Kids-per-partner running total" is the cleanest spine in the niche; Neptune's Future video is a proven 6x.
-**The spine:** The running count of children and the repeated custody/support court fights.
-**Comparable:** Ryan Neptune "The Future List Is More TOXIC Than You Remember.." 105K, 16.5 min, **6.18x** ([link](https://www.youtube.com/watch?v=NUyy5hFcXPs)). Proven demand; re-angle with 2026 suits + Ciara/Brittni Mealy/Eliza Seraphin chapters.
-**Thumbnail:** N08 Era Card (or X01 Scoreboard for the kids count) · caption: "HE DENIED IT" · faces: Future, 2–3 mothers small
-**Chapters (≈20 min):** 0:00 cold open — the running kid count · 1:00 why now (Sanad suit) · 2:00–17:00 one chapter per mother (Eliza Seraphin dispute, Brittni Mealy $5,000/mo order and contempt request per [Black Enterprise](https://blackenterprise.com/futures-child-support-for-5k-month) / [HNHH](https://www.hotnewhiphop.com/986741-futures-ex-girlfriend-demands-he-face-jail-time), Layla Sanad — verify, plus Ciara) · 18:00 pattern
-**Key facts (sourced):** see links. The exact number of children varies by outlet (Distractify says 8 baby mamas, HNHH has a "complete guide") — pick one sourced number in the subject file ([Distractify](https://www.distractify.com/p/how-many-baby-mamas-does-future-have), [HNHH](https://www.hotnewhiphop.com/169927-futures-baby-mamas-a-complete-guide-news)).
-**Risk:** legal-ish: use court filings and "alleged"; Future has denied paternity claims in the past ([Yahoo](https://www.yahoo.com/entertainment/rapper-future-denies-fathering-7th-163838893.html)).
+## 3. The Kanye West List Is CRAZIER Than You Remember.. (Kim, Bianca & the Marriage Nobody Can Read)
+**Alt title (SLOAN style):** The DARK History of Kanye West's Relationships (KIM, BIANCA & THE DIVORCE RUMORS HE KEEPS DENYING)
+**Score:** 69/100 — name 20 · depth 20 · peg 0 · DNA 10 · spine 8 · gap 5 · heat 6
+**Format:** The List / Dark History
+**Why now:** No verified 72h peg. 2026 pattern of divorce/reunion rumours with his rep denying them (https://www.aol.com/kanye-west-bianca-censori-reportedly-213932040.html); Kim–Bianca parenting spat (https://tribune.com.pk/story/2591113/bianca-censori-fires-back-at-kim-kardashian-over-kanye-west-parenting-drama); a Bolnews page headed 2 Dec 2026 reports a reconciliation — **date not verifiable** (https://www.bolnews.com/entertainment/kanye-west-reunites-with-bianca-censori-as-shocking-allegations-surface).
+**Why it lasts:** Highest-name subject in the niche; marriages, custody and public meltdowns keep generating search demand.
+**The spine:** Each relationship ends or wobbles after a public controversy; the current marriage has been "reportedly over" several times since Feb 2025.
+**Comparable:** Neptune "The Kanye 'YE' West List is CRAZIER than You Remember..." — 4.8K views, 1.37x (https://www.youtube.com/watch?v=UXxd7vN-5yk): modest, so demand is proven only lightly; re-angle needed (newer chapters, tighter spine).
+**Thumbnail:** N08 Era Card (alt M05 Carousel Cover) · caption: "THE COUNT" · faces: Ye centre, Kim + Bianca right
+**Chapters (≈20 min):** cold open (a denied divorce) → why now → early relationships (needs sourcing) → Kim Kardashian marriage and divorce → custody fights → Bianca Censori marriage → 2025–26 rumours and denials → pattern.
+**Key facts (sourced):** rep denies divorce reports (AOL link above); Feb 2026 Bianca publicly defended him against Kim's claims he hadn't seen the kids (Tribune link above, via search summary); custody arrangement is described inconsistently across sources (joint vs Kim primary) — **say sources disagree**.
+**Risk:** controversial subject (antisemitism backlash, bans) — keep to relationships; marriage-date sources disagree (Dec 2022 vs Jan 2023); no court filing found for divorce.
 
 ## Reserves
-- **Ray J** (~54 after −10 legal penalty): freshest peg of all — Princess Love told him on a 9 Dec 2026 Kick stream she's ready to divorce, days after a 24 Nov livestream incident with Celina Powell ([Baller Alert](https://balleralert.com/9d7m), [Bollywood Shaadis](https://www.bollywoodshaadis.com/articles/princess-love-ray-j-divorce-87508)); ongoing Kardashian/Jenner lawsuit ([AOL](https://www.aol.com/articles/kim-kardashian-ray-j-legal-164322786.html)); Nov 2025 arrest after a livestream dispute, court date reportedly 19 Dec (year unclear) ([BET](https://www.bet.com/article/nd4lxy/ray-j-arrested-after-thanksgiving-livestream-turns-violent)) → court records only. Neptune "The Ray J List" 26K, **2.0x** ([link](https://www.youtube.com/watch?v=1oDH1Cq-R3c)). Best news-driven option if the creator accepts the legal constraints.
-- **Shia LaBeouf** (~59): Mia Goth filed 6/7 Oct 2026 (separation date listed 28 Jul 2025; asks custody of their 4-year-old) ([ABC/AP](https://abcnews.com/Entertainment/wireStory/mia-goth-files-divorce-shia-labeouf-10-years-137080615)); FKA twigs suit, Sia claims, June 2026 plea to three counts of simple battery → court records only. Untouched by competitors. Actor, so a different audience.
-- **Soulja Boy** (~54): Jackilyn Martinez asks sole custody + $75,000 (TMZ 4 Dec 2026) ([TMZ](https://www.tmz.com/2026/12/04/soulja-boy-baby-mama-jackilyn-confirms-dna-test/), [Complex](https://www.complex.com/music/a/treyalston/soulja-boy-son-once-2026)); untouched by competitors; thin depth.
-- **Tyga** (~50): People-sourced report of Madelaine Petsch split ~12 Nov 2026 ([Entertainment Now](https://entertainmentnow.com/celebrity/tyga-madelaine-petsch-breakup/)); Neptune's Tyga List only 0.61x ([link](https://www.youtube.com/watch?v=gh2vnfgmGXs)) — weak demand.
-- **Gunna** (~56): split from Briana Monique reported 7–8 Dec (still unconfirmed by either) ([Capital XTRA](https://www.capitalxtra.com/news/gunna-splits-girlfriend-briana-monique/)); already a reserve on 14 Dec.
+- **Travis Scott (64)** — Kylie + Tyla rumour + cheating claims; no verified peg, mostly unconfirmed.
+- **Gunna (56)** — freshest peg (Briana Monique split, 7–8 Dec, unconfirmed) but thin depth.
+- **Chance the Rapper (52)** — daughter Hayli 15 Nov, mother unnamed; depth thin.
