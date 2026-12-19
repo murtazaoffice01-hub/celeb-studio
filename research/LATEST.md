@@ -1,52 +1,56 @@
-# LATEST — research date 2026-12-18 (Pakistan time)
+# LATEST — research date 2026-12-19 (Pakistan time)
 
-> **Data-quality note (read first):** `collect.py` returned 0 items again (40 sources blocked by the proxy: Reddit, Google Trends/News, TMZ, Vibe, HollywoodLife etc.) and WebFetch could not reach TMZ, The Fader or AOL. All facts below come from ~34 WebSearch result summaries, not opened pages, and many results were undated. **Open every linked page and verify figures/dates before anything goes in a script.** Search surfaced almost nothing inside the last 72 hours, so no pick has a fresh peg and **nothing reaches 🔥** (needs 75+ and a 3x comparable). Scores are conservative judgement calls, not view guarantees. Not repeated from produced.md or the last 14 days of top3.md.
+> **Data-quality note (read first):** `collect.py` returned 0 items again (40 sources blocked by the proxy) and ~36 WebSearch summaries were the only signal; pages were not opened and many results are undated. **Open every linked page and verify dates/figures before anything goes in a script.** There is no fresh 72-hour peg for any pick, so **no 🔥 today**. Scores are judgement calls, never a view guarantee.
 
-## 1. Ne-Yo's Love Life Is WILD.. (The Wife, the Secret Babies & the 4 Girlfriends He Calls "One Relationship")
-**Alt title (Neptune style):** The Ne-Yo List Is CRAZIER Than You Remember..
-**Score:** 66/100 — name 15 · depth 14 · peg 3 · DNA 15 · spine 8 · gap 5 · heat 6
-**Format:** The List / Inside
-**Why now:** No 72-hour peg. Ongoing 2026 coverage of his polyamorous setup: TMZ (14 Jan 2026) on how it works ([TMZ](https://www.tmz.com/2026/01/14/neyo-polyamorous-relationship-dating-sherri-show/)), Complex "one relationship, three girlfriends" ([Complex](https://www.complex.com/music/a/jaelaniturnerwilliams/ne-yo-one-relationship-three-girlfriends)), more in April–May 2026 ([Tribune](https://tribune.com.pk/story/2539334/ne-yo-explains-polyamorous-relationship-rules), [MB](https://mb.com.ph/2026/05/12/ne-yo-opens-up-about-polyamorous-relationship-people-dont-understand-it)). One report says dancer Brionna Williams has left the group, making it three (undated, single source — verify) ([Daily/ABC affiliate syndication](https://abcnews4.com/news/entertainment/grammy-winner-with-three-girlfriends-reveals-if-they-can-date-other-guys)).
-**Why it lasts:** "Marriage → secret babies → divorce → four girlfriends" is a complete arc, and the polyamory angle keeps getting re-covered.
-**The spine:** Every chapter is a woman *added* before the last one is formally closed (child outside the marriage → divorce → "one relationship, many partners"). Viewer predicts "who's next?" by chapter 3.
-**Comparable:** Ryan Neptune "NE-YO's Dating List is Just WILD!.." 5.2K views, 20.9 min, **1.86x** — https://www.youtube.com/watch?v=kM2UkMqYFrc. Only mild demand: the old video is small, so the 2026 polyamory chapter is the new angle. Not a 3x comparable → no 🔥.
-**Thumbnail:** S08 Headline Stack (alt S02 Flames) · caption: "EVERY SINGLE ONE" or "2 WOMEN" · faces: Ne-Yo big; 3 stacked headlines behind; no children
-**Chapters (≈20 min):** 0:00 cold open ("I'm not in three relationships, I'm in one relationship with three people") → 1:00 why now + the spine → early years / Monyetta Shaw era (verify before use) → Crystal Renay marriage (2016–2023) → 2022 divorce filing alleging a child with another woman → 2023 divorce finalised, support terms → the other mother(s) and custody filings → the polyamory era: names, rules, "I did not demand exclusivity, they offered it" → 2026 update → the pattern.
+## 1. The Usher List Is MESSIER Than You Remember.. (Re-Angle: Chris Brown's Tour Partner, Tameka, the Kids & the Women Who Came After)
+**Alt title (SLOAN style):** The DARK History of Usher's Relationships (THE MARRIAGE, THE CUSTODY WAR and THE QUIET RESET)
+**Score:** 71/100 — name 15 · depth 20 · peg 9 · DNA 10 · spine 6 · gap 5 · heat 6
+**Format:** The List
+**Why now:** Usher and Chris Brown's co-headlining "R&B Tour" wrapped Dec 11 in Tampa (some date details disagree between outlets), keeping both in the news: https://newsroom.livenation.com/news/usher-and-chris-brown-reveal-dates-for-2026-co-headlining-stadium-tour/ · https://www.iheart.com/content/2026-04-14-chris-brown-usher-reveal-dates-for-massive-joint-stadium-tour/. GMA also lists "Usher welcomes a baby girl with girlfriend Jenn Goicoechea" as a related headline (date unverified): https://goodmorningamerica.com/culture/story/usher-chris-brown-announce-joint-tour-riding-motorcycles-131925000
+**Why it lasts:** A multi-decade R&B icon with multiple marriages/partners and children; searchable forever, and it is a re-angle of a proven format.
+**The spine:** (needs verifying in sources) the pattern of how each relationship ended and what it cost him publicly. Weak until sourced — score reflects that.
+**Comparable:** Ryan Neptune "The Usher List is MESSIER than You Remember.." — 31K, 7.38x, https://www.youtube.com/watch?v=Nx_-Q21CtKw. Proven demand → re-angle with newer events and more depth, don't clone.
+**Thumbnail:** N05 Then & Now (alt N03 Was It Love) · caption: "THE FULL LIST" · faces: Usher then/now + 2 partners
+**Chapters (≈20 min):** cold open (most shocking fact, to be sourced) → tour peg + spine → partners year by year → custody/marriage fallout → where he is now.
 **Key facts (sourced):**
-- Crystal Smith (Crystal Renay) filed for divorce in 2022 alleging he fathered a child with a "paramour"; divorce finalised Jan 2023 with $12,000/month for three children and $5,000/month alimony for three years, per reports ([AOL](https://www.aol.com/news/ne-yo-wife-crystal-smith-222203298.html), [Atlanta Black Star](https://atlantablackstar.com/2023/02/02/that-aint-enough-money-for-all-the-shyt-he-did-ne-yo-and-crystal-smiths-divorce-is-officially-finalized-singer-ordered-to-pay-smith-a-lump-sum-of-1-6-million/)). Parenting plan sealed.
-- Mother of his youngest son filed for custody/child support in June 2023 ([Atlanta Black Star](https://atlantablackstar.com/2023/06/28/makes-two-side-babies-only-to-fight-in-court-with-the-side-chick-ne-yos-alleged-mistress-files-for-primary-custody-and-child-support-of-their-two-children-in-response-to-the-singers-requests/)). Names/ages of those children: don't centre them.
-- Girlfriends introduced publicly: Arielle Hill, Brionna Williams, Cristina, Moneii (per search summary of a Capital/Hello-style report) ([Hello](https://hellomagazine.com/brides/820014/ne-yo-four-girlfriends-photos-comments-polyamorous-relationship)); he says he doesn't demand their exclusivity ([Sportskeeda](https://sportskeeda.com/us/music/news-i-demand-exclusivity-offered-it-ne-yo-clarifies-4-girlfriends-allowed-date-men)).
-**Risk:** Children are minors: facts only, no photos. Affair/"paramour" claims came from his ex-wife's filing — say "alleged in her filing". Don't name women not named in reliable sources.
+- Tour with Chris Brown, 33 dates, June 26 Denver – Dec 11 Tampa: https://newsroom.livenation.com/news/usher-and-chris-brown-reveal-dates-for-2026-co-headlining-stadium-tour/
+- Girlfriend Jenn Goicoechea, new baby girl (headline only, date unverified): GMA link above
+- Everything else (marriages, exes, kids) must be sourced in `library/subjects/usher.md` before scripting — I did not verify it today.
+**Risk:** none known; avoid alleged items without a court record or on-record statement.
 
-## 2. The Trey Songz List Is MESSIER Than You Remember.. (Lori Harvey, Khloé, the Accusations & the Arrests)
-**Alt title (SLOAN style):** The DARK History of Trey Songz's Relationships (LORI HARVEY, THE ABORTION CLAIM & THE NIGHTCLUB ARRESTS)
-**Score:** 55/100 — name 15 · depth 14 · peg 3 · DNA 10 · spine 6 · gap 5 · heat 2
-**Format:** The List / Dark History
-**Why now:** No fresh peg. 2026 legal run: sued Kansas City police over a Chiefs-game arrest (TMZ, 22 Jan 2026), NYC nightclub-assault case, charges in one Dec 2025 case dropped (23 Jan 2026), avoided jail in a later matter (July 2026), suing a Texas promoter for $500K+ ([TMZ](https://www.tmz.com/2025/12/15/trey-songz-arrested-nightclub-new-york-city/), [Rova](https://www.rova.nz/articles/trey-songz-avoids-jail-time-in-latest-legal-skirmish), [IBTimes](https://www.ibtimes.co.uk/trey-songz-reportedly-sues-texas-concert-promoter-more-500k-over-postponed-show-1815885)). Evergreen pick.
-**Why it lasts:** A celebrity-girlfriend list (Lori Harvey, Khloé Kardashian, Ciara rumours) is a standing search.
-**The spine:** Each high-profile relationship ends amid a public accusation or a leak.
-**Comparable:** Ryan Neptune "The Trey Songz List is CRAZIER than You Remember.." 22K, 19.6 min, **3.31x** — https://www.youtube.com/watch?v=xyfMTeMETXA (a 3x+ outlier, but score < 75 → no 🔥). SLOAN "Exposing Trey Songz" 224K, 0.92x ([link](https://www.youtube.com/watch?v=D99Z8DZPvbI)). Gap is weak: already covered; re-angle with 2026 events.
-**Thumbnail:** S04 Circle the Clue (alt M04 Cyan Arrow) · caption: "WORST ONE YET" · faces: Trey big; Lori Harvey small; headline receipt
-**Chapters (≈19 min):** cold open → spine → 2007–08 Helen Gedlu era → 2010 Ciara (rumoured) → 2014 Mila J report → 2016 Khloé Kardashian → 2018–19 Lori Harvey → 2020s accusations (court records / his denials only) → 2025–26 arrests and lawsuits → pattern.
-**Key facts (sourced):** Lori Harvey 2018–19 and Khloé 2016 per [Capital XTRA](https://www.capitalxtra.com/artists/trey-songz/news/dating-history-timeline-relationships-ex-girlfriends/); report he was "two-timing" Lori Harvey alleged by an adult-film actress ([BET](https://www.bet.com/article/sd67ls/was-trey-songz-two-timing-girlfriend-lori-harvey)); ex Savanna Waldrop claim ([YourTango](https://www.yourtango.com/2019320715/who-is-savanna-waldrop-new-details-trey-songz-ex-who-says-he-forced-her-to-have-an-abortion)) — **alleged**, he denies sexual-assault accusations. Timeline dates from Ranker-style lists are low quality: verify each.
-**Risk:** legal: court records and his statements only; allegations are alleged. Thin sourcing for early relationships — needs a better-sourced pass before scripting.
+## 2. Tom Brady's Dating History Is Wilder Than You Remember.. (Bridget, Gisele, Alix Earle, Candice Swanepoel & the Age Gap Nobody Mentions)
+**Alt title (SLOAN style):** Tom Brady Is Dating Younger and Younger (AGE GAPS and A SPLIT THAT CHANGED EVERYTHING)
+**Score:** 81/100 — name 20 · depth 14 · peg 9 · DNA 10 · spine 8 · gap 10 · heat 10
+**Format:** The List (age-gap spine, like our DiCaprio video)
+**Why now:** Us Weekly reportedly says Brady, 49, and Candice Swanepoel, 38, have been dating "for a while", started summer 2026 — not confirmed by Brady: https://www.ibtimes.co.uk/tom-brady-candice-swanepoel-reported-romance-1827998 · https://www.complex.com/pop-culture/a/jaelaniturnerwilliams/tom-brady-candice-swanepoel-dating-report. Earlier 2026 rumours: Alix Earle (St. Barths NYE, "hooking up" per a People source, "not serious" per Us Weekly; neither confirmed) https://www.aol.com/articles/alix-earle-tom-brady-dating-183355424.html and Yael Cohen Braun (Page Six, March) https://www.aol.com/articles/tom-bradys-dating-history-past-175955148.html. Exact dates need checking — none is inside 72h.
+**Why it lasts:** Global name; the "ex-wife remarried, he dates younger" story keeps getting new chapters. Caveat: athlete, outside the rapper/actor/singer core — creator's call.
+**The spine:** Age gap — Earle is 23 years younger (25 vs 48 at the NYE sighting, per link above).
+**Comparable:** None dedicated. SLOAN mentions Brady only in roundups (241K, 1.74x, https://www.youtube.com/watch?v=xo1Kh3JR2c8). Format comparable: Neptune male Lists avg 6.4x (library/VIRAL-DNA.md). → no 🔥 (no direct 3x comparable).
+**Thumbnail:** S04 Circle the Clue (alt N10 Lineup) with age tags · caption: "HE NEVER STOPS" (alt "THE AGE GAP")
+**Chapters (≈20 min):** cold open: ages side by side → peg (Swanepoel report) → Bridget Moynahan (son Jack) → Gisele Bündchen 2009–2022 → post-divorce rumours (Earle, Cohen Braun, Swanepoel) → age-gap tally → where he is.
+**Key facts (sourced):**
+- Married Gisele Bündchen 2009 until divorce 2022; Moynahan is mother of son Jack: https://www.aol.com/articles/tom-bradys-dating-history-past-175955148.html (via search summary)
+- Gisele reportedly doesn't care who he dates (one source, weak): same coverage
+- Earle split from Braxton Berrios Dec 2025 before NYE sighting: https://www.aol.com/why-alix-earle-tom-brady-164800786.html
+**Risk:** all current relationships are rumour/"reported"; say so every time. No minors.
 
-## 3. The Rick Ross List Is MESSIER Than You Remember.. (Tia Kemp, the Baby Mamas & the 2026 Battery Case)
-**Alt title (SLOAN style):** The DARK History of Rick Ross's Relationships (THE BABY MAMAS, THE FEUDS & THE ARREST)
-**Score:** 54/100 — name 15 · depth 14 · peg 3 · DNA 10 · spine 6 · gap 6 · heat 10 · **legal penalty −10** *(open misdemeanor case → court records only)*
-**Format:** Dark History / The List
-**Why now:** Ex Jazzma Kendrick posted "busted lip" photos and accused him on 26 Sept 2026 ([Complex](https://www.complex.com/music/a/treyalston/jazzma-kendrick-rick-ross-assault-lip), [Black America Web](https://blackamericaweb.com/2026/09/27/rick-ross-girlfriend-jazzma-kendrick-physical-assault-photos/)); arrested 1 Oct 2026 in Miami Beach on a felony strangulation count and a misdemeanor ([GMA](https://goodmorningamerica.com/culture/story/rapper-rick-ross-arrested-domestic-violence-battery-charges-136917882)); the felony was dropped and on 30 Oct 2026 he was arraigned on one misdemeanor battery count and pleaded not guilty ([The Fader](https://www.thefader.com/2026/10/30/rick-ross-domestic-violence-arraignment-misdemeanor), [NBC Miami](https://nbcmiami.com/news/local/rick-ross-arraignment-misdemeanor-battery-domestic-violence/3880651)). Peg is ~7 weeks old; next court date unknown — **check before scripting**. His attorneys say he is wrongfully accused.
-**Why it lasts:** Decades of baby-mama history and public feuds (50 Cent, Tia Kemp) make a complete arc.
-**The spine:** Children and public disputes with each major partner; the pattern is the court filing.
-**Comparable:** Untouched as a "List". Neptune's two Rick Ross videos flopped ("Can't Stop Being HUMILIATED By Women…" 0 views logged; "& 50 Cent's Beef" 0.31x) — [link](https://www.youtube.com/watch?v=wsNlXvw_XB8). No 3x comparable → no 🔥.
-**Thumbnail:** N09 Clean Duo (alt S07 Split Verdict) · caption: "THE REAL REASON" · faces: Ross big; court-record receipt; **no children, no accuser photo beyond public posts**
-**Chapters (≈18 min):** cold open (Oct 2026 arrest) → spine → Lastonia Leviston (c.2000–03; daughter b. 2002) → Tia Kemp (public 2003; son b. 2005; 2018 child-support fight) → Briana Camille (c.2016–19; two children) → later partners (Cristina Mackey, Pretty Vee — verify) → Jazzma Kendrick → case status → pattern.
-**Key facts (sourced):** partner list and children per [Distractify](https://www.distractify.com/p/rick-ross-relationship-history) and [Sportskeeda](https://www.sportskeeda.com/pop-culture/how-old-cristina-mackey-all-rick-ross-baby-mamas-amid-pda-social-media-star) — sources disagree on number of children (4, 5 or 6); 50 Cent condemned the alleged violence, Tia Kemp doubted the claim ([TheGrio](https://thegrio.com/2026/09/28/jazzma-kendrick-rick-ross-assault-allegations-tia-kemp/)).
-**Risk:** legal: court records only; abuse claims alleged and denied; the accuser's identity is public via her own posts, but keep her out of thumbnails. Children are minors: not the focus.
+## 3. Big Sean's Love Life Is More COMPLICATED Than You Remember.. (Naya Rivera, Ariana Grande, Jhené Aiko & the Ring That Never Came)
+**Alt title (Neptune style):** The Big Sean List Is CRAZIER Than You Remember..
+**Score:** 55/100 — name 15 · depth 14 · peg 0 · DNA 10 · spine 6 · gap 0 · heat 10 (weak pick, kept as evergreen only)
+**Format:** The List / Inside
+**Why now:** No fresh peg found. Split with Jhené Aiko after about 10 years was reported mostly in Nov 2025 (reportedly over his not marrying her — unconfirmed; he denied a "new girlfriend": "I never met this person in my life lol"): https://www.hotnewhiphop.com/956655-big-sean-jhene-aiko-break-up-10-years-hip-hop-news · https://www.aol.com/articles/big-sean-denies-having-girlfriend-045445884.html. One Capital XTRA page carries a Sept 2026 date (unverified): https://www.capitalxtra.com/news/jhene-aiko-big-sean-split/
+**Why it lasts:** Defined by famous exes and a 10-year relationship plus a son, Noah.
+**The spine:** Famous partners, long relationships, no marriage.
+**Comparable:** Neptune Big Sean & Jhené flopped (1.3K, 0.26x, https://www.youtube.com/watch?v=sTDFJk2NYrw); SLOAN 327K, 1.34x (https://www.youtube.com/watch?v=8UIIbQhrgV0). Not proven demand.
+**Thumbnail:** S04 Circle the Clue · caption: "NO RING"
+**Chapters:** cold open → Naya Rivera cancelled engagement → Ariana → Jhené decade → split → where he is.
+**Key facts (sourced):** Cancelled Naya Rivera engagement, a decade with Jhené: https://www.legit.ng/ask-legit/biographies/1729119-big-seans-girlfriends-include-a-canceled-engagement-ariana-grande-a-decade-jhene-aiko/
+**Risk:** reasons for the split are speculation. **Consider swapping for a better pick if a peg appears.**
 
----
 ## Reserves
-- **Usher** (~53): Neptune "The Usher List is MESSIER than You Remember.." 31K, **7.38x** — https://www.youtube.com/watch?v=Nx_-Q21CtKw (strongest proven comparable on today's board, but no peg and the video exists; best well-sourced timeline: Chilli, Naomi Campbell link, Tameka Foster, Grace Miguel, Jenn Goicoechea, 4 kids) ([Yahoo family guide](https://www.yahoo.com/entertainment/usher-family-guide-meet-singer-154850862.html)).
-- **The Game** (~53): Neptune "GAME's Dating List is WILD..." 27K, **6.43x** ([link](https://www.youtube.com/watch?v=Bi2S4fYQnxo)); partners: Aleska Jordan, Tiffney Cambridge (2 kids, ex-fiancée, VH1 show), Shaniece Hairston (son Blaze, 2024); $7.13M civil judgment upheld — legal, court records only ([Complex](https://www.complex.com/music/a/markelibert/game-sexual-assault-appeal-71-million-judgment)).
-- **DDG** (~38): custody settlement with Halle Bailey reported 2–3 Dec 2026 (66/34 custody, $11,000/month plus $225,000) — timeline vs an Oct 2025 deal unclear ([TheGrio](https://thegrio.com/2026/12/03/halle-bailey-ddg-custody-settlement-child-support/), [HNHH](https://www.hotnewhiphop.com/1017496-ddg-settles-custody-battle-halle-bailey-hip-hop-news)); thin depth, minor child — not recommended.
-- **Gunna** (~50): split from Briana Monique posted 7 Dec 2026; thin depth ([Complex](https://www.complex.com/pop-culture/a/backwoodsaltar/briana-monique-gunna-breakup-instagram)).
+- Gunna — Briana Monique split posted ~Dec 7 (peg real, depth thin): https://www.complex.com/pop-culture/a/backwoodsaltar/briana-monique-gunna-breakup-instagram
+- Travis Scott — Kylie Jenner on/off, two kids, Nov 28 dad post: https://www.aol.com/articles/complete-timeline-kylie-jenner-travis-231700657.html
+- DDG — Halle Bailey custody settlement, DV denial Dec 2 (disputed claims; young/small): https://www.tmz.com/2026/12/02/ddg-denies-domestic-violence-allegations/
+- Bow Wow — Neptune List was 2.64x; no new peg: https://www.youtube.com/watch?v=dC97YxN6bEc
+- Kanye West — if the Dec 20 vow renewal actually happens it is a major new development and can be re-suggested: https://www.hola.com/us/celebrities/20261214940921/kanye-west-bianca-censori-vow-renewal-rumors/
+- Tyga — Neptune List 0.61x flop, no news: https://www.youtube.com/watch?v=gh2vnfgmGXs
