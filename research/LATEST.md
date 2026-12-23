@@ -1,84 +1,72 @@
-# LATEST — research date 2026-12-22 (Pakistan time)
+# Latest top 3 — researched 2026-12-23 (Pakistan time)
 
 
-> **Data-quality note (read first):** `collect.py` returned 0 items again (all feeds blocked by the agent proxy; WebFetch also cannot open capitalxtra.com / thegrio.com). Everything below comes from ~34 WebSearch summaries; result dates are often unreliable. **Open every linked page and verify dates, figures and legal status before anything goes in a script.** I could not check SLOAN/Neptune uploads of the last 7 days. Scores are judgement calls, never a view guarantee.
-> **Quiet news day for male subjects:** the freshest items (Gunna split Dec 7–8, DDG custody settlement ~Dec 3) are thin on depth or legally sensitive, so today's picks lean evergreen. No 🔥 today.
+> **Data-quality note (read first):** `collect.py` returned 0 items again (every feed blocked by the agent proxy: YouTube, Google News, TMZ, Reddit, etc.). Everything below comes from ~25 WebSearch summaries; result dates are often unreliable and I could not check SLOAN/Neptune uploads of the last 7 days. **Open every linked page and verify dates, figures and legal status before anything goes in a script.** Scores are judgement calls, never a view guarantee.
+> **No 🔥 today and no 72-hour peg:** the freshest verified items are 3 weeks old or older. Picks lean evergreen. Scores are lower than usual because of the thin signals, not because the men are weak subjects.
 
-## 1. Al Pacino's Love Life Is WILD.. (Never Married, 4 Kids, a 54-Year Age Gap & the Women Who Walked Away)
-**Alt title (Neptune style):** The Al Pacino List Is CRAZIER Than You Remember..
-**Score:** 72/100 — name 20 · depth 20 · peg 0 · DNA 10 · spine 10 · gap 10 · heat 2
-**Format:** The List / age-gap Dark History
-**Why now:** No 72h peg. 2026 on-and-off coverage: pre-Oscars appearance with Noor Alfallah (Mar 2026), a reported awkward dinner tiff (TMZ, Apr 27 2026), co-parent photo (May 13 2026); his rep said in Oct 2024 they are "very good friends" and co-parents. Current romantic status is unverified. https://www.aol.com/al-pacino-85-off-girlfriend-144516659.html · https://entertainmentnow.com/news/al-pacino-ex-rare-new-photo/ · https://www.aol.com/entertainment/al-pacino-girlfriend-noor-alfallah-202201321.html
-**Why it lasts:** Never married, children with several partners, and one of the biggest age gaps in Hollywood — a search-friendly "who did he date" story for years.
-**The spine:** "Never married, always younger" — each relationship ends without a wedding, and the age gap widens (reported ~53–54 years with Noor Alfallah; outlets differ).
-**Comparable:** Not covered by SLOAN/Neptune in the library CSVs. Nearest proof of age-gap demand is our own produced DiCaprio package (no outlier data yet). Closest competitor evidence: none → no 🔥.
-**Thumbnail:** N05 Then & Now (alt M01 Age Tags) · caption: "AGE LIMIT" · faces: Al big, Noor and Beverly D'Angelo smaller (use licensed/credited press photos)
+## 1. Kevin Hart's Love Life Is WILD.. (Torrei, Eniko, the Vegas Tape & the Extortion Plot)
+**Alt title (Neptune style):** The Kevin Hart List Is MESSIER Than You Remember..
+**Score:** 58/100 — name 15 · depth 14 · peg 3 · DNA 10 · spine 8 · gap 4 · heat 4
+**Format:** The List / Dark History (cheating + apology)
+**Why now:** Reported revival of the 2017 scandal around the Netflix roast of Kevin Hart (a Tom Brady joke about "another rule" broken) — exact date unverified, so peg scored low. https://gulfnews.com/entertainment/did-kevin-hart-cheat-on-wife-eniko-hart-tom-bradys-netflix-roast-revives-2017-scandal-i-broke-another-rule-1.500536091 · https://filmibeat.com/hollywood/news/2026/the-roast-of-kevin-hart-netflix-who-is-montia-sabbag-kevin-affair-did-he-cheat-on-wife-eniko-hart-515733.html
+**Why it lasts:** A famous "marriage survived the scandal" story with a public apology, an extortion plot and a lawsuit — people keep searching "Kevin Hart cheating" and "why did Eniko stay".
+**The spine:** Each chapter is a marriage that ends or nearly ends in a scandal he then has to publicly apologise for (apology → "I'm sorry" → forgiven).
+**Comparable:** SLOAN "JUSTIN TIMBERLAKE and KEVIN HART IN BIG TROUBLE (CHEATING ALLEGATIONS and DIVORCE RUMORS)" — 238K, 1.18x (not a 3x). https://www.youtube.com/watch?v=7pS6Mzsiyhk · No dedicated Kevin Hart List from Neptune in the CSV. → no 🔥.
+**Thumbnail:** N04 Inset Receipt (alt: N02) · caption: "SHE FORGAVE HIM" · faces: Kevin big, Eniko and Torrei smaller
 **Chapters (≈20 min):**
-  0:00 cold open — 85-year-old on a red carpet with the mother of his youngest son; "friends" per his rep
-  1:00 why now + the spine (never married, gap grows)
-  2:00 1970s — Jill Clayburgh, Marthe Keller (verify years)
-  5:00 Diane Keaton — Godfather years (verify)
-  8:00 1980s — Jan Tarrant — daughter Julie Marie
-  10:00 Beverly D'Angelo — twins Anton & Olivia born Jan 25 2001
-  13:00 Lucila Polak — ~a decade (start 2008 vs 2012, sources differ)
-  15:00 Meital Dohan — c.2018–2020 and her "so old" quote
-  17:00 Noor Alfallah — April 2022, son Roman June 2023, reported paternity-test claim (attribute!), Oct 2024 "co-parents"
-  19:00 the pattern + where he is now
+  0:00 cold open — the 2017 apology while Eniko was pregnant
+  1:00 why now (roast revival) + the spine
+  2:00 first marriage — Torrei Hart (verify years, kids, her claims about overlap with Eniko: https://www.yahoo.com/news/amid-cheating-claims-kevin-hart-193900989.html)
+  6:00 Eniko — marriage, Kenzo born Nov 2017
+  9:00 Sept 2017 Las Vegas hotel video, Montia Sabbag, the extortion plot (all "alleged" except his own apology)
+  13:00 Sabbag's lawsuit and her claims (alleged; sources differ on amounts)
+  16:00 Eniko on "you publicly humiliated me" (docuseries) and why she stayed
+  18:00 the pattern + where they are now
 **Key facts (sourced):**
-- Pacino has never married. https://www.cheatsheet.com/news/is-al-pacino-married-and-how-many-children-does-he-have.html
-- Beverly D'Angelo: twins born Jan 25 2001; she says it "got complicated," now co-parents (mainstream sources; start-of-relationship date disputed). https://ca.news.yahoo.com/al-pacino-dating-history-diane-210406868.html
-- Noor Alfallah: dating since April 2022, son Roman June 2023; rep said Oct 2024 they are friends and co-parents. https://www.aol.com/entertainment/al-pacino-girlfriend-noor-alfallah-202201321.html · https://entertainmentnow.com/news/al-pacino-ex-rare-new-photo/
-- Meital Dohan: relationship ended ~2020; her quote "It's hard to be with a man so old, even Al Pacino." https://www.thestatesman.com/entertainment/al-pacinos-relationships-from-diane-keaton-to-noor-alfallah-list-of-girlfriends-1503186172.html
-- Reported paternity-test demand (Gulf News, 2023) — single outlet, treat as reported only. https://gulfnews.com/amp/story/entertainment%2Fhollywood%2Fhollywood-why-did-al-pacino-demand-a-paternity-test-from-girlfriend-noor-alfallah-1.1685688958331
-**Risk:** Several date conflicts (Keaton, D'Angelo, Polak); list sites (Ranker, Briefly) are weak — rebuild from People/Hello/AP-class sources. No minors as focus (kids appear only as facts). Not rapper/singer, but actors are in scope.
+- 2017 Las Vegas encounter; Hart apologised publicly on Sept 16 2017; extortion attempt reported — https://www.nzherald.co.nz/entertainment/publicly-humiliated-kevin-hart-and-his-wife-address-cheating-scandal/EMIBA7YPDYUZTZE6ABND4VQSDE
+- Eniko learned via an anonymous Instagram DM (reported) — https://bestlifeonline.com/kevin-hart-eniko-hart-cheating/
+- Sabbag lawsuit (amounts differ by outlet; allegations only) — https://www.oxygen.com/index.php/crime-time/kevin-hart-sex-tape-partner-montia-sabbag-files-lawsuit
+**Risk:** Sabbag claims are allegations; attribute everything. No open criminal case found.
 
-## 2. The Lil Baby List Is MESSIER Than You Remember.. (Jayda, Ari, Saweetie & the Baby-Mama Math)
-**Alt title (SLOAN style):** Lil Baby's MESSY Love Life: Jayda Cheaves, the Ari Fletcher Rumors & the Women He Never Made Official
-**Score:** 61/100 — name 15 · depth 14 · peg 6 · DNA 10 · spine 8 · gap 6 · heat 2
-**Format:** The List
-**Why now:** The Jayda Cheaves / Ari Fletcher / Lil Baby story keeps flaring: Jayda's Jan 2026 TikTok-live comments, and a recent HotNewHipHop item says Ari Fletcher went off on social media as the "narratives continue to fester" (date unverified, appears early Dec 2026). https://blackamericaweb.com/2026/01/19/jayda-cheaves-ari-fletcher-feud-lil-baby/ · https://www.hotnewhiphop.com/1017112-ari-fletcher-lil-baby-jayda-cheaves-social-media · https://tribune.com.pk/story/2587938/jayda-cheaves-sparks-lil-baby-and-ari-fletcher-rumors-after-tiktok-livestream-comments
-**Why it lasts:** On-again-off-again with Jayda, other rumoured partners (Saweetie claim, Ari rumours) and multiple mothers of his children — a clean "count" video.
-**The spine:** "On-off with Jayda" — every new rumour circles back to her; plus kids with multiple mothers.
-**Comparable:** Neptune "The Lil Baby List is NASTY WORK" — 35K views, **2.5x** (https://www.youtube.com/watch?v=1HFi4U2cXeE). Proven but modest; under 3x → no 🔥.
-**Thumbnail:** N03 Was It Love (alt S05 Triple Threat) · caption: "FAMILY MATH" or "NEVER OFFICIAL" · faces: Lil Baby big, Jayda and Ari smaller
+## 2. The DaBaby List Is CRAZIER Than You Remember.. (MeMe, DaniLeigh, the Baby-Mama Math & the Settlement)
+**Alt title (SLOAN style):** The DARK History of DaBaby's Baby Mamas (Child Support, Police Calls & a 13-Page Settlement)
+**Score:** 55/100 — name 15 · depth 14 · peg 0 · DNA 10 · spine 8 · gap 6 · heat 2
+**Format:** The List (baby-mama math)
+**Why now:** Reported DaBaby–DaniLeigh custody and child-support settlement for daughter Velour (one report dates it Oct 24 2026; terms private); separate bowling-alley case also settled. Not a 72h peg. https://www.hotnewhiphop.com/1014347-dababy-danileigh-settlement-custody · https://balleralert.com/olmb
+**Why it lasts:** Multiple mothers, public fights and court filings — the "how many kids, how many mothers" search never dies.
+**The spine:** Kids-per-mother running total, and the same public blow-up (Instagram Live → police call) with each co-parent.
+**Comparable:** SLOAN "Exposing DaBaby's Disturbing Past & Controversial Downfall" — 143K, 0.67x (a flop on a different angle). https://www.youtube.com/watch?v=-yKCbbO35cY · No Neptune List. Proof of format: Neptune baby-mama Lists (Future 6.2x, NBA YoungBoy 35.7x). → no 🔥.
+**Thumbnail:** M03 Young vs Old Inset adapted to kids tally (alt S03 Court Paper) · caption: "FAMILY MATH" · faces: DaBaby big, MeMe + DaniLeigh smaller
 **Chapters (≈20 min):**
-  0:00 cold open — "she said it live" (Jayda stream, Jan 2026)
+  0:00 cold open — the 13-page settlement
+  1:00 why now + the spine (kids per mother)
+  3:00 MeMe — stepson Caleb (b. ~2014), daughter Serenity (b. ~2017) (sources differ — verify)
+  8:00 DaniLeigh — daughter Velour, 2021 Instagram Live fight, police call — https://www.complex.com/music/dababy-calls-police-on-danileigh-films-her-feeding-their-child-amid-instagram-live-fight/
+  13:00 other reported children / denied rumours (Latoia Danet denial — https://www.capitalxtra.com/news/dababy-how-many-kids-how-many-baby-mamas/)
+  16:00 the settlement and the bowling-alley case
+  18:00 the pattern + where he is now
+**Key facts (sourced):** counts differ by outlet (4 kids / 3 women per 2021–22 reporting) — https://www.legit.ng/ask-legit/biographies/1525487-dababys-kids-meet-rappers-children-mothers
+**Risk:** Past violent incidents exist; relationship story only, court records for anything legal. Kid-count sources conflict.
+
+## 3. Gunna's Love Life Is More COMPLICATED Than You Remember.. (Chloe Bailey, Briana Monique & the "Better By Myself" Post)
+**Alt title (Neptune style):** The Gunna List Is Shorter Than You Think.. (Who He Actually Confirmed)
+**Score:** 50/100 — name 15 · depth 7 · peg 3 · DNA 5 · spine 4 · gap 10 · heat 6
+**Format:** Inside / short List (thin depth — see risk)
+**Why now:** Briana Monique posted on Instagram around Dec 7 2026 suggesting she is single; Gunna has not commented (reported). The split follows a birthday Mercedes G-Wagon about a month earlier. https://www.complex.com/pop-culture/a/backwoodsaltar/briana-monique-gunna-breakup-instagram · https://www.capitalxtra.com/news/gunna-splits-girlfriend-briana-monique/
+**Why it lasts:** Weak on its own; works as a "rapper with almost no confirmed relationships" angle plus the Young Thug / YSL saga woven in.
+**The spine:** Never confirms anyone — every "relationship" is fans reading signals (rumour → denial → silence).
+**Comparable:** Untouched in the CSVs (no Gunna hit). Related: Neptune Lists of men average ~6x but those subjects have far more partners.
+**Thumbnail:** N01 The List (alt X04 Mirror) · caption: "NEVER CONFIRMED" · faces: Gunna big, Briana + Chloe smaller (silhouettes OK)
+**Chapters (≈15 min):**
+  0:00 cold open — the "I'm better by myself" post
   1:00 why now + spine
-  2:00 early years — kids and mothers (needs sourcing)
-  6:00 Jayda Cheaves — on/off timeline
-  11:00 Saweetie claim — what Jayda said (attribute)
-  14:00 Ari Fletcher rumours — denied/unconfirmed
-  17:00 2026 flare-up and where he is now
-  19:00 the pattern
-**Key facts (sourced):**
-- Jayda's livestream remarks: outlets disagree whether she "confirmed" or only hinted; Ari Fletcher denied. https://blackamericaweb.com/2026/01/19/jayda-cheaves-ari-fletcher-feud-lil-baby/
-- Relationship timeline: https://www.hotnewhiphop.com/972115-lil-baby-jayda-cheaves-relationship-timeline
-- Jayda claimed she "been knew about" Lil Baby & Saweetie. https://www.hotnewhiphop.com/391639-jayda-cheaves-claims-she-been-knew-about-lil-baby-and-saweetie-dating-news
-**Risk:** Much of the "story" is unconfirmed rumour — every claim must be attributed ("reported", "alleged"). Kids/mothers chapter not researched today. Jayda's Jamaica gun conviction is a different matter; keep out unless dated and sourced.
-
-## 3. The Weeknd's Love Life Is More TOXIC Than You Remember.. (Bella Hadid, Selena Gomez & the Girlfriend Nobody Sees)
-**Alt title (Neptune style):** The Weeknd List Is MESSIER Than You Remember..
-**Score:** 52/100 — name 15 · depth 14 · peg 0 · DNA 10 · spine 6 · gap 5 · heat 2
-**Format:** The List / Dark History
-**Why now:** No fresh peg. A Sept 15 2026 report about engagement-ring shopping with Simi Khadra was later marked "seems false" (unverified, low-quality aggregator). Chosen for the strongest competitor proof of any evergreen candidate. https://en.mediamass.net/people/the-weeknd/engaged.html · https://www.ibtimes.co.uk/weeknd-simi-khadra-relationship-status-speculation-1800025
-**Why it lasts:** Bella Hadid → Selena Gomez → Bella again → Simi Khadra is a famous chain; Hadid on/off gives a re-watchable arc.
-**The spine:** Two long on/off cycles (Bella 2015–2019 and back, Selena 2017) — "he always comes back" and keeps each relationship private.
-**Comparable:** SLOAN "The Weeknd and Bella Hadid's TOXIC Relationship" — 1.0M, **4.27x** (https://www.youtube.com/watch?v=FYb-7ISKGks); "Selena Gomez and The Weeknd's TOXIC Relationship" — 588K, **2.28x** (https://www.youtube.com/watch?v=YQcAOvKZEXg). Weak: "THE WEEKND is TOXIC…" 113K, 0.6x. Demand is proven for each *relationship*; a male List not yet tested. Score 52 → no 🔥 despite the 4.27x.
-**Thumbnail:** N07 Cracked Frame (alt X01 Scoreboard) · caption: "RED FLAGS" · faces: Weeknd big, Bella and Selena split frame
-**Chapters (≈20 min):**
-  0:00 cold open — two exes, one man
-  1:00 spine
-  3:00 Bella Hadid — start, 2019 split, reunion rumours
-  9:00 Selena Gomez — 2017 and the breakup
-  13:00 The Angelina Jolie rumour (attribute carefully)
-  15:00 Simi Khadra — linked since 2022
-  18:00 pattern + where he is now
-**Key facts (sourced):**
-- Selena Gomez split Oct 2017; Bella Hadid split Aug 2019 (reported). https://ca.news.yahoo.com/weeknds-rumored-girlfriend-simi-khadra-181945528.html · https://www.tmz.com/2025/07/15/the-weeknd-dating-history/
-- Simi Khadra first linked Feb 2022. https://www.aol.com/weeknds-girlfriend-simi-khadra-194200081.html
-**Risk:** Low news value today; relationship dates disagree across list sites — verify with TMZ/People/AP. "Toxic" framing must be attributed to commentators, not stated as fact.
+  3:00 2021–22 Chloe Bailey — "not dating" quotes — https://www.capitalxtra.com/news/gunna-and-chloe-bailey-relationship-timeline-photos-dating/
+  7:00 Nov 2024 Briana Monique — birthday post, unconfirmed couple — https://rollingout.com/2024/11/08/gunna-dating-rumors-with-briana-monique
+  11:00 Dec 2026 split + new label SB The Label / Splurge era
+  13:00 pattern + open question
+**Risk:** Short relationship record, risks being a <15 min video; consider holding it. Dating claims are rumour-level.
 
 ## Reserves
-- **Gunna** (~50) — Briana Monique apparent split (Dec 7–8, reported via Complex/Baller Alert; not confirmed by Gunna), earlier P Litty; thin depth for 15+ min. https://www.complex.com/pop-culture/a/backwoodsaltar/briana-monique-gunna-breakup-instagram
-- **Post Malone** (~50) — reported engagement to Christy Lee Aug 2026 (unconfirmed by either); Jamie Park custody settled confidentially (court records). https://www.complex.com/music/a/backwoodsaltar/post-malone-christy-lee-engaged-proposal
-- **DDG** (~40, legal-sensitive) — custody settlement with Halle Bailey reported ~Dec 3 2026 (66/34, ~$11K/month; dates conflict with an Oct 2025 deal); he denies DV allegations; court records only; SLOAN's Halle/DDG video 0.34x flop. https://www.hotnewhiphop.com/1017496-ddg-settles-custody-battle-halle-bailey-hip-hop-news
+- **Post Malone** — 50: engaged to Christy Lee (reported Aug 18 2026), custody settlement with ex-fiancée Jamie Park (Nov 2025). Thin partner count. https://www.whiskeyriff.com/2026/08/19/post-malone-engaged-to-girlfriend-christy-lee/
+- **Shawn Mendes** — 45: Pope Leo audience with Bruna Marquezine Dec 2 2026 (rings blessing, not an engagement per reports); Camila Cabello 2019–23; SLOAN Shawn videos ~1.2–1.8x. https://www.deseret.com/entertainment/2026/12/04/shawn-mendes-meets-pope-leo-at-the-vatican/
+- **Zayn Malik** — 44: no peg; Perrie Edwards, Gigi Hadid (daughter Khai), Selena rumour; SLOAN "Gigi Hadid and Zayn Malik's TOXIC and VIOLENT Relationship" 335K 1.56x. https://www.youtube.com/watch?v=VH1PUcFw720
