@@ -1,72 +1,57 @@
-# Latest top 3 — researched 2026-12-23 (Pakistan time)
+# Latest top 3 — researched 2026-12-24 (Pakistan time)
 
+> **Data-quality note (read first):** `collect.py` returned 0 items again (all 40 feeds blocked by the agent proxy) and WebFetch could not open most news sites. Everything below comes from ~20 WebSearch result summaries, whose dates are often unreliable; I could not check SLOAN/Neptune uploads of the last 7 days. **Open every linked page and verify dates, figures and legal status before anything goes into a script.** Scores are judgement calls, never a view guarantee. No 🔥 today: no pick has both 75+ and a 3x+ comparable.
 
-> **Data-quality note (read first):** `collect.py` returned 0 items again (every feed blocked by the agent proxy: YouTube, Google News, TMZ, Reddit, etc.). Everything below comes from ~25 WebSearch summaries; result dates are often unreliable and I could not check SLOAN/Neptune uploads of the last 7 days. **Open every linked page and verify dates, figures and legal status before anything goes in a script.** Scores are judgement calls, never a view guarantee.
-> **No 🔥 today and no 72-hour peg:** the freshest verified items are 3 weeks old or older. Picks lean evergreen. Scores are lower than usual because of the thin signals, not because the men are weak subjects.
-
-## 1. Kevin Hart's Love Life Is WILD.. (Torrei, Eniko, the Vegas Tape & the Extortion Plot)
-**Alt title (Neptune style):** The Kevin Hart List Is MESSIER Than You Remember..
-**Score:** 58/100 — name 15 · depth 14 · peg 3 · DNA 10 · spine 8 · gap 4 · heat 4
-**Format:** The List / Dark History (cheating + apology)
-**Why now:** Reported revival of the 2017 scandal around the Netflix roast of Kevin Hart (a Tom Brady joke about "another rule" broken) — exact date unverified, so peg scored low. https://gulfnews.com/entertainment/did-kevin-hart-cheat-on-wife-eniko-hart-tom-bradys-netflix-roast-revives-2017-scandal-i-broke-another-rule-1.500536091 · https://filmibeat.com/hollywood/news/2026/the-roast-of-kevin-hart-netflix-who-is-montia-sabbag-kevin-affair-did-he-cheat-on-wife-eniko-hart-515733.html
-**Why it lasts:** A famous "marriage survived the scandal" story with a public apology, an extortion plot and a lawsuit — people keep searching "Kevin Hart cheating" and "why did Eniko stay".
-**The spine:** Each chapter is a marriage that ends or nearly ends in a scandal he then has to publicly apologise for (apology → "I'm sorry" → forgiven).
-**Comparable:** SLOAN "JUSTIN TIMBERLAKE and KEVIN HART IN BIG TROUBLE (CHEATING ALLEGATIONS and DIVORCE RUMORS)" — 238K, 1.18x (not a 3x). https://www.youtube.com/watch?v=7pS6Mzsiyhk · No dedicated Kevin Hart List from Neptune in the CSV. → no 🔥.
-**Thumbnail:** N04 Inset Receipt (alt: N02) · caption: "SHE FORGAVE HIM" · faces: Kevin big, Eniko and Torrei smaller
+## 1. 21 Savage's Love Life Is WILD.. (Amber Rose, the "Wife" Rumour, Baby-Mama Math & Latto)
+**Alt title (Neptune style):** The 21 Savage List Is More COMPLICATED Than You Remember..
+**Score:** 72/100 — name 15 · depth 14 · peg 9 · DNA 10 · spine 6 · gap 10 · heat 6 (name = major hip-hop star; depth = Amber Rose, Keyanna Joseph, 3+ kids before Latto, Latto daughter 2026; peg = baby born May 2026, parenting coverage Sept 2026, Latto "wife" rumour denial)
+**Format:** The List
+**Why now:** Latto and 21 Savage welcomed their first child together in May 2026 and outlets kept covering the blended-family angle through September; Latto reportedly debunked the long-running "he is married to Keyanna Joseph" rumour. ([Latto birth](https://www.capitalxtra.com/news/latto-birth-baby-21-savage/), [Latto meets his kids' mother](https://blackamericaweb.com/2026/05/25/latto-21-savagae-wife-baby-mama/), [parenting](https://thegrio.com/2026/09/01/21-savage-latto-different-bond-parenting/), [girlfriends/wife rumour](https://www.legit.ng/entertainment/celebrities/1730728-21-savages-girlfriends-amber-rose-latto-wife-rumour-explained/)). No fresh 72h peg found.
+**Why it lasts:** A running "who is the mother of which kid" explainer people keep searching ("21 Savage kids", "21 Savage wife").
+**The spine:** Kids count and "is he married?" — a running tally the viewer follows chapter by chapter.
+**Comparable:** Neither channel has a 21 Savage relationship video in the library; only "21 Savage's Nephew" (SLOAN, 791 views, 0.24x). Closest format proof: Ryan Neptune male Lists (avg 6.4x; Future 6.2x, Lil Wayne 6.1x) — see `library/VIRAL-DNA.md`.
+**Thumbnail:** N08 Era Card (alt N10 Lineup) · caption: "1 WIFE?" or "4 KIDS" · faces: 21 Savage, Latto, Amber Rose
 **Chapters (≈20 min):**
-  0:00 cold open — the 2017 apology while Eniko was pregnant
-  1:00 why now (roast revival) + the spine
-  2:00 first marriage — Torrei Hart (verify years, kids, her claims about overlap with Eniko: https://www.yahoo.com/news/amid-cheating-claims-kevin-hart-193900989.html)
-  6:00 Eniko — marriage, Kenzo born Nov 2017
-  9:00 Sept 2017 Las Vegas hotel video, Montia Sabbag, the extortion plot (all "alleged" except his own apology)
-  13:00 Sabbag's lawsuit and her claims (alleged; sources differ on amounts)
-  16:00 Eniko on "you publicly humiliated me" (docuseries) and why she stayed
-  18:00 the pattern + where they are now
-**Key facts (sourced):**
-- 2017 Las Vegas encounter; Hart apologised publicly on Sept 16 2017; extortion attempt reported — https://www.nzherald.co.nz/entertainment/publicly-humiliated-kevin-hart-and-his-wife-address-cheating-scandal/EMIBA7YPDYUZTZE6ABND4VQSDE
-- Eniko learned via an anonymous Instagram DM (reported) — https://bestlifeonline.com/kevin-hart-eniko-hart-cheating/
-- Sabbag lawsuit (amounts differ by outlet; allegations only) — https://www.oxygen.com/index.php/crime-time/kevin-hart-sex-tape-partner-montia-sabbag-files-lawsuit
-**Risk:** Sabbag claims are allegations; attribute everything. No open criminal case found.
-
-## 2. The DaBaby List Is CRAZIER Than You Remember.. (MeMe, DaniLeigh, the Baby-Mama Math & the Settlement)
-**Alt title (SLOAN style):** The DARK History of DaBaby's Baby Mamas (Child Support, Police Calls & a 13-Page Settlement)
-**Score:** 55/100 — name 15 · depth 14 · peg 0 · DNA 10 · spine 8 · gap 6 · heat 2
-**Format:** The List (baby-mama math)
-**Why now:** Reported DaBaby–DaniLeigh custody and child-support settlement for daughter Velour (one report dates it Oct 24 2026; terms private); separate bowling-alley case also settled. Not a 72h peg. https://www.hotnewhiphop.com/1014347-dababy-danileigh-settlement-custody · https://balleralert.com/olmb
-**Why it lasts:** Multiple mothers, public fights and court filings — the "how many kids, how many mothers" search never dies.
-**The spine:** Kids-per-mother running total, and the same public blow-up (Instagram Live → police call) with each co-parent.
-**Comparable:** SLOAN "Exposing DaBaby's Disturbing Past & Controversial Downfall" — 143K, 0.67x (a flop on a different angle). https://www.youtube.com/watch?v=-yKCbbO35cY · No Neptune List. Proof of format: Neptune baby-mama Lists (Future 6.2x, NBA YoungBoy 35.7x). → no 🔥.
-**Thumbnail:** M03 Young vs Old Inset adapted to kids tally (alt S03 Court Paper) · caption: "FAMILY MATH" · faces: DaBaby big, MeMe + DaniLeigh smaller
-**Chapters (≈20 min):**
-  0:00 cold open — the 13-page settlement
-  1:00 why now + the spine (kids per mother)
-  3:00 MeMe — stepson Caleb (b. ~2014), daughter Serenity (b. ~2017) (sources differ — verify)
-  8:00 DaniLeigh — daughter Velour, 2021 Instagram Live fight, police call — https://www.complex.com/music/dababy-calls-police-on-danileigh-films-her-feeding-their-child-amid-instagram-live-fight/
-  13:00 other reported children / denied rumours (Latoia Danet denial — https://www.capitalxtra.com/news/dababy-how-many-kids-how-many-baby-mamas/)
-  16:00 the settlement and the bowling-alley case
+  0:00 cold open — the "wife" rumour Latto had to shut down
+  1:00 why now + the kids tally
+  2:00 early years / Keyanna Joseph and the sons
+  6:00 Amber Rose (2017–2018 public relationship)
+  10:00 the daughter and the unclear mother (flag as unconfirmed)
+  14:00 Latto: rumours 2020 → confirmed Sept 2025 → baby May 2026
   18:00 the pattern + where he is now
-**Key facts (sourced):** counts differ by outlet (4 kids / 3 women per 2021–22 reporting) — https://www.legit.ng/ask-legit/biographies/1525487-dababys-kids-meet-rappers-children-mothers
-**Risk:** Past violent incidents exist; relationship story only, court records for anything legal. Kid-count sources conflict.
+**Key facts (sourced):**
+- Keyanna Joseph is reported as the mother of sons Kamari and Ashaad ([AOL](https://www.aol.com/articles/21-savages-3-kids-kamari-141345022.html), [Briefly](https://briefly.co.za/facts-lifehacks/celebrities-biographies/186242-21-savages-partner-everything-keyanna-joseph/)).
+- Latto confirmed the relationship Sept 2025, announced pregnancy March 2026, baby reported May 2026 ([Billboard timeline](https://www.billboard.com/lists/latto-21-savage-relationship-timeline/), [XXL](https://www.xxlmag.com/latto-reveals-shes-pregnant-21-savage/)).
+- Child count differs by outlet (4 vs 5); mother of daughter Rhian is NOT clearly confirmed ([Briefly](https://briefly.co.za/facts-lifehacks/celebrities-biographies/163228-21-savage-kids-full-details-sons-daughter)).
+**Risk:** one disputed point — who is the mother of his other children / marital status; say "reported" and verify with primary sources.
 
-## 3. Gunna's Love Life Is More COMPLICATED Than You Remember.. (Chloe Bailey, Briana Monique & the "Better By Myself" Post)
-**Alt title (Neptune style):** The Gunna List Is Shorter Than You Think.. (Who He Actually Confirmed)
-**Score:** 50/100 — name 15 · depth 7 · peg 3 · DNA 5 · spine 4 · gap 10 · heat 6
-**Format:** Inside / short List (thin depth — see risk)
-**Why now:** Briana Monique posted on Instagram around Dec 7 2026 suggesting she is single; Gunna has not commented (reported). The split follows a birthday Mercedes G-Wagon about a month earlier. https://www.complex.com/pop-culture/a/backwoodsaltar/briana-monique-gunna-breakup-instagram · https://www.capitalxtra.com/news/gunna-splits-girlfriend-briana-monique/
-**Why it lasts:** Weak on its own; works as a "rapper with almost no confirmed relationships" angle plus the Young Thug / YSL saga woven in.
-**The spine:** Never confirms anyone — every "relationship" is fans reading signals (rumour → denial → silence).
-**Comparable:** Untouched in the CSVs (no Gunna hit). Related: Neptune Lists of men average ~6x but those subjects have far more partners.
-**Thumbnail:** N01 The List (alt X04 Mirror) · caption: "NEVER CONFIRMED" · faces: Gunna big, Briana + Chloe smaller (silhouettes OK)
-**Chapters (≈15 min):**
-  0:00 cold open — the "I'm better by myself" post
-  1:00 why now + spine
-  3:00 2021–22 Chloe Bailey — "not dating" quotes — https://www.capitalxtra.com/news/gunna-and-chloe-bailey-relationship-timeline-photos-dating/
-  7:00 Nov 2024 Briana Monique — birthday post, unconfirmed couple — https://rollingout.com/2024/11/08/gunna-dating-rumors-with-briana-monique
-  11:00 Dec 2026 split + new label SB The Label / Splurge era
-  13:00 pattern + open question
-**Risk:** Short relationship record, risks being a <15 min video; consider holding it. Dating claims are rumour-level.
+## 2. The Jay-Z List Is MESSIER Than You Remember.. (Beyoncé, the Affair Years & the 10-Year Paternity Case)
+**Alt title (Neptune style / SLOAN style):** The DARK History of Jay-Z's Relationships (the Paternity Case Nobody Finished Explaining)
+**Score:** 66/100 — name 20 · depth 16 · peg 6 · DNA 10 · spine 6 · gap 10 · heat 4 (hard-to-score peg: court dates conflict across outlets)
+**Format:** DARK History / The List
+**Why now:** The decade-long Rymir Satterthwaite paternity case: reported dismissed with prejudice, attorney-fee award of about $120K to Jay-Z, and an appeal by the godmother; outlets disagree on dates (Nov 2025 vs Feb 2026) and on whether fees were pursued. ([Black Enterprise appeal](https://www.blackenterprise.com/rymir-satterthwaite-appeal-jay-z-ruling/amp/), [TheGrio dismissal](https://thegrio.com/2025/11/06/jay-zs-decade-long-paternity-battle-officially-ends-after-judge-dismisses-case), [iHeart $120K](https://www.iheart.com/content/2026-01-16-judge-rules-jay-z-is-entitled-to-120000-following-paternity-test-case/), [IBTimes](https://www.ibtimes.co.uk/jay-z-paternity-dispute-sealed-records-1815425)).
+**Why it lasts:** Jay-Z/Beyoncé is permanent search traffic; a clean timeline from early relationships through *Lemonade* is evergreen.
+**The spine:** Image vs record: what is confirmed (his own lyrics/public statements, court rulings) versus what is rumour.
+**Comparable:** SLOAN has many Jay-Z/Beyoncé gossip videos, all ~0.9–1.5x (e.g. "Beyoncé and Jay Z's shady business" 277K, 1.5x); no Jay-Z "List" exists. Format proof: Neptune male Lists avg 6.4x.
+**Thumbnail:** X01 Scoreboard (alt S08 Headline Stack) · caption: "SAME STORY" · faces: Jay-Z, Beyoncé
+**Chapters (≈20 min):** 0:00 cold open the paternity file · 1:00 spine · 2:00 early years · 6:00 Beyoncé begins (2000s) · 11:00 *4:44*/*Lemonade* confirmed admissions · 15:00 paternity case timeline (court records only) · 19:00 where it stands
+**Key facts (sourced):** see links above; the paternity case is court-record material only. Jay-Z's own admissions on *4:44* must be quoted from the album, not secondhand.
+**Risk:** legal-adjacent — **court records only** for the paternity case; no unverified affair claims; never claim paternity either way (no DNA result was ever made public).
+
+## 3. DDG's Love Life Is More TOXIC Than You Remember.. (Coi Leray, Halle Bailey, the Custody Fight & the $11K Settlement)
+**Alt title (Neptune style):** The DDG List Is MESSIER Than You Remember..
+**Score:** 58/100 — name 10 · depth 7 · peg 9 · DNA 10 · spine 6 · gap 10 · heat 6 (thin depth: be honest it may run 12–15 min unless filled with the Coi Leray era)
+**Format:** Inside / The List
+**Why now:** Early Dec 2026 custody settlement: Halle Bailey ~66% / DDG ~34% physical custody, $11,000/month child support plus $225,000 for retroactive support and fees; DDG publicly denied domestic-violence allegations afterwards. ([TheGrio](https://thegrio.com/2026/12/03/halle-bailey-ddg-custody-settlement-child-support/), [TMZ incomes](https://www.tmz.com/2026/12/02/halle-bailey-ddg-monthly-incomes-revealed/), [HNHH denial](https://www.hotnewhiphop.com/1017599-ddg-denies-domestic-violence-hip-hop-news)).
+**Why it lasts:** Halle Bailey + Coi Leray name power; useful as a modern influencer-era custody case study.
+**The spine:** Public relationship content → public breakup → court filings.
+**Comparable:** SLOAN: "HALLE BAILEY ACCUSES DDG of DV…" 64K (≈12.6 min, 0.34x), "Austin McBroom is DESTROYING DDG's LIFE" 147K (0.63x) — i.e. below-median performers; proven interest but weak outlier.
+**Thumbnail:** S03 Court Paper (alt N10 Lineup) · caption: "WORST ONE YET" or "$11K A MONTH" · faces: DDG, Halle Bailey
+**Chapters (≈15 min):** 0:00 settlement numbers · 1:00 spine · 2:00 early career/YouTube · 5:00 Coi Leray · 8:00 Halle Bailey 2022–2024 · 11:00 breakup, filings (court records only) · 14:00 settlement + where it stands
+**Key facts (sourced):** Halle/DDG dated from 2022, son born Dec 2023, split Oct 2024 (per aggregated reports — verify) ([ARISE](https://www.arise.tv/ddg-halle-bailey-reach-custody-settlement-rapper-to-pay-11000-monthly-child-support/)). DDG's pre-Halle history was NOT sourced today — research before packaging.
+**Risk:** legal: **court records only**; the child is not the focus; DV claims are allegations he denies. Score −10 legal penalty already reflected.
 
 ## Reserves
-- **Post Malone** — 50: engaged to Christy Lee (reported Aug 18 2026), custody settlement with ex-fiancée Jamie Park (Nov 2025). Thin partner count. https://www.whiskeyriff.com/2026/08/19/post-malone-engaged-to-girlfriend-christy-lee/
-- **Shawn Mendes** — 45: Pope Leo audience with Bruna Marquezine Dec 2 2026 (rings blessing, not an engagement per reports); Camila Cabello 2019–23; SLOAN Shawn videos ~1.2–1.8x. https://www.deseret.com/entertainment/2026/12/04/shawn-mendes-meets-pope-leo-at-the-vatican/
-- **Zayn Malik** — 44: no peg; Perrie Edwards, Gigi Hadid (daughter Khai), Selena rumour; SLOAN "Gigi Hadid and Zayn Malik's TOXIC and VIOLENT Relationship" 335K 1.56x. https://www.youtube.com/watch?v=VH1PUcFw720
+- **Chance the Rapper** — ~50/100: divorce from Kirsten Corley finalised, reported new baby Nov 2026 (single-source: [Capital XTRA](https://www.capitalxtra.com/news/chance-the-rapper-new-girlfriend-baby-mama-kids/)); shallow depth.
+- **Floyd Mayweather** — ~55/100: March 2026 Nevada paternity ruling ($32,850/mo, $933K back support) ([Ring](https://www.ringmagazine.com/news/mayweather-to-pay-back-support-after-baby-with-dancer-from-vegas-club-2BwqbO93rAbNQcypGHqI49)); athlete not musician, DV history = legal handling; girlfriend timeline sourced only from aggregators.
+- **Wiz Khalifa** — ~45/100: Amber Rose, Aimee Aguilar, daughter 2024 ([ET](https://www.etonline.com/wiz-khalifa-and-girlfriend-aimee-aguilar-welcome-first-child-together-229667)); no fresh peg.
