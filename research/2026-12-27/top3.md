@@ -1,0 +1,50 @@
+# Top 3 — 2026-12-27 (PKT)
+
+> ⚠️ Data-quality note: every `collect.py` feed (YouTube, Google News, TMZ, Reddit, trends…) was blocked by the sandbox network (40/40 failed), so competitor uploads and the "heat list" were not available. Research used WebSearch only (~25 queries; the search tool returns mostly older material and little dated 72h news). **No topic has a verified 72-hour peg, so peg scores are near 0 and all scores are conservative. No 🔥 today.** Treat these as evergreen picks with a loose recent hook. Facts marked "verify" were not confirmed in two sources.
+
+## 1. Chris Martin's Love Life Is More COMPLICATED Than You Remember.. (Gwyneth, Dakota Johnson, Sophie Turner & the Age-Gap Rebounds)
+**Alt title (SLOAN style):** The DARK Pattern in Chris Martin's Love Life: The Conscious Uncoupling, the 8-Year On-Off & the Rebound Nobody Confirmed
+**Score:** 62/100 — name 20 · depth 7 · peg 2 · DNA 5 · spine 8 · gap 10 · heat 10
+**Format:** The List (age-gap / rebound spine)
+**Why now:** Not a 72h peg. Fresh-ish dating rumours: Martin reportedly seen with an unidentified woman in Agoura Hills (unconfirmed; photo date unclear) ([IBTimes UK](https://www.ibtimes.co.uk/chris-martin-agoura-hills-dating-rumours-1820554), [Jang](https://jang.com.pk/en/73407-chris-martin-steps-out-with-mystery-woman-amid-dakota-johnson-mgk-dating-rumors-news)); Sophie Turner dating reports from late 2025 were source-based, never confirmed ([Hola](https://www.hola.com/us/celebrities/20251104865654/sophie-turner-chris-martin-dating/), [AOL](https://www.aol.com/articles/chris-martin-sophie-turner-gone-211505453.html)).
+**Why it lasts:** Global name, a famous marriage + a long on-off relationship, and a "who is he with now" question that returns every time he tours.
+**The spine:** Each relationship ends and the next, younger partner is reported almost immediately ("rebound" framing). Verify the age-gap numbers before scripting.
+**Comparable:** Untouched — no Chris Martin hit in `library/competitors/*.csv`. Proven format demand: Neptune male "List" avg 6.4x (VIRAL-DNA.md).
+**Thumbnail:** N06 Family Photo (alt M05 Carousel Cover) · caption: "THE RULE" or "SAME AGE AGAIN" · faces: Martin + Gwyneth Paltrow + Dakota Johnson, age tags
+**Chapters (≈18 min):** 0:00 cold open — the "conscious uncoupling" vs the rebound reports · 1:00 why now + spine · 2:00 Gwyneth Paltrow marriage and 2014 split/2015 divorce · 6:00 Dakota Johnson 2017/2019 → 2025 "final" split (disputed: reports say ~7–8 years, some say 6) · 12:00 Sophie Turner reports + Agoura Hills sighting (unconfirmed) · 16:00 the stalker/restraining-order episode · 18:00 pattern + where he is now.
+**Key facts (sourced):**
+- Gwyneth Paltrow marriage: split 2014, divorce finalized April 2015 — [AOL timeline](https://www.aol.com/lifestyle/gwyneth-paltrow-chris-martins-relationship-150006398.html) (via search summary; verify dates).
+- Dakota Johnson: People reported a split in early June 2025 ("it feels final this time"); neither confirmed — [TMZ](https://www.tmz.com/2025/06/04/dakota-johnson-chris-martin-reportedly-break-up/), [Complex](https://www.complex.com/pop-culture/a/jaelaniturnerwilliams/dakota-johnson-and-chris-martin-reportedly-break-up-after-8-years-together).
+- A 2019 split report was followed by reconciliation and (reported) engagement — [AOL](https://aol.com/chris-martin-dakota-johnson-break-152918190.html).
+- Restraining order against an alleged stalker — [Yahoo](https://www.yahoo.com/entertainment/chris-martin-dakota-johnson-restraining-220348580.html).
+**Risk:** Several claims are source-based/unconfirmed (Sophie Turner, mystery woman) — use "reportedly". Children from the Paltrow marriage appear only as context, not focus.
+
+## 2. Michael B. Jordan's Love Life Is WILD.. (Lori Harvey, Rumored Flings & the Relationships He Never Confirms)
+**Alt title (Neptune style):** The Michael B. Jordan List Is CRAZIER Than You Remember..
+**Score:** 60/100 — name 15 · depth 14 · peg 2 · DNA 5 · spine 4 · gap 10 · heat 10
+**Format:** The List (private-man spine)
+**Why now:** Not a 72h peg. 2026 awards-season coverage re-ran his dating history: no confirmed girlfriend since Lori Harvey; rumours with Taylor Russell and Yerin Ha, none confirmed ([TV Insider](https://www.tvinsider.com/1318857/michael-b-jordan-girlfriend-relationship-dating-history/), [Yahoo](https://www.yahoo.com/entertainment/celebrity/articles/look-back-michael-b-jordans-194600245.html), [Bollywood Shaadis](https://www.bollywoodshaadis.com/articles/michael-b-jordan-date-taylor-russell-breakup-with-ex-gf-lori-harvey-oscars-2026-winner-76353), [Netflix Junkie](https://www.netflixjunkie.com/hollywood-news-michael-b-jordan-girlfriend-who-is-the-actor-dating-in-2026/amp/)).
+**Why it lasts:** A-list actor with a hidden love life; every new film cycle revives "who is he dating?".
+**The spine:** He confirms almost nothing — the story is the gap between rumour and confirmation (a "what's confirmed vs rumoured" structure).
+**Comparable:** Only a mention inside a SLOAN gossip roundup (170K, 0.81x outlier — [video](https://www.youtube.com/watch?v=rS-7OA_gAlc)); no dedicated video. Effectively untouched.
+**Thumbnail:** N03 Was It Love (alt S05 Triple Threat) · caption: "THE FULL LIST" or "WHO'S NEXT?" · faces: MBJ + Lori Harvey
+**Chapters (≈17 min):** cold open — "I'd least like to comment on my love life" (2025 GQ quote per [Mirror/search summary], verify) · why now · Kendall Jenner link (2015, rumoured) · Kiki Layne / Cindy Bruna (2019, reported) · Megan Thee Stallion (2020, rumoured) · Lori Harvey (~2020–2022, confirmed on Instagram) · Taylor Russell / Yerin Ha rumours · pattern.
+**Key facts (sourced):** Lori Harvey last confirmed partner — [TV Insider](https://www.tvinsider.com/1318857/michael-b-jordan-girlfriend-relationship-dating-history/). Earlier names per Harper's Bazaar timeline as summarised in search results (verify at source). Taylor Russell speculation: reps/sources denied — Bollywood Shaadis link above.
+**Risk:** Heavy rumour content; label every pairing "rumoured" vs "confirmed". Thin on confirmed facts — script needs a primary-source pass.
+
+## 3. The Blueface List Is MESSIER Than You Remember.. (Jaidyn, Chrisean Rock, Nevaeh & the Baby-Mama Math)
+**Alt title (SLOAN style):** The DARK History of Blueface's Relationships (THE DNA TEST, THE LOVE TRIANGLE & THE EX WHO KEEPS COMING BACK)
+**Score:** 54/100 (64 before −10 legal penalty) — name 10 · depth 14 · peg 2 · DNA 15 · spine 8 · gap 5 · heat 10
+**Format:** Dark History / The List (baby-mama spine)
+**Why now:** Chrisean Rock announced a second pregnancy on 28 Nov 2026 and did not fully confirm Blueface is the father ([theGrio](https://thegrio.com/2026/11/28/chrisean-rock-pregnant-second-child/), [HotNewHipHop](https://www.hotnewhiphop.com/1017306-chrisean-rock-blueface-second-child), [Complex](https://www.complex.com/pop-culture/a/jaelaniturnerwilliams/chrisean-rock-pregnant-second-child-boxing-fight)). Nevaeh Akira's split from him is reported as confirmed after their son's August 2026 birth ([Capital XTRA](https://www.capitalxtra.com/news/blueface-fourth-baby-girlfriend-nevaeh-akira-pregnant/), [Complex](https://www.complex.com/pop-culture/a/markelibert/blueface-cheating-nevaeh-akira-chrisean-rock)). Peg is ~4 weeks old, not 72h.
+**Why it lasts:** Cheating, paternity denial then DNA result, and three mothers — the same engine as NBA YoungBoy (35.7x Neptune) and Soulja Boy picks.
+**The spine:** Running count of kids vs partners, and the repeated return to Chrisean Rock.
+**Comparable:** SLOAN covers him heavily; closest: "The Internet Is Seriously Concerned About Blueface & Neveah's Son" 28K, **9.82x** ([link](https://www.youtube.com/watch?v=NdfqFrvAezU)); "How Blueface Keeps Hurting the Kids Around Him" 14K, 4.91x ([link](https://www.youtube.com/watch?v=Wvn9xgoNTX0)). Proven demand, but those videos centre on children — ours must centre on HIM and the adults, **no child as focus**. Not a 🔥 (score < 75).
+**Thumbnail:** N07 Cracked Frame (alt S07 Split Verdict) · caption: "FAMILY MATH" or "DNA TEST" · faces: Blueface + Chrisean Rock + Jaidyn Alexis
+**Chapters (≈18 min):** cold open — 28 Nov pregnancy announcement · spine · Jaidyn Alexis (kids 2019, Aug 2022 — [Legit](https://www.legit.ng/ask-legit/biographies/1728850-bluefaces-girlfriend-history-jaidyn-nevaeh-akira-blended-family/)) · Chrisean Rock era (son born 3 Sep 2023; he first denied, DNA confirmed per search summary — verify) · Nevaeh Akira (pregnancy, cheating admission — [Complex](https://www.complex.com/pop-culture/a/markelibert/blueface-cheating-nevaeh-akira-chrisean-rock)) · Baller Alert timeline through Oct 2026 ([link](https://balleralert.com/blueface-chrisean-jaidyn-timeline/)) · pattern.
+**Risk:** **legal: true treat as court records only** — he was sentenced to 4 years for a probation violation in Aug 2024 ([XXL](https://www.xxlmag.com/blueface-sentenced-four-years-prison/), [Stereogum](https://stereogum.com/2275602/blueface-sentenced-to-four-years-in-prison-after-parole-violation/news)); current case status not verified today. Outlets disagree on number of kids/dates. Violence allegations (e.g. HotNewHipHop pool incident) are allegations — attribute or skip. Children are context only.
+
+## Reserves
+- **Chance the Rapper** (49/100) — third daughter Hayli announced 15 Nov 2026, mother unnamed; divorce from Kirsten Corley finalized Jan 2025 per search summary ([theGrio](https://thegrio.com/2026/11/16/chance-the-rapper-welcomes-daughter-hayli/), [Complex](https://www.complex.com/music/a/markelibert/chance-rapper-baby-daughter-hayli)). Thin depth.
+- **Post Malone** (≈45) — custody dispute with Jamie Park settled Nov 2025 ([TMZ](https://www.tmz.com/2025/11/19/post-malone-ex-fiancee-settle-custody-battle/)); no fresh peg; SLOAN "IS POST MALONE OKAY?!" 0.65x.
+- **Cordae** (≈35) — hints at second child in new album, unconfirmed ([HotNewHipHop](https://www.hotnewhiphop.com/1014344-cordae-helpless-naomi-osaka-breakup-song)); low name power.
