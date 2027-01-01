@@ -19,3 +19,6 @@ Running count of children and repeated paternity/child-support court fights.
 
 ## Where he is now
 No newer development than Apr 2026 found.
+
+## Update 2027-01-01 (major new development)
+Ex Brittni Mealy filed a civil suit in LA County Superior Court (filed ~24 Dec, docketed ~30 Dec per reports) alleging rape, choking, drugging and assault. Allegations only, untested; no response from Future found. Also a separate $500K life-insurance policy dispute. Court records only. Sources: https://abc7chicago.com/story/ex-girlfriend-rapper-future-files-lawsuit-accusing-rape-assault/20212137/ · https://www.nme.com/news/music/futures-ex-girlfriend-accuses-rapper-of-rape-and-domestic-violence-in-lawsuit-3980010
